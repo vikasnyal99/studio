@@ -28,7 +28,7 @@ what the user must decide.
 | "make a video", gives a recording, "inbox mein daala" | video-studio | `make-video` |
 | separate phone recordings for Shorts | video-studio + animation-studio | individual 9:16 edit using the local VShort/recorded-Short composition |
 | changes with timestamps on an existing video | video-studio | `revise-video` |
-| "animate this", "animation chahiye", cartoon/fight/re-enactment | animation-studio | `animate-shot` (→ `closeup-shots` / `doc-animation`) |
+| "animate this", "animation chahiye", cartoon/fight/re-enactment, "kaunsa style" | animation-studio | `anim-director` (plan: style per part, world + character bible) → `animate-shot` / `closeup-shots` / `doc-animation` |
 | "documentary animation", "AniDoc jaisa", 2D insert | animation-studio | `doc-animation` |
 | "debunk", "fact check", "proof dikhao", markings on an article | animation-studio (graphics) + video-studio (edit) | `proof-shots` |
 | "shorts bana do", "reels from the video" | animation-studio | `shorts-from-video` |

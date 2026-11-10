@@ -1,0 +1,210 @@
+{
+ "facts": [
+  {
+   "claim": "INDIA bloc rally in Delhi on 1 Nov 2026 led by Rahul Gandhi, ending at Ramlila Maidan, demanding CEC Gyanesh Kumar resign over SIR",
+   "status": "verified",
+   "sources": [
+    "https://www.aljazeera.com/news/2026/11/1/thousands-rally-in-delhi-demanding-indias-election-chief-resign",
+    "https://www.cnbc.com/amp/2026/11/01/thousands-join-indian-protest-demanding-election-chiefs-resignation-.html",
+    "https://www.outlookindia.com/national/india-bloc-protest-live-updates-november-1-anti-sir-march-rahul-gandhi-opposition-cec-gyanesh-kumar-cjp-dipke-neha-bora"
+   ]
+  },
+  {
+   "claim": "Art. 324(5): CEC removable only like a Supreme Court judge (proved misbehaviour/incapacity, special majority in both Houses, President's order)",
+   "status": "verified",
+   "sources": [
+    "https://www.drishtiias.com/daily-updates/daily-news-analysis/removal-of-the-chief-election-commissioner",
+    "https://theprint.in/india/governance/a-first-for-india-mps-want-to-remove-cec-gyanesh-kumar-what-the-constitution-says/2877868"
+   ]
+  },
+  {
+   "claim": "Removal motions against Gyanesh Kumar rejected by RS Chairman and LS Speaker, 6 Apr 2026",
+   "status": "verified",
+   "sources": [
+    "https://www.newsonair.gov.in/rs-chairman-cp-radhakrishnan-and-ls-speaker-om-bilra-reject-impeachment-notice-of-motion-against-cec-gyanesh-kumar"
+   ]
+  },
+  {
+   "claim": "CTI (Chamber of Trade and Industry) claims Rs 10-12 thousand crore/day business loss; ~Rs 11-12k crore total; letters to Rahul Gandhi",
+   "status": "verified as CTI's claim (screen labels it 'CTI ka daava')",
+   "sources": [
+    "https://www.zoomnews.in/en/news-detail/rahul-gandhi-rally-causes-12000-crore-loss-to-traders-full-details-and-latest-key-updates.html",
+    "https://www.thestatesman.com/cities/delhi/india-bloc-rally-3-lakh-shops-closed-in-delhi-cti-writes-fourth-letter-to-rahul-gandhi-over-business-disruption-1503657590.html",
+    "https://www.theweek.in/news/india/2026/11/02/rahul-gandhi-rally-causes-delhi-trade-losses.html"
+   ]
+  },
+  {
+   "claim": "'1 lakh se zyada log' at the rally",
+   "status": "not verified - reports say 'thousands'; narration only, not on screen as a number",
+   "sources": [
+    "https://www.cnbc.com/amp/2026/11/01/thousands-join-indian-protest-demanding-election-chiefs-resignation-.html"
+   ]
+  },
+  {
+   "claim": "'20 se zyada trade unions'",
+   "status": "not found - it was one traders' body (CTI); screen says 'Delhi ke traders'",
+   "sources": []
+  }
+ ],
+ "screenshots": [
+  {
+   "file": "assets/shot_outlook_rally.png",
+   "outlet": "Outlook",
+   "date": "2026-11-02",
+   "url": "https://www.outlookindia.com/national/india-bloc-protest-live-updates-november-1-anti-sir-march-rahul-gandhi-opposition-cec-gyanesh-kumar-cjp-dipke-neha-bora",
+   "chip": "Outlook · 2026-11-02"
+  },
+  {
+   "file": "assets/shot_air_rejected.png",
+   "outlet": "News On AIR",
+   "date": "2026-04-07",
+   "url": "https://www.newsonair.gov.in/rs-chairman-cp-radhakrishnan-and-ls-speaker-om-bilra-reject-impeachment-notice-of-motion-against-cec-gyanesh-kumar",
+   "chip": "News On AIR · 2026-04-07"
+  },
+  {
+   "file": "assets/shot_zoom_loss.png",
+   "outlet": "Zoom News",
+   "date": "2026-11-02",
+   "url": "https://www.zoomnews.in/en/news-detail/rahul-gandhi-rally-causes-12000-crore-loss-to-traders-full-details-and-latest-key-updates.html",
+   "chip": "Zoom News · 2026-11-02"
+  },
+  {
+   "file": "assets/shot_art324.png",
+   "outlet": "Constitution of India",
+   "date": "2026-11-03",
+   "url": "https://www.constitutionofindia.net/articles/article-324-superintendence-direction-and-control-of-elections-to-be-vested-in-an-election-commission/",
+   "chip": "Constitution of India · 2026-11-03"
+  },
+  {
+   "file": "assets/shot_fpj_impeach.png",
+   "outlet": "Free Press Journal",
+   "date": "2026-10-29",
+   "url": "https://www.freepressjournal.in/india/india-bloc-to-hold-public-impeachment-of-cec-gyanesh-kumar-ahead-of-delhi-rally",
+   "chip": "Free Press Journal · 2026-10-29"
+  },
+  {
+   "file": "assets/shot_wiki_gk.png",
+   "outlet": "Wikipedia",
+   "date": "2026-11-03",
+   "url": "https://en.wikipedia.org/wiki/Gyanesh_Kumar",
+   "chip": "Wikipedia · 2026-11-03"
+  }
+ ],
+ "photos": [
+  {
+   "file": "assets/gyanesh.jpg",
+   "title": "The Chief Election Commissioner of India, Sh. Gyanesh Kumar.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Chief_Election_Commissioner_of_India,_Sh._Gyanesh_Kumar.jpg",
+   "author": "Prime Minister's Office",
+   "licence": "GODL-India",
+   "date": "2025-06-25",
+   "description": "The Chief Election Commissioner of India, Sh. Gyanesh Kumar addressing at the release of Index Cards for bye-elections in under 72 hours on June 25, 2025.",
+   "credit": "Photo: Prime Minister's Office / Wikimedia Commons · GODL-India"
+  },
+  {
+   "file": "assets/rahul.png",
+   "title": "Rahul Gandhi.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Rahul_Gandhi.png",
+   "author": "Himanshu Arya Khowal",
+   "licence": "CC BY 4.0",
+   "date": "2024-03-20",
+   "description": "Rahul Gandhi, Leader of Opposition in Lok Sabha (India). Member of Parliament from Raebareli.",
+   "credit": "Photo: Himanshu Arya Khowal / Wikimedia Commons · CC BY 4.0"
+  },
+  {
+   "file": "assets/ramlila_crowd.jpg",
+   "title": "People Gathered at Ramlila maidan on Anna Hazare's Fast.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:People_Gathered_at_Ramlila_maidan_on_Anna_Hazare%27s_Fast.jpg",
+   "author": "Hemant banswal",
+   "licence": "CC BY-SA 4.0",
+   "date": "2011-04-24 10:59:44",
+   "description": "People Gathered at Ramlila maidan on Anna Hazare's Fast",
+   "credit": "Photo: Hemant banswal / Wikimedia Commons · CC BY-SA 4.0"
+  },
+  {
+   "file": "assets/rashtrapati.jpg",
+   "title": "A view of Indian Parliament House from Mughal Garden, 18-03-2023.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:A_view_of_Indian_Parliament_House_from_Mughal_Garden,_18-03-2023.jpg",
+   "author": "Abuh98",
+   "licence": "CC BY-SA 4.0",
+   "date": "2023-03-18 16:11:29",
+   "description": "view of Rastrapati bhavan from Mughal Garden",
+   "credit": "Photo: Abuh98 / Wikimedia Commons · CC BY-SA 4.0"
+  },
+  {
+   "file": "assets/lok_sabha.jpg",
+   "title": "Inside view of Lok Sabha chamber in New Parliament building.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Inside_view_of_Lok_Sabha_chamber_in_New_Parliament_building.jpg",
+   "author": "Ministry of Parliamentary Affairs",
+   "licence": "GODL-India",
+   "date": "2023-05-27 16:17:30",
+   "description": "Glimpses of the new Parliament Building, in New Delhi",
+   "credit": "Photo: Ministry of Parliamentary Affairs / Wikimedia Commons · GODL-India"
+  },
+  {
+   "file": "assets/parliament.jpg",
+   "title": "Indian Parliament Bhavan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Indian_Parliament_Bhavan.jpg",
+   "author": "IM3847",
+   "licence": "CC BY-SA 4.0",
+   "date": "2016-09-18 07:29:23",
+   "description": "Old Indian Parliament from the Rashtrapathi Bahavan Junction",
+   "credit": "Photo: IM3847 / Wikimedia Commons · CC BY-SA 4.0"
+  },
+  {
+   "file": "assets/supreme_court.jpg",
+   "title": "Supreme Court of India 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg",
+   "author": "Subhashish Panigrahi",
+   "licence": "CC BY-SA 4.0",
+   "date": "2019-12-11 16:13:56",
+   "description": "Central Wing of the Supreme Court of India where the Chief Justice's courtroom is situated.",
+   "credit": "Photo: Subhashish Panigrahi / Wikimedia Commons · CC BY-SA 4.0"
+  },
+  {
+   "file": "assets/gk_press.jpg",
+   "title": "The Chief Election Commissioner (CEC) of India, Shri Gyanesh Kumar addressing a Press Conference by Election Commission of India at Vigyan Bhawan, in New Delhi on October 27, 2025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Chief_Election_Commissioner_(CEC)_of_India,_Shri_Gyanesh_Kumar_addressing_a_Press_Conference_by_Election_Commission_of_India_at_Vigyan_Bhawan,_in_New_Delhi_on_October_27,_2025_(1).jpg",
+   "author": "Election Commission of India",
+   "licence": "GODL-India",
+   "date": "2025-10-27",
+   "description": "The Chief Election Commissioner (CEC) of India, Shri Gyanesh Kumar addressing a Press Conference by Election Commission of India at Vigyan Bhawan, in New Delhi ",
+   "credit": "Photo: Election Commission of India / Wikimedia Commons · GODL-India"
+  },
+  {
+   "file": "assets/connaught.jpg",
+   "title": "Connaught Place in Evening.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Connaught_Place_in_Evening.jpg",
+   "author": "Pinakpani",
+   "licence": "CC BY-SA 4.0",
+   "date": "2017-09-05 18:46:30",
+   "description": "Connaught Place in Evening, New Delhi",
+   "credit": "Photo: Pinakpani / Wikimedia Commons · CC BY-SA 4.0"
+  },
+  {
+   "file": "assets/chandni.jpg",
+   "title": "Chandni Chowk Area.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chandni_Chowk_Area.jpg",
+   "author": "Pecha tenzin",
+   "licence": "CC0",
+   "date": "2025-04-03 17:43:50",
+   "description": "Chandni Chowk Area",
+   "credit": "Photo: Pecha tenzin / Wikimedia Commons · CC0"
+  },
+  {
+   "file": "assets/modi.jpg",
+   "title": "Narendra Modi Portrait 2026.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Narendra_Modi_Portrait_2026.jpg",
+   "author": "Prime Minister's Office",
+   "licence": "GODL-India",
+   "date": "2026-08-20",
+   "description": "Prime Minister Shri Narendra Modi in 2026",
+   "credit": "Photo: Prime Minister's Office / Wikimedia Commons · GODL-India"
+  }
+ ],
+ "music": [],
+ "map": "Natural Earth (public domain)",
+ "credits_extra": [
+  "Article screenshots: Outlook (2 Nov 2026), News On AIR (7 Apr 2026), Zoom News (2 Nov 2026), Wikipedia, constitutionofindia.net (Article 324)"
+ ]
+}

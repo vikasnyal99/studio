@@ -1,0 +1,179 @@
+{
+ "lk_bend": {
+  "bow": {
+   "src": "puppet/urmila/lk_bend/bow.png",
+   "w": 104,
+   "h": 878,
+   "top": [
+    58,
+    49
+   ],
+   "bottom": [
+    50,
+    828
+   ],
+   "centre": [
+    45,
+    434
+   ],
+   "left": [
+    22,
+    196
+   ],
+   "right": [
+    60,
+    196
+   ]
+  },
+  "head": {
+   "src": "puppet/urmila/lk_bend/head.png",
+   "w": 214,
+   "h": 358,
+   "top": [
+    81,
+    22
+   ],
+   "bottom": [
+    103,
+    334
+   ],
+   "centre": [
+    101,
+    180
+   ],
+   "left": [
+    43,
+    81
+   ],
+   "right": [
+    163,
+    81
+   ]
+  },
+  "torso": {
+   "src": "puppet/urmila/lk_bend/torso.png",
+   "w": 328,
+   "h": 550,
+   "top": [
+    66,
+    31
+   ],
+   "bottom": [
+    182,
+    517
+   ],
+   "centre": [
+    171,
+    293
+   ],
+   "left": [
+    74,
+    123
+   ],
+   "right": [
+    209,
+    123
+   ]
+  },
+  "arm_near": {
+   "src": "puppet/urmila/lk_bend/arm_near.png",
+   "w": 125,
+   "h": 538,
+   "top": [
+    63,
+    31
+   ],
+   "bottom": [
+    80,
+    505
+   ],
+   "centre": [
+    54,
+    251
+   ],
+   "left": [
+    17,
+    120
+   ],
+   "right": [
+    77,
+    120
+   ]
+  },
+  "arm_far": {
+   "src": "puppet/urmila/lk_bend/arm_far.png",
+   "w": 110,
+   "h": 479,
+   "top": [
+    56,
+    28
+   ],
+   "bottom": [
+    64,
+    449
+   ],
+   "centre": [
+    48,
+    230
+   ],
+   "left": [
+    21,
+    107
+   ],
+   "right": [
+    74,
+    107
+   ]
+  },
+  "hair": {
+   "src": "puppet/urmila/lk_bend/hair.png",
+   "w": 85,
+   "h": 223,
+   "top": [
+    57,
+    15
+   ],
+   "bottom": [
+    48,
+    206
+   ],
+   "centre": [
+    42,
+    93
+   ],
+   "left": [
+    24,
+    51
+   ],
+   "right": [
+    54,
+    51
+   ]
+  },
+  "legs": {
+   "src": "puppet/urmila/lk_bend/legs.png",
+   "w": 417,
+   "h": 497,
+   "top": [
+    287,
+    29
+   ],
+   "bottom": [
+    235,
+    466
+   ],
+   "centre": [
+    256,
+    247
+   ],
+   "left": [
+    187,
+    111
+   ],
+   "right": [
+    354,
+    111
+   ]
+  }
+ }
+}

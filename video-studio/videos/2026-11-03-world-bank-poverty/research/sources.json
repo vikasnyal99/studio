@@ -1,0 +1,134 @@
+{
+ "screenshots": [
+  {
+   "file": "assets/shot_dh_26.png",
+   "outlet": "Deccan Herald",
+   "date": "2026-10-31",
+   "url": "https://www.deccanherald.com/india/extreme-poverty-in-india-falls-to-26-reports-world-bank-bjp-credits-modi-govt-4202261",
+   "chip": "Deccan Herald · 2026-10-31"
+  },
+  {
+   "file": "assets/shot_itv_27_26.png",
+   "outlet": "India TV",
+   "date": "2026-10-30",
+   "url": "https://www.indiatvnews.com/business/news/india-s-extreme-poverty-drops-from-27-1-to-2-6-one-of-the-fastest-in-the-world-world-bank-2026-10-30-1058279",
+   "chip": "India TV · 2026-10-30"
+  }
+ ],
+ "photos": [
+  {
+   "file": "assets/wb_hq.jpg",
+   "title": "The World Bank Group.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_World_Bank_Group.jpg",
+   "author": "Victorgrigas",
+   "licence": "CC BY-SA 3.0",
+   "date": "2012-05-16",
+   "description": "The World Bank Group Headquarters sign — in Washington, D.C. Note: the U.N. World Bank is an organization under/within the United Nations World Bank Group.",
+   "credit": "Photo: Victorgrigas / Wikimedia Commons · CC BY-SA 3.0"
+  },
+  {
+   "file": "assets/mumbai_aerial.jpg",
+   "title": "Mumbai slums aerial view (4175978626).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mumbai_slums_aerial_view_(4175978626).jpg",
+   "author": "Justin Morgan from Richmond, Virginia, USA",
+   "licence": "CC BY-SA 2.0",
+   "date": "2009-11-19 06:52",
+   "description": "Welcome to Bombay",
+   "credit": "Photo: Justin Morgan from Richmond, Virginia, USA / Wikimedia Commons · CC BY-SA 2.0"
+  },
+  {
+   "file": "assets/dharavi.jpg",
+   "title": "Dharavi slum, Mumbai, India - 20081220.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dharavi_slum,_Mumbai,_India_-_20081220.jpg",
+   "author": "erin from Evanston.",
+   "licence": "CC BY 2.0",
+   "date": "2008-12-20 15:34",
+   "description": "Despite Dharavi's negative light as a filthy slum with people living in poor conditions it is also industrious and enterprising. It is located in Mumbai, India.",
+   "credit": "Photo: erin from Evanston. / Wikimedia Commons · CC BY 2.0"
+  },
+  {
+   "file": "assets/rupee_notes.jpg",
+   "title": "Indian 100 and 2000 rupee notes (32190943222).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Indian_100_and_2000_rupee_notes_(32190943222).jpg",
+   "author": "Monito - Money Transfer Comparison",
+   "licence": "CC BY 2.0",
+   "date": "2016-11-14 07:41",
+   "description": "100 ruppees note and 2000 ruppees note",
+   "credit": "Photo: Monito - Money Transfer Comparison / Wikimedia Commons · CC BY 2.0"
+  },
+  {
+   "file": "assets/fruit_stand.jpg",
+   "title": "Gudalur fruit stand, India.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gudalur_fruit_stand,_India.jpg",
+   "author": "Prof. Mohamed Shareef from Mysore",
+   "licence": "CC BY-SA 2.0",
+   "date": "2014-05-26 16:28",
+   "description": "Gudalur, India.",
+   "credit": "Photo: Prof. Mohamed Shareef from Mysore / Wikimedia Commons · CC BY-SA 2.0"
+  },
+  {
+   "file": "assets/farmers.jpg",
+   "title": "Indian farmers, Gwalior, MP.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Indian_farmers,_Gwalior,_MP.jpg",
+   "author": "Yann (talk)",
+   "licence": "CC BY-SA 4.0",
+   "date": "2012",
+   "description": "Indian farmers, Gwalior, Madhya Pradesh, at the beginning of Jan Satyagraha 2012.",
+   "credit": "Photo: Yann (talk) / Wikimedia Commons · CC BY-SA 4.0"
+  },
+  {
+   "file": "assets/road_workers.jpg",
+   "title": "Road construction workers, Rimbick, India.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Road_construction_workers,_Rimbick,_India.jpg",
+   "author": "ShivaShankara",
+   "licence": "CC BY-SA 4.0",
+   "date": "2015-12-18 12:52:50",
+   "description": "Road construction workers, Rimbick, India",
+   "credit": "Photo: ShivaShankara / Wikimedia Commons · CC BY-SA 4.0"
+  },
+  {
+   "file": "assets/mumbai_skyline.jpg",
+   "title": "Mumbai skyline, Carter Road Bandra.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mumbai_skyline,_Carter_Road_Bandra.jpg",
+   "author": "Wander-earth",
+   "licence": "CC BY-SA 4.0",
+   "date": "2024-06-08 07:41:31",
+   "description": "The Mumbai skyline and coastal road work, as seen from Carter Road, Bandra, Mumbai, June 2024",
+   "credit": "Photo: Wander-earth / Wikimedia Commons · CC BY-SA 4.0"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Extreme poverty ($3/day, 2021 PPP) fell from 27.1% (2011-12) to 2.6% (2023)",
+   "status": "verified (World Bank Oct 2026 brief, via press)",
+   "sources": [
+    "https://www.indiatvnews.com/business/news/india-s-extreme-poverty-drops-from-27-1-to-2-6-one-of-the-fastest-in-the-world-world-bank-2026-10-30-1058279",
+    "https://www.deccanherald.com/india/extreme-poverty-in-india-falls-to-26-reports-world-bank-bjp-credits-modi-govt-4202261"
+   ]
+  },
+  {
+   "claim": "Lower-middle-income line ($4.20/day) share fell 57.7% -> 16.1%",
+   "status": "verified",
+   "sources": [
+    "https://www.indiatvnews.com/business/news/india-s-extreme-poverty-drops-from-27-1-to-2-6-one-of-the-fastest-in-the-world-world-bank-2026-10-30-1058279"
+   ]
+  },
+  {
+   "claim": "~49.6 crore (496 million) people lifted out of poverty",
+   "status": "verified (World Bank estimate, via The Indian Express / Vajiram)",
+   "sources": [
+    "https://www.youtube.com/watch?v=Bvgp8j63E3Y",
+    "https://vajiramandravi.com/current-affairs/poverty-reduction-in-india-world-bank/"
+   ]
+  },
+  {
+   "claim": "Narration says 2023-24; World Bank figure is for 2023 (survey HCES 2023-24)",
+   "status": "screen shows 2023",
+   "sources": []
+  }
+ ],
+ "credits_extra": [
+  "Video excerpts (fair use, news commentary): The Indian Express https://www.youtube.com/watch?v=Bvgp8j63E3Y · India Today https://www.youtube.com/watch?v=-jl5AFG0evQ",
+  "Screenshots: Deccan Herald, India TV"
+ ]
+}

@@ -1,0 +1,698 @@
+{
+ "w": 1080,
+ "h": 1920,
+ "end": 80.5,
+ "grade": "warm",
+ "audio": "doc/2026-11-04-urmila/narration.wav",
+ "music": {
+  "src": "doc/2026-11-04-urmila/tanpura_bed.wav",
+  "vol": 0.32
+ },
+ "sfx": [
+  [
+   0.2,
+   "lib:sfx/drone.wav",
+   0.35
+  ],
+  [
+   10.9,
+   "lib:sfx/swell.wav",
+   0.35
+  ],
+  [
+   45.8,
+   "lib:sfx/hit.wav",
+   0.35
+  ],
+  [
+   52.1,
+   "lib:sfx/drone.wav",
+   0.4
+  ],
+  [
+   55.3,
+   "lib:sfx/hit.wav",
+   0.5
+  ],
+  [
+   59.6,
+   "lib:sfx/hit.wav",
+   0.6
+  ],
+  [
+   62.0,
+   "lib:sfx/swell.wav",
+   0.45
+  ],
+  [
+   76.6,
+   "lib:sfx/swell.wav",
+   0.4
+  ]
+ ],
+ "shots": [
+  {
+   "t": 0,
+   "in": "black",
+   "img": "doc/2026-11-04-urmila/k01_guard.png",
+   "move": "push",
+   "z": [
+    1.0,
+    1.14
+   ],
+   "focus": [
+    40,
+    45
+   ],
+   "fx": [
+    "fog",
+    "embers"
+   ],
+   "grade": "night"
+  },
+  {
+   "t": 3.5,
+   "img": "doc/2026-11-04-urmila/k02_eyes.png",
+   "punch": true,
+   "z": [
+    1.15,
+    1.32
+   ],
+   "focus": [
+    50,
+    40
+   ],
+   "fx": [
+    "flicker"
+   ],
+   "grade": "night"
+  },
+  {
+   "t": 6.4,
+   "img": "doc/2026-11-04-urmila/k03_moons.png",
+   "move": "up",
+   "fx": [
+    "dust"
+   ],
+   "grade": "night"
+  },
+  {
+   "t": 10.9,
+   "in": "fade",
+   "img": "doc/2026-11-04-urmila/k04_urmila.png",
+   "move": "push",
+   "focus": [
+    45,
+    35
+   ],
+   "fx": [
+    "flicker",
+    "dust"
+   ],
+   "label": {
+    "text": "Urmila",
+    "sub": "Lakshman ki patni",
+    "at": 1.0,
+    "dur": 3
+   }
+  },
+  {
+   "t": 12.8,
+   "img": "doc/2026-11-04-urmila/k05_sisters.png",
+   "move": "right",
+   "fx": [
+    "rays",
+    "dust"
+   ]
+  },
+  {
+   "t": 14.6,
+   "img": "doc/2026-11-04-urmila/k06_couple.png",
+   "move": "push",
+   "z": [
+    1.05,
+    1.18
+   ],
+   "focus": [
+    55,
+    30
+   ],
+   "fx": [
+    "flicker"
+   ]
+  },
+  {
+   "t": 15.7,
+   "img": "doc/2026-11-04-urmila/k07_leaving.png",
+   "move": "push",
+   "z": [
+    1.0,
+    1.15
+   ],
+   "focus": [
+    50,
+    50
+   ],
+   "fx": [
+    "rays",
+    "dust"
+   ]
+  },
+  {
+   "t": 18.0,
+   "img": "doc/2026-11-04-urmila/k08_balcony.png",
+   "move": "left",
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "t": 19.8,
+   "in": "black",
+   "img": "doc/2026-11-04-urmila/k09_firstnight.png",
+   "move": "pull",
+   "fx": [
+    "fog",
+    "dust"
+   ],
+   "grade": "night"
+  },
+  {
+   "t": 21.8,
+   "in": "flash",
+   "img": "doc/2026-11-04-urmila/k10_nidra.png",
+   "move": "pull",
+   "fx": [
+    "fog",
+    "dust"
+   ],
+   "grade": "night",
+   "label": {
+    "text": "Nidra Devi",
+    "sub": "neend ki devi",
+    "at": 0.9,
+    "dur": 2.5
+   }
+  },
+  {
+   "t": 25.2,
+   "img": "doc/2026-11-04-urmila/k11_folded.png",
+   "move": "up",
+   "fx": [
+    "fog"
+   ],
+   "grade": "night"
+  },
+  {
+   "t": 28.4,
+   "img": "doc/2026-11-04-urmila/k12_plea.png",
+   "move": "push",
+   "z": [
+    1.05,
+    1.28
+   ],
+   "focus": [
+    50,
+    35
+   ],
+   "fx": [
+    "dust"
+   ],
+   "grade": "night"
+  },
+  {
+   "t": 32.3,
+   "img": "doc/2026-11-04-urmila/k13_brother.png",
+   "move": "right",
+   "fx": [
+    "flicker",
+    "dust"
+   ],
+   "grade": "night"
+  },
+  {
+   "t": 34.6,
+   "img": "doc/2026-11-04-urmila/k14_devi_speaks.png",
+   "move": "push",
+   "z": [
+    1.04,
+    1.2
+   ],
+   "focus": [
+    50,
+    32
+   ],
+   "fx": [
+    "fog"
+   ],
+   "grade": "night"
+  },
+  {
+   "t": 37.8,
+   "img": "doc/2026-11-04-urmila/k15_orb.png",
+   "move": "push",
+   "z": [
+    1.5,
+    1.9
+   ],
+   "focus": [
+    48,
+    68
+   ],
+   "fx": [
+    "dust"
+   ],
+   "grade": "night"
+  },
+  {
+   "t": 40.2,
+   "in": "flash",
+   "img": "doc/2026-11-04-urmila/k16_flight.png",
+   "move": "down",
+   "fx": [
+    "fog"
+   ],
+   "grade": "night",
+   "label": {
+    "text": "Ayodhya",
+    "at": 0.4,
+    "dur": 1.8
+   }
+  },
+  {
+   "t": 42.3,
+   "img": "doc/2026-11-04-urmila/k17_chamber.png",
+   "move": "left",
+   "fx": [
+    "flicker"
+   ],
+   "grade": "night"
+  },
+  {
+   "t": 44.2,
+   "img": "doc/2026-11-04-urmila/k18_yes.png",
+   "move": "push",
+   "z": [
+    1.05,
+    1.3
+   ],
+   "focus": [
+    50,
+    38
+   ],
+   "fx": [
+    "dust"
+   ]
+  },
+  {
+   "t": 45.8,
+   "in": "flash",
+   "img": "doc/2026-11-04-urmila/k19_storm.png",
+   "move": "push",
+   "fx": [
+    "rain"
+   ],
+   "grade": "night",
+   "shake": [
+    46.0,
+    48.0
+   ]
+  },
+  {
+   "t": 48.6,
+   "in": "fade",
+   "img": "doc/2026-11-04-urmila/k20_sleep.png",
+   "move": "pull",
+   "fx": [
+    "dust",
+    "rays"
+   ],
+   "grade": "night"
+  },
+  {
+   "t": 52.1,
+   "in": "black",
+   "img": "doc/2026-11-04-urmila/k21_lanka.png",
+   "move": "down",
+   "fx": [
+    "smoke",
+    "embers"
+   ],
+   "grade": "night",
+   "shake": [
+    52.4
+   ],
+   "label": {
+    "text": "Lanka",
+    "at": 0.4,
+    "dur": 2.4
+   }
+  },
+  {
+   "t": 55.3,
+   "img": "doc/2026-11-04-urmila/k22_indrajit.png",
+   "punch": true,
+   "z": [
+    1.1,
+    1.25
+   ],
+   "focus": [
+    50,
+    35
+   ],
+   "fx": [
+    "embers"
+   ],
+   "grade": "night",
+   "label": {
+    "text": "Indrajit",
+    "sub": "Ravan ka beta",
+    "at": 0.3,
+    "dur": 1.8
+   }
+  },
+  {
+   "t": 59.6,
+   "img": "doc/2026-11-04-urmila/k23_bow.png",
+   "punch": true,
+   "move": "push",
+   "fx": [
+    "embers",
+    "dust"
+   ],
+   "shake": [
+    59.6,
+    61.4
+   ]
+  },
+  {
+   "t": 61.9,
+   "in": "flash",
+   "img": "doc/2026-11-04-urmila/k24_power.png",
+   "move": "down",
+   "fx": [
+    "dust",
+    "rays"
+   ],
+   "slam": {
+    "text": "Taakat Urmila ki",
+    "at": 2.2,
+    "color": "#ffd27a"
+   }
+  },
+  {
+   "t": 66.0,
+   "in": "fade",
+   "img": "doc/2026-11-04-urmila/k25_wake.png",
+   "move": "push",
+   "focus": [
+    45,
+    35
+   ],
+   "fx": [
+    "rays",
+    "dust"
+   ]
+  },
+  {
+   "t": 69.8,
+   "img": "doc/2026-11-04-urmila/k26_hero.png",
+   "move": "up",
+   "fx": [
+    "rays",
+    "dust"
+   ]
+  },
+  {
+   "t": 72.7,
+   "in": "fade",
+   "img": "doc/2026-11-04-urmila/k27_alone.png",
+   "move": "pull",
+   "z": [
+    1.25,
+    1.0
+   ],
+   "fx": [
+    "dust"
+   ],
+   "grade": "cold"
+  },
+  {
+   "t": 77.0,
+   "in": "black",
+   "kind": "title",
+   "text": "Urmila",
+   "sub": "jo 14 saal soti rahi"
+  }
+ ],
+ "captions": [
+  [
+   1.0,
+   "14 saal ke <b>vanvaas</b> mein"
+  ],
+  [
+   2.7,
+   "<b>Lakshman</b>"
+  ],
+  [
+   3.5,
+   "ek baar bhi <b>nahi soye</b>"
+  ],
+  [
+   4.8,
+   "ek raat bhi nahi"
+  ],
+  [
+   6.5,
+   "par <b>neend</b> yunhi"
+  ],
+  [
+   7.5,
+   "gayab nahi ho jaati"
+  ],
+  [
+   8.6,
+   "kisi ko to woh"
+  ],
+  [
+   9.7,
+   "neend <b>dhoni</b> thi"
+  ],
+  [
+   11.0,
+   "unka naam tha"
+  ],
+  [
+   12.1,
+   "<b>Urmila</b>"
+  ],
+  [
+   12.8,
+   "Sita ki <b>chhoti behen</b>"
+  ],
+  [
+   14.3,
+   "aur Lakshman ki <b>patni</b>"
+  ],
+  [
+   15.7,
+   "jab Lakshman <b>Ram</b> ke saath"
+  ],
+  [
+   17.5,
+   "van ko chale"
+  ],
+  [
+   18.1,
+   "<b>Urmila</b> peechhe reh gayi"
+  ],
+  [
+   19.8,
+   "kehte hain"
+  ],
+  [
+   20.8,
+   "vanvaas ki <b>pehli raat</b>"
+  ],
+  [
+   21.8,
+   "<b>Nidra Devi</b>"
+  ],
+  [
+   22.8,
+   "yaani <b>neend ki devi</b>"
+  ],
+  [
+   24.1,
+   "Lakshman ke paas aayi"
+  ],
+  [
+   25.2,
+   "Lakshman ne <b>haath jode</b>"
+  ],
+  [
+   26.8,
+   "mujhe <b>14 saal</b> ke liye"
+  ],
+  [
+   31.8,
+   "chhod dijiye"
+  ],
+  [
+   32.5,
+   "mujhe apne <b>bhai ki raksha</b>"
+  ],
+  [
+   34.1,
+   "karni hai"
+  ],
+  [
+   34.6,
+   "neend <b>taali nahi</b> ja sakti"
+  ],
+  [
+   37.0,
+   "devi boli"
+  ],
+  [
+   37.9,
+   "bas <b>kisi aur ko</b>"
+  ],
+  [
+   39.3,
+   "saunpi ja sakti hai"
+  ],
+  [
+   40.2,
+   "to Nidra Devi"
+  ],
+  [
+   41.5,
+   "<b>Ayodhya</b> pahunchi"
+  ],
+  [
+   42.4,
+   "Urmila ke paas"
+  ],
+  [
+   43.4,
+   "aur <b>Urmila</b>"
+  ],
+  [
+   44.6,
+   "ne <b>haan</b> kar di"
+  ],
+  [
+   45.9,
+   "jab tak Lakshman"
+  ],
+  [
+   46.8,
+   "van mein <b>pehra</b> dete rahe"
+  ],
+  [
+   48.1,
+   "<b>Urmila</b> mahal mein"
+  ],
+  [
+   49.3,
+   "<b>soti rahi</b>"
+  ],
+  [
+   49.9,
+   "<b>dono</b> ke hisse ki"
+  ],
+  [
+   51.2,
+   "neend"
+  ],
+  [
+   52.2,
+   "<b>Lanka</b> mein"
+  ],
+  [
+   52.9,
+   "Ravan ke bete <b>Indrajit</b> ko"
+  ],
+  [
+   54.2,
+   "ek <b>vardaan</b> mila hua tha"
+  ],
+  [
+   55.4,
+   "use sirf wahi"
+  ],
+  [
+   56.6,
+   "<b>maar</b> sakta tha"
+  ],
+  [
+   57.4,
+   "jo <b>14 saal</b> tak"
+  ],
+  [
+   58.3,
+   "<b>soya na ho</b>"
+  ],
+  [
+   59.7,
+   "Lakshman ke <b>baan</b> ne"
+  ],
+  [
+   61.0,
+   "use <b>gira diya</b>"
+  ],
+  [
+   62.0,
+   "baan <b>Lakshman</b> ka tha"
+  ],
+  [
+   63.7,
+   "par uske peechhe ki"
+  ],
+  [
+   64.2,
+   ""
+  ],
+  [
+   66.1,
+   "jab vanvaas <b>khatam</b> hua"
+  ],
+  [
+   68.0,
+   "tab jaakar"
+  ],
+  [
+   69.2,
+   "<b>Urmila jaagi</b>"
+  ],
+  [
+   69.9,
+   "sabko yaad hai"
+  ],
+  [
+   71.3,
+   "woh <b>bhai</b>"
+  ],
+  [
+   71.6,
+   "jo <b>kabhi nahi soya</b>"
+  ],
+  [
+   72.8,
+   "par us <b>patni</b> ko"
+  ],
+  [
+   74.1,
+   "kaun <b>yaad</b> karta hai"
+  ],
+  [
+   75.0,
+   "jo uske liye"
+  ],
+  [
+   76.0,
+   "<b>soti rahi</b>"
+  ]
+ ]
+}

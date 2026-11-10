@@ -1,0 +1,534 @@
+{
+ "cam": "vshorts/2026-11-03-gyanesh-kumar-rally/cam.mp4",
+ "voice": "vshorts/2026-11-03-gyanesh-kumar-rally/voice.wav",
+ "music": "vshorts/music/Faceoff.mp3",
+ "musicVol": 0.09,
+ "pieces": "auto",
+ "noise": -30,
+ "gap": 0.28,
+ "accent": "#FF5A36",
+ "kicker": "Delhi · 1 Nov rally",
+ "title": "Gyanesh Kumar ko<br/><b>hata</b> sakte hain?",
+ "end": "Aapki raay? Comment karo 👇",
+ "captions": [
+  [
+   0.0,
+   "Rahul Gandhi <b>chilla-chilla</b> kar"
+  ],
+  [
+   1.84,
+   "kehte hain"
+  ],
+  [
+   2.36,
+   "<b>Gyanesh Kumar</b> ka"
+  ],
+  [
+   3.08,
+   "<b>istifa</b> chahiye"
+  ],
+  [
+   3.88,
+   "Lekin woh achhe se"
+  ],
+  [
+   5.34,
+   "jaante hain ki"
+  ],
+  [
+   5.82,
+   "Gyanesh Kumar ka istifa"
+  ],
+  [
+   6.74,
+   "na toh <b>woh</b> le sakte"
+  ],
+  [
+   7.68,
+   "na hi <b>Narendra Modi</b>"
+  ],
+  [
+   9.0,
+   "Kyunki Gyanesh Kumar"
+  ],
+  [
+   10.2,
+   "koi raaste par chalta"
+  ],
+  [
+   10.9,
+   "aadmi nahi hain"
+  ],
+  [
+   12.06,
+   "woh India ke"
+  ],
+  [
+   12.56,
+   "<b>Chief Election Commissioner</b>"
+  ],
+  [
+   14.0,
+   "Aur CEC ke paas"
+  ],
+  [
+   15.6,
+   "woh <b>same power</b>"
+  ],
+  [
+   16.64,
+   "jo ek <b>Supreme Court</b>"
+  ],
+  [
+   17.56,
+   "ke judge ke paas hoti hai"
+  ],
+  [
+   19.04,
+   "Yaani aap unhe"
+  ],
+  [
+   20.18,
+   "aise hi <b>impeach</b>"
+  ],
+  [
+   20.78,
+   "nahi kar sakte"
+  ],
+  [
+   21.74,
+   "Woh aapki sarkar ke"
+  ],
+  [
+   22.88,
+   "<b>mantri</b> nahi hain"
+  ],
+  [
+   23.56,
+   "jinhe aap jab chahein"
+  ],
+  [
+   24.52,
+   "<b>nikaal</b> sakte hain"
+  ],
+  [
+   25.52,
+   "CEC ko Indian Constitution"
+  ],
+  [
+   28.0,
+   "ke <b>Article 324</b>"
+  ],
+  [
+   29.22,
+   "ke hisaab se"
+  ],
+  [
+   29.72,
+   "woh same powers"
+  ],
+  [
+   30.94,
+   "jo <b>Supreme Court judge</b>"
+  ],
+  [
+   32.28,
+   "ko milti hain"
+  ],
+  [
+   32.8,
+   "Aur CEC ko"
+  ],
+  [
+   34.46,
+   "unki <b>kursi</b> se"
+  ],
+  [
+   35.24,
+   "hatane ke liye"
+  ],
+  [
+   35.86,
+   "aapko <b>thos saboot</b>"
+  ],
+  [
+   37.24,
+   "chahiye <b>misconduct</b> ke"
+  ],
+  [
+   38.82,
+   "Uske baad"
+  ],
+  [
+   39.34,
+   "<b>Rajya Sabha</b> aur <b>Lok Sabha</b>"
+  ],
+  [
+   40.62,
+   "dono House mein"
+  ],
+  [
+   41.38,
+   "<b>majority</b> chahiye"
+  ],
+  [
+   42.84,
+   "Aur uske baad"
+  ],
+  [
+   43.32,
+   "woh bill jab"
+  ],
+  [
+   43.88,
+   "<b>President</b> sign karenge"
+  ],
+  [
+   44.94,
+   "tab jaake aap"
+  ],
+  [
+   45.78,
+   "CEC ko <b>hata</b> sakte hain"
+  ],
+  [
+   47.98,
+   "Haal hi mein"
+  ],
+  [
+   48.54,
+   "<b>1 November</b> ki rally mein"
+  ],
+  [
+   49.64,
+   "Rahul Gandhi ne"
+  ],
+  [
+   50.28,
+   "<b>ek lakh</b> se zyada logon ko"
+  ],
+  [
+   51.24,
+   "Delhi mein ikattha kiya"
+  ],
+  [
+   52.24,
+   "Jiski wajah se"
+  ],
+  [
+   53.18,
+   "Delhi ke <b>traders</b> ne"
+  ],
+  [
+   55.44,
+   "Rahul Gandhi se"
+  ],
+  [
+   55.82,
+   "<b>guzaarish</b> ki ki"
+  ],
+  [
+   56.96,
+   "is rally ki wajah se"
+  ],
+  [
+   58.1,
+   "unka <b>Diwali</b> ka business"
+  ],
+  [
+   58.98,
+   "affect ho raha hai"
+  ],
+  [
+   59.78,
+   "Ek estimate ke mutabik"
+  ],
+  [
+   61.14,
+   "<b>roz 10-12 hazaar crore</b>"
+  ],
+  [
+   62.52,
+   "ka nuksaan ho raha hai"
+  ]
+ ],
+ "inserts": [
+  {
+   "t": 2.36,
+   "d": 2.6,
+   "kind": "vs",
+   "img": "vshorts/2026-11-03-gyanesh-kumar-rally/rahul.png",
+   "img2": "vshorts/2026-11-03-gyanesh-kumar-rally/gyanesh.jpg",
+   "a": {
+    "big": "Rahul<br/>Gandhi",
+    "small": "Leader of Opposition"
+   },
+   "b": {
+    "big": "Gyanesh<br/>Kumar",
+    "small": "Chief Election Commissioner"
+   },
+   "credit": "Photos: Wikimedia Commons (CC BY 4.0 / GODL-India)"
+  },
+  {
+   "t": 7.68,
+   "d": 1.6,
+   "kind": "split",
+   "img": "vshorts/2026-11-03-gyanesh-kumar-rally/modi.jpg",
+   "move": "in",
+   "label": "PM Modi bhi nahi",
+   "credit": "Photo: Prime Minister's Office / Wikimedia Commons · GODL-India",
+   "sfx": "pop"
+  },
+  {
+   "t": 9.6,
+   "d": 2.4,
+   "kind": "full",
+   "img": "vshorts/2026-11-03-gyanesh-kumar-rally/gk_press.jpg",
+   "move": "in",
+   "label": "Gyanesh Kumar · CEC",
+   "credit": "Photo: Election Commission of India / Wikimedia Commons · GODL-India"
+  },
+  {
+   "t": 12.06,
+   "d": 2.3,
+   "kind": "news",
+   "top": true,
+   "img": "vshorts/2026-11-03-gyanesh-kumar-rally/shot_wiki_gk.png",
+   "src": "Wikipedia",
+   "hl": [
+    [
+     0.335,
+     0.335,
+     0.135,
+     0.05,
+     0.4
+    ],
+    [
+     0.015,
+     0.39,
+     0.21,
+     0.055,
+     0.7
+    ]
+   ],
+   "credit": "Wikipedia · en.wikipedia.org/wiki/Gyanesh_Kumar",
+   "ar": 1.75
+  },
+  {
+   "t": 14.5,
+   "d": 4.2,
+   "kind": "split",
+   "img": "vshorts/2026-11-03-gyanesh-kumar-rally/supreme_court.jpg",
+   "move": "left",
+   "label": "CEC = SC Judge jaisi power",
+   "credit": "Photo: Subhashish Panigrahi / Wikimedia Commons · CC BY-SA 4.0"
+  },
+  {
+   "t": 21.74,
+   "d": 3.5,
+   "kind": "compare",
+   "img": "vshorts/2026-11-03-gyanesh-kumar-rally/parliament.jpg",
+   "label": "Fark samjho",
+   "a": {
+    "big": "MANTRI",
+    "small": "sarkar jab chahe hata de",
+    "tone": "good"
+   },
+   "b": {
+    "big": "CEC",
+    "small": "aise nahi hata sakte",
+    "tone": "bad"
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "t": 25.52,
+   "d": 3.4,
+   "kind": "news",
+   "top": true,
+   "img": "vshorts/2026-11-03-gyanesh-kumar-rally/shot_art324.png",
+   "src": "Constitution of India",
+   "hl": [
+    [
+     0.04,
+     0.53,
+     0.13,
+     0.2,
+     0.5
+    ]
+   ],
+   "credit": "constitutionofindia.net · Article 324"
+  },
+  {
+   "t": 29.0,
+   "d": 4.4,
+   "kind": "law",
+   "label": "Article 324(5)",
+   "a": {
+    "big": "“…the Chief Election Commissioner shall not be <u>removed from his office</u> except in like manner and on the like grounds as a <u>Judge of the Supreme Court</u>…”",
+    "small": "CONSTITUTION OF INDIA · ART. 324(5)"
+   },
+   "sfx": "shutter"
+  },
+  {
+   "t": 35.86,
+   "d": 2.9,
+   "kind": "stat",
+   "img": "vshorts/2026-11-03-gyanesh-kumar-rally/supreme_court.jpg",
+   "label": "Step 1",
+   "a": {
+    "big": "SABOOT",
+    "small": "misconduct ke thos saboot"
+   },
+   "sfx": "stamp"
+  },
+  {
+   "t": 38.82,
+   "d": 3.9,
+   "kind": "news",
+   "top": true,
+   "img": "vshorts/2026-11-03-gyanesh-kumar-rally/shot_air_rejected.png",
+   "src": "News On AIR · 7 Apr 2026",
+   "label": "Step 2 · dono House",
+   "hl": [
+    [
+     0.575,
+     0.062,
+     0.405,
+     0.042,
+     0.5
+    ],
+    [
+     0.01,
+     0.104,
+     0.66,
+     0.042,
+     0.9
+    ]
+   ],
+   "stamp": "REJECT",
+   "credit": "newsonair.gov.in · 7 Apr 2026",
+   "ar": 1.3076923076923077
+  },
+  {
+   "t": 42.84,
+   "d": 4.3,
+   "kind": "split",
+   "img": "vshorts/2026-11-03-gyanesh-kumar-rally/rashtrapati.jpg",
+   "move": "in",
+   "label": "Step 3 · President ka sign",
+   "credit": "Photo: Abuh98 / Wikimedia Commons · CC BY-SA 4.0"
+  },
+  {
+   "t": 47.98,
+   "d": 2.2,
+   "kind": "news",
+   "img": "vshorts/2026-11-03-gyanesh-kumar-rally/shot_outlook_rally.png",
+   "src": "Outlook · 2 Nov 2026",
+   "hl": [
+    [
+     0.415,
+     0.14,
+     0.565,
+     0.13,
+     0.35
+    ],
+    [
+     0.316,
+     0.27,
+     0.22,
+     0.13,
+     0.8
+    ]
+   ],
+   "credit": "outlookindia.com · 2 Nov 2026"
+  },
+  {
+   "t": 50.28,
+   "d": 2.0,
+   "kind": "full",
+   "img": "vshorts/2026-11-03-gyanesh-kumar-rally/ramlila_crowd.jpg",
+   "move": "out",
+   "label": "Ramlila Maidan",
+   "credit": "File photo 2011 · Hemant banswal / Wikimedia Commons · CC BY-SA 4.0"
+  },
+  {
+   "t": 53.18,
+   "d": 3.7,
+   "kind": "split",
+   "img": "vshorts/2026-11-03-gyanesh-kumar-rally/chandni.jpg",
+   "move": "right",
+   "label": "Delhi ke traders naraz",
+   "credit": "Photo: Pecha tenzin / Wikimedia Commons · CC0"
+  },
+  {
+   "t": 56.96,
+   "d": 2.8,
+   "kind": "news",
+   "top": true,
+   "img": "vshorts/2026-11-03-gyanesh-kumar-rally/shot_zoom_loss.png",
+   "src": "Zoom News · 2 Nov 2026",
+   "label": "CTI ka daava",
+   "hl": [
+    [
+     0.32,
+     0.135,
+     0.46,
+     0.1,
+     0.3
+    ],
+    [
+     0.654,
+     0.38,
+     0.22,
+     0.085,
+     0.8
+    ],
+    [
+     0.766,
+     0.48,
+     0.2,
+     0.085,
+     1.2
+    ]
+   ],
+   "credit": "zoomnews.in · 2 Nov 2026"
+  },
+  {
+   "t": 60.2,
+   "d": 3.6,
+   "kind": "stat",
+   "img": "vshorts/2026-11-03-gyanesh-kumar-rally/chandni.jpg",
+   "label": "Roz ka nuksaan?",
+   "a": {
+    "big": "",
+    "count": 12000,
+    "pre": "₹",
+    "post": " CR",
+    "small": "tak · traders body CTI ka daava",
+    "tone": "bad"
+   },
+   "sub": "Dhanteras 6 Nov · Diwali 8 Nov",
+   "sfx": "riser"
+  }
+ ],
+ "sfx": [
+  [
+   3.08,
+   "hit",
+   0.3
+  ],
+  [
+   45.78,
+   "hit",
+   0.25
+  ]
+ ],
+ "thumb": {
+  "img": "vshorts/2026-11-03-gyanesh-kumar-rally/thumb_top.jpg",
+  "face": 21.0,
+  "text": "Rahul vs <b>CEC</b><br/>asli sach?",
+  "stamp": "ART 324",
+  "kicker": "Rahul Gandhi vs Gyanesh Kumar"
+ }
+}

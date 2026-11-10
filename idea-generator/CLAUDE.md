@@ -13,14 +13,14 @@ the user reads, plus final scripts that video-studio turns into videos (`../docs
 | **Curious Tail** (@curioustail8838, user's own account) | Real stories behind movies, Indian history, mythology (43% female audience) | politics, protests, crime gossip |
 | **Movies Fanatic** (@moviesfanatic4616) | Films explained in Hindi: endings, hidden details, Korean originals | real-history deep dives |
 
-Current plan: `strategy/30-day-revival-plan-2026-10-24.md` (Oct 24 – Nov 22, 2026). A shared event
+Current plan: `strategy/channel-report-2026-11-06.md` §4 (revival weeks 7 Nov – 6 Dec 2026; supersedes the 24 Oct 30-day plan's calendar). A shared event
 (e.g. Ramayana) can go on two channels, each from its own angle.
 
 ## Rules
 
 - Re-fetch stats before suggesting: `../video-studio/.venv/bin/yt-dlp` (flat playlist JSON into
   `channels/<channel>/data/`). YouTube Studio analytics go through the Chrome extension (all 3 Google
-  accounts are logged in; switch via avatar → Switch account; click the analytics tabs, direct URLs render blank).
+  accounts are logged in; switch via avatar → Switch account; the overview URL renders blank, but after switching account the Advanced-mode `.../analytics/tab-overview/period-default/explore?entity_id=<channel id>&time_period=4_weeks|lifetime&dimension=VIDEO&t_metrics=...` URL loads a per-video table).
 - Facts in ideas are "as reported" until verified; mark unverified ones. Never invent numbers.
 - Titles and thumbnail text in Hinglish (Roman script).
 

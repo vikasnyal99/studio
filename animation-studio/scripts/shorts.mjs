@@ -29,8 +29,10 @@ const modes = sc.map((s, i) => [s.t, i + 1 < sc.length ? sc[i + 1].t : scenes.du
 // the finished video goes into public/ before bundling (the bundle snapshots public/)
 const pub = path.join('public', 'jobs', video);
 fs.mkdirSync(pub, {recursive: true});
-const src = path.join(vdir, 'output', 'final.mp4');
-const dst = path.join(pub, 'final.mp4');
+// shorts.json may name another source file (e.g. the version actually uploaded): {"source": "shorts_src/x.mp4"}
+const srcRel = JSON.parse(fs.readFileSync(path.join(vdir, 'shorts.json'), 'utf8')).source ?? 'output/final.mp4';
+const src = path.join(vdir, srcRel);
+const dst = path.join(pub, path.basename(srcRel));
 if (!fs.existsSync(dst) || fs.statSync(dst).mtimeMs < fs.statSync(src).mtimeMs) fs.copyFileSync(src, dst);
 const serveUrl = await bundle({entryPoint: path.resolve('src/index.ts')});
 // each bundle is a full copy of public/ (~2.5 GB); 70 left in /tmp filled the disk on 31 Oct 2026
@@ -38,7 +40,7 @@ process.on('exit', () => { try { fs.rmSync(serveUrl, {recursive: true, force: tr
 const out = path.join(vdir, 'output', 'shorts');
 fs.mkdirSync(out, {recursive: true});
 for (const name of only.length ? only : Object.keys(shorts)) {
-  const spec = {modes, ...shorts[name], video: `jobs/${video}/final.mp4`};
+  const spec = {modes, ...shorts[name], video: `jobs/${video}/${path.basename(srcRel)}`};
   const inputProps = {spec};
   const composition = await selectComposition({serveUrl, id: 'ShortCut', inputProps});
   if (still) {

@@ -1,0 +1,229 @@
+{
+ "lk_shadow": {
+  "head": {
+   "src": "puppet/urmila/lk_shadow/head.png",
+   "w": 352,
+   "h": 439,
+   "top": [
+    122,
+    26
+   ],
+   "bottom": [
+    193,
+    411
+   ],
+   "centre": [
+    168,
+    225
+   ],
+   "left": [
+    89,
+    99
+   ],
+   "right": [
+    258,
+    99
+   ]
+  },
+  "torso": {
+   "src": "puppet/urmila/lk_shadow/torso.png",
+   "w": 451,
+   "h": 578,
+   "top": [
+    190,
+    33
+   ],
+   "bottom": [
+    306,
+    543
+   ],
+   "centre": [
+    233,
+    272
+   ],
+   "left": [
+    87,
+    129
+   ],
+   "right": [
+    348,
+    129
+   ]
+  },
+  "uarm_a": {
+   "src": "puppet/urmila/lk_shadow/uarm_a.png",
+   "w": 142,
+   "h": 264,
+   "top": [
+    86,
+    17
+   ],
+   "bottom": [
+    36,
+    245
+   ],
+   "centre": [
+    65,
+    124
+   ],
+   "left": [
+    42,
+    60
+   ],
+   "right": [
+    123,
+    60
+   ]
+  },
+  "uarm_b": {
+   "src": "puppet/urmila/lk_shadow/uarm_b.png",
+   "w": 142,
+   "h": 268,
+   "top": [
+    86,
+    17
+   ],
+   "bottom": [
+    38,
+    249
+   ],
+   "centre": [
+    67,
+    128
+   ],
+   "left": [
+    43,
+    61
+   ],
+   "right": [
+    123,
+    61
+   ]
+  },
+  "bow": {
+   "src": "puppet/urmila/lk_shadow/bow.png",
+   "w": 187,
+   "h": 1008,
+   "top": [
+    74,
+    55
+   ],
+   "bottom": [
+    52,
+    952
+   ],
+   "centre": [
+    91,
+    514
+   ],
+   "left": [
+    58,
+    225
+   ],
+   "right": [
+    146,
+    225
+   ]
+  },
+  "farm_fist": {
+   "src": "puppet/urmila/lk_shadow/farm_fist.png",
+   "w": 221,
+   "h": 287,
+   "top": [
+    43,
+    18
+   ],
+   "bottom": [
+    161,
+    267
+   ],
+   "centre": [
+    94,
+    159
+   ],
+   "left": [
+    18,
+    65
+   ],
+   "right": [
+    81,
+    65
+   ]
+  },
+  "legs": {
+   "src": "puppet/urmila/lk_shadow/legs.png",
+   "w": 661,
+   "h": 512,
+   "top": [
+    332,
+    30
+   ],
+   "bottom": [
+    341,
+    480
+   ],
+   "centre": [
+    366,
+    278
+   ],
+   "left": [
+    238,
+    115
+   ],
+   "right": [
+    588,
+    115
+   ]
+  },
+  "farm_open": {
+   "src": "puppet/urmila/lk_shadow/farm_open.png",
+   "w": 255,
+   "h": 268,
+   "top": [
+    45,
+    18
+   ],
+   "bottom": [
+    142,
+    249
+   ],
+   "centre": [
+    101,
+    160
+   ],
+   "left": [
+    14,
+    62
+   ],
+   "right": [
+    76,
+    62
+   ]
+  },
+  "namaste": {
+   "src": "puppet/urmila/lk_shadow/namaste.png",
+   "w": 425,
+   "h": 304,
+   "top": [
+    224,
+    19
+   ],
+   "bottom": [
+    210,
+    283
+   ],
+   "centre": [
+    214,
+    189
+   ],
+   "left": [
+    190,
+    69
+   ],
+   "right": [
+    251,
+    69
+   ]
+  }
+ }
+}

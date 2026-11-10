@@ -12,15 +12,28 @@ import {
 export type Insert = {
   t: number;                 // recording second it starts
   d: number;                 // seconds on screen (output time)
-  kind: 'split' | 'full' | 'stat' | 'compare' | 'timeline' | 'quote';
+  // news: article screenshot as a paper card (marker highlights `hl`, outlet chip `src`), in the top panel if `top`
+  // law: statute text (a.big, <u>..</u> phrases get marker-highlighted one by one), a.small = citation
+  // vs: two portraits face off (img vs img2, names a.big / b.big, roles a.small / b.small)
+  kind: 'split' | 'full' | 'stat' | 'compare' | 'timeline' | 'quote' | 'news' | 'law' | 'vs';
   img?: string;              // public/ path
+  img2?: string;
+  vid?: string;              // split/full: a muted video clip instead of the picture (public/ path), from `vidFrom` s
+  vidFrom?: number;
+  credit?: string;           // real photo/screenshot credit (replaces the AI tag)
+  src?: string;              // news: outlet + date chip
+  top?: boolean;             // news: show in the top panel, speaker below
+  hl?: [number, number, number, number, number?][]; // news: marker boxes x,y,w,h as 0-1 of the image, + delay s
+  stamp?: string;            // news/law: rubber stamp text
+  focus?: [number, number];  // news: zoom target 0-1 (default first highlight centre)
+  ar?: number;               // news: image width/height, keeps tall cards inside the panel
   move?: 'in' | 'out' | 'left' | 'right' | 'up' | 'down';
   label?: string;            // kicker chip
   title?: string;            // big line
   sub?: string;
   items?: {t: number; head: string; text: string; tone?: 'good' | 'bad'}[]; // timeline rows (t = recording sec)
-  a?: {big: string; small: string; tone?: 'good' | 'bad'}; // compare / stat values
-  b?: {big: string; small: string; tone?: 'good' | 'bad'};
+  a?: {big: string; small: string; tone?: 'good' | 'bad'; count?: number; pre?: string; post?: string}; // compare / stat values
+  b?: {big: string; small: string; tone?: 'good' | 'bad'; count?: number; pre?: string; post?: string};
   sfx?: string | false;
 };
 
@@ -78,7 +91,7 @@ const ease = Easing.bezier(0.22, 1, 0.36, 1);
 // split inserts push the speaker into the lower part of the frame
 const splitAt = (s: VShortSpec, sec: number) => {
   for (const i of s.inserts) {
-    if (i.kind !== 'split') continue;
+    if (i.kind !== 'split' && !(i.kind === 'news' && i.top)) continue;
     const a = toOut(s, i.t);
     const k = Math.min(interpolate(sec, [a, a + 0.35], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: ease}),
       interpolate(sec, [a + i.d - 0.35, a + i.d], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: ease}));
@@ -140,10 +153,114 @@ const Chip: React.FC<{text: string; color?: string; style?: React.CSSProperties}
     fontFamily: 'Inter', fontWeight: 900, fontSize: 30, letterSpacing: 2, textTransform: 'uppercase', ...style}}>{text}</div>
 );
 
-const AiTag: React.FC<{text?: string}> = ({text}) => (
-  <div style={{position: 'absolute', right: 28, top: 28, padding: '6px 14px', borderRadius: 8, background: 'rgba(0,0,0,.55)',
-    color: 'rgba(255,255,255,.8)', fontFamily: 'Inter', fontWeight: 600, fontSize: 22}}>{text ?? 'AI illustration'}</div>
+const AiTag: React.FC<{text?: string; credit?: string}> = ({text, credit}) => (credit || text ?
+  <div style={{position: 'absolute', right: 24, bottom: credit ? 18 : undefined, top: credit ? undefined : 28, padding: '5px 12px', borderRadius: 8,
+    background: 'rgba(0,0,0,.55)', color: 'rgba(255,255,255,.8)', fontFamily: 'Inter', fontWeight: 600, fontSize: credit ? 18 : 22,
+    maxWidth: 700, textAlign: 'right'}}>{credit ?? text}</div> : null
 );
+
+const Picture: React.FC<{i: Insert; f: number; dur: number}> = ({i, f, dur}) => (i.vid
+  ? <OffthreadVideo src={staticFile(i.vid)} startFrom={Math.round((i.vidFrom ?? 0) * FPS)} muted
+    style={{width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${interpolate(f, [0, dur], [1.02, 1.1])})`}} />
+  : <KenBurns src={i.img!} f={f} dur={dur} move={i.move} />);
+
+// an article screenshot as a paper card: tilt-in, slow push to the highlight, yellow marker sweeps, stamp
+const NewsCard: React.FC<{s: VShortSpec; i: Insert; f: number; dur: number; h: number}> = ({s, i, f, dur, h}) => {
+  const k = spring({frame: f, fps: FPS, config: {damping: 15, stiffness: 120}});
+  const hl = i.hl ?? [];
+  const cw = Math.min(1000, i.ar ? (h < 1500 ? 700 : 1300) * i.ar : 1000);
+  const [fx, fy] = i.focus ?? (hl[0] ? [hl[0][0] + hl[0][2] / 2, hl[0][1] + hl[0][3] / 2] : [0.5, 0.4]);
+  const push = interpolate(f, [8, dur], [1, 1.07], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.inOut(Easing.quad)});
+  const st = f - Math.round(((hl.length ? Math.max(...hl.map((b) => b[4] ?? 0.6)) : 0.6) + 0.7) * FPS);
+  return (
+    <AbsoluteFill style={{overflow: 'hidden'}}>
+      <AbsoluteFill style={{filter: 'blur(30px) brightness(.35) saturate(.8)', transform: 'scale(1.3)'}}>
+        <Img src={staticFile(i.img!)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+      </AbsoluteFill>
+      <AbsoluteFill style={{background: `radial-gradient(circle at 50% 45%, ${(s.accent ?? YEL)}26 0%, rgba(0,0,0,0) 65%)`}} />
+      <div style={{position: 'absolute', left: 540 - cw / 2, width: cw, top: h * (h < 1500 ? 0.55 : 0.5), transform: `translateY(-50%) rotate(${(1 - k) * -6}deg) scale(${(0.7 + 0.3 * k) * push})`,
+        transformOrigin: `${Math.min(0.65, Math.max(0.35, fx)) * 100}% ${fy * 100}%`, opacity: Math.min(1, k * 1.6)}}>
+        <div style={{position: 'relative', background: '#fff', padding: 10, borderRadius: 10, boxShadow: '0 30px 80px rgba(0,0,0,.75)'}}>
+          <div style={{position: 'relative'}}>
+          <Img src={staticFile(i.img!)} style={{width: '100%', display: 'block', borderRadius: 4}} />
+          {hl.map(([x, y, w, hh, at], n) => {
+            const p = interpolate(f, [Math.round((at ?? 0.6) * FPS), Math.round((at ?? 0.6) * FPS) + 10], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: ease});
+            return <div key={n} style={{position: 'absolute', left: `${x * 100}%`, top: `${y * 100}%`,
+              width: `${w * p * 100}%`, height: `${hh * 100}%`, background: 'rgba(255,216,74,.42)', mixBlendMode: 'multiply', borderRadius: 4}} />;
+          })}
+          {hl.map(([x, y, w, hh, at], n) => {
+            const p = interpolate(f, [Math.round((at ?? 0.6) * FPS) + 6, Math.round((at ?? 0.6) * FPS) + 18], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+            return <div key={`u${n}`} style={{position: 'absolute', left: `${x * 100}%`, top: `calc(${(y + hh) * 100}% + 6px)`, width: `${w * p * 100}%`, height: 7,
+              background: RED, borderRadius: 4}} />;
+          })}
+          </div>
+        </div>
+        {i.src ? <div style={{position: 'absolute', left: 0, top: -64, transform: `translateX(${interpolate(spring({frame: f - 6, fps: FPS}), [0, 1], [-600, 0])}px)`}}>
+          <Chip text={i.src} color={s.accent ?? YEL} /></div> : null}
+        {i.stamp && st > 0 ? <div style={{position: 'absolute', right: 30, bottom: -50, transform: `rotate(-10deg) scale(${interpolate(spring({frame: st, fps: FPS, config: {damping: 9}}), [0, 1], [2.2, 1])})`,
+          opacity: Math.min(1, st / 4), padding: '8px 26px', border: `8px solid ${RED}`, color: RED, fontFamily: 'Bang', fontSize: 78, borderRadius: 14,
+          background: 'rgba(255,255,255,.92)', letterSpacing: 2}}>{i.stamp}</div> : null}
+      </div>
+      {i.label ? <div style={{position: 'absolute', left: 40, bottom: 34}}>
+        <Chip text={i.label} color="#fff" style={{transform: `translateY(${interpolate(spring({frame: f - 12, fps: FPS}), [0, 1], [120, 0])}px)`}} /></div> : null}
+    </AbsoluteFill>
+  );
+};
+
+// statute text: marker sweeps over each <u>..</u> phrase in turn
+const Law: React.FC<{s: VShortSpec; i: Insert; f: number}> = ({s, i, f}) => {
+  const parts = (i.a?.big ?? '').split(/<u>|<\/u>/);
+  let mark = 0;
+  return (
+    <div style={{marginTop: 40, padding: '44px 44px 50px', borderRadius: 22, background: '#F4EFE2', color: '#1A1A1A',
+      boxShadow: '0 30px 80px rgba(0,0,0,.6)', transform: `scale(${spring({frame: f - 4, fps: FPS, config: {damping: 15}})})`, position: 'relative'}}>
+      <div style={{fontFamily: 'Inter', fontWeight: 900, fontSize: 30, letterSpacing: 3, color: '#8A1C1C'}}>{i.a?.small}</div>
+      <div style={{marginTop: 18, fontFamily: 'Serif', fontSize: 54, lineHeight: 1.3}}>
+        {parts.map((t, n) => {
+          if (n % 2 === 0) return <span key={n}>{t}</span>;
+          const at = Math.round((0.9 + mark++ * 1.1) * FPS);
+          const p = interpolate(f, [at, at + 14], [0, 100], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+          return <span key={n} style={{backgroundImage: `linear-gradient(90deg, rgba(255,205,40,.85) ${p}%, transparent ${p}%)`, padding: '0 4px', borderRadius: 4}}>{t}</span>;
+        })}
+      </div>
+      {i.stamp && f > 3.2 * FPS ? <div style={{position: 'absolute', right: 30, bottom: -46, transform: `rotate(-9deg) scale(${interpolate(spring({frame: f - Math.round(3.2 * FPS), fps: FPS, config: {damping: 9}}), [0, 1], [2.2, 1])})`,
+        padding: '8px 24px', border: `8px solid ${RED}`, color: RED, fontFamily: 'Bang', fontSize: 70, borderRadius: 14, background: 'rgba(255,255,255,.95)'}}>{i.stamp}</div> : null}
+    </div>
+  );
+};
+
+// two portraits slam in from both sides, VS badge
+const Versus: React.FC<{s: VShortSpec; i: Insert; f: number}> = ({s, i, f}) => {
+  const L = spring({frame: f, fps: FPS, config: {damping: 13, stiffness: 150}});
+  const R = spring({frame: f - 5, fps: FPS, config: {damping: 13, stiffness: 150}});
+  const V = spring({frame: f - 11, fps: FPS, config: {damping: 8, stiffness: 200}});
+  const side = (img: string, v: Insert['a'], k: number, left: boolean) => (
+    <div style={{position: 'absolute', top: 0, bottom: 0, width: 560, [left ? 'left' : 'right']: -10, overflow: 'hidden',
+      clipPath: left ? 'polygon(0 0, 100% 0, 88% 100%, 0 100%)' : 'polygon(12% 0, 100% 0, 100% 100%, 0 100%)',
+      transform: `translateX(${(1 - k) * (left ? -620 : 620)}px)`}}>
+      <Img src={staticFile(img)} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 20%',
+        transform: `scale(${interpolate(f, [0, i.d * FPS], [1.08, 1.18])})`, filter: 'contrast(1.08) saturate(1.05)'}} />
+      <AbsoluteFill style={{background: `linear-gradient(180deg, rgba(0,0,0,0) 45%, ${left ? 'rgba(10,40,120,.85)' : 'rgba(140,10,10,.85)'} 100%)`}} />
+      <div style={{position: 'absolute', left: left ? 40 : 90, right: left ? 90 : 40, bottom: 90, textAlign: left ? 'left' : 'right'}}>
+        <div style={{fontFamily: 'Inter', fontWeight: 900, fontSize: 64, color: '#fff', lineHeight: 1, textShadow: '0 4px 20px rgba(0,0,0,.8)'}}
+          dangerouslySetInnerHTML={html(v?.big ?? '')} />
+        <div style={{fontFamily: 'Inter', fontWeight: 800, fontSize: 28, color: YEL, marginTop: 10, letterSpacing: 1.5, textTransform: 'uppercase'}}>{v?.small}</div>
+      </div>
+    </div>
+  );
+  return (
+    <AbsoluteFill style={{background: '#000'}}>
+      {side(i.img!, i.a, L, true)}
+      {side(i.img2!, i.b, R, false)}
+      <div style={{position: 'absolute', left: 540, top: 1060, transform: `translate(-50%, -50%) scale(${interpolate(V, [0, 1], [3, 1])}) rotate(-8deg)`,
+        opacity: Math.min(1, V * 2), fontFamily: 'Bang', fontSize: 190, color: YEL, textShadow: '0 0 40px rgba(0,0,0,.9), 6px 6px 0 #000'}}>VS</div>
+      {i.title ? <div style={{position: 'absolute', left: 50, right: 50, top: 250, textAlign: 'center', fontFamily: 'Inter', fontWeight: 900, fontSize: 84,
+        lineHeight: 1.02, color: '#fff', textShadow: '0 6px 30px rgba(0,0,0,.95)', opacity: interpolate(f, [14, 22], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})}}
+        dangerouslySetInnerHTML={html(i.title)} /> : null}
+      {i.credit ? <AiTag credit={i.credit} /> : null}
+    </AbsoluteFill>
+  );
+};
 
 const InsertLayer: React.FC<{s: VShortSpec; i: Insert}> = ({s, i}) => {
   const f = useCurrentFrame();
@@ -159,8 +276,8 @@ const InsertLayer: React.FC<{s: VShortSpec; i: Insert}> = ({s, i}) => {
       <AbsoluteFill>
         <div style={{position: 'absolute', left: 0, top: 0, width: 1080, height: 1060, overflow: 'hidden',
           transform: `translateY(${y + hide}px)`, boxShadow: '0 18px 50px rgba(0,0,0,.6)', borderBottom: `8px solid ${s.accent ?? YEL}`}}>
-          <KenBurns src={i.img!} f={f} dur={dur} move={i.move} />
-          <AiTag text={s.ai} />
+          <Picture i={i} f={f} dur={dur} />
+          <AiTag text={i.credit ? undefined : s.ai} credit={i.credit} />
           {i.label ? <div style={{position: 'absolute', left: 40, bottom: 40}}>
             <Chip text={i.label} color={s.accent ?? YEL} style={{transform: `translateX(${interpolate(spring({frame: f - 8, fps: FPS}), [0, 1], [-500, 0])}px)`}} />
           </div> : null}
@@ -174,10 +291,10 @@ const InsertLayer: React.FC<{s: VShortSpec; i: Insert}> = ({s, i}) => {
     return (
       <AbsoluteFill style={{opacity: outK}}>
         <AbsoluteFill style={{transform: `scale(${sc})`, opacity: Math.min(1, inK * 1.4)}}>
-          <KenBurns src={i.img!} f={f} dur={dur} move={i.move} />
+          <Picture i={i} f={f} dur={dur} />
         </AbsoluteFill>
         <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,.35) 0%, rgba(0,0,0,0) 25%, rgba(0,0,0,0) 55%, rgba(0,0,0,.7) 100%)'}} />
-        <AiTag text={s.ai} />
+        <AiTag text={i.credit ? undefined : s.ai} credit={i.credit} />
         {i.label || i.title ? <div style={{position: 'absolute', left: 60, right: 60, top: 230}}>
           {i.label ? <Chip text={i.label} color={s.accent ?? YEL} style={{transform: `translateX(${interpolate(spring({frame: f - 6, fps: FPS}), [0, 1], [-700, 0])}px)`}} /> : null}
           {i.title ? <div style={{marginTop: 22, fontFamily: 'Inter', fontWeight: 900, fontSize: 92, lineHeight: 1.02, color: '#fff',
@@ -188,6 +305,24 @@ const InsertLayer: React.FC<{s: VShortSpec; i: Insert}> = ({s, i}) => {
       </AbsoluteFill>
     );
   }
+
+  if (i.kind === 'news') {
+    const hide = i.top ? interpolate(f, [dur - 10, dur], [0, -1100], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: ease}) : 0;
+    const y = i.top ? interpolate(inK, [0, 1], [-1100, 0]) : 0;
+    const H = i.top ? 1060 : 1920;
+    return (
+      <AbsoluteFill style={{opacity: i.top ? 1 : outK}}>
+        <div style={{position: 'absolute', left: 0, top: 0, width: 1080, height: H, overflow: 'hidden', transform: `translateY(${y + hide}px)`,
+          borderBottom: i.top ? `8px solid ${s.accent ?? YEL}` : undefined, boxShadow: i.top ? '0 18px 50px rgba(0,0,0,.6)' : undefined}}>
+          <NewsCard s={s} i={i} f={f} dur={dur} h={H} />
+          {i.credit ? <AiTag credit={i.credit} /> : null}
+        </div>
+        {!i.top ? <AbsoluteFill style={{background: '#fff', opacity: flash}} /> : null}
+      </AbsoluteFill>
+    );
+  }
+
+  if (i.kind === 'vs') return <AbsoluteFill style={{opacity: outK}}><Versus s={s} i={i} f={f} /><AbsoluteFill style={{background: '#fff', opacity: flash}} /></AbsoluteFill>;
 
   // graphic panels: dark glass over a blurred copy of the picture (or of the speaker)
   const panelIn = interpolate(inK, [0, 1], [0, 1]);
@@ -205,6 +340,7 @@ const InsertLayer: React.FC<{s: VShortSpec; i: Insert}> = ({s, i}) => {
         {i.kind === 'stat' || i.kind === 'compare' ? <Compare s={s} i={i} f={f} /> : null}
         {i.kind === 'timeline' ? <Timeline s={s} i={i} f={f} /> : null}
         {i.kind === 'quote' ? <Quote i={i} f={f} /> : null}
+        {i.kind === 'law' ? <Law s={s} i={i} f={f} /> : null}
         {i.sub ? <div style={{marginTop: 34, fontFamily: 'Inter', fontWeight: 600, fontSize: 34, color: 'rgba(255,255,255,.75)',
           opacity: interpolate(f, [20, 30], [0, 1], {extrapolateRight: 'clamp'})}}>{i.sub}</div> : null}
       </div>
@@ -220,7 +356,9 @@ const Compare: React.FC<{s: VShortSpec; i: Insert; f: number}> = ({i, f}) => {
     return (
       <div style={{flex: 1, padding: '34px 20px', borderRadius: 28, background: 'rgba(255,255,255,.07)', border: `4px solid ${tone(v.tone)}`,
         textAlign: 'center', transform: `scale(${k})`, opacity: Math.min(1, k * 2)}}>
-        <div style={{fontFamily: 'Bang', fontSize: 150, lineHeight: 1, color: tone(v.tone), letterSpacing: 2}}>{v.big}</div>
+        <div style={{fontFamily: 'Bang', fontSize: 150, lineHeight: 1, color: tone(v.tone), letterSpacing: 2}}>{v.count != null
+          ? `${v.pre ?? ''}${Math.round(v.count * interpolate(f, [delay, delay + 28], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: ease})).toLocaleString('en-IN')}${v.post ?? ''}`
+          : v.big}</div>
         <div style={{fontFamily: 'Inter', fontWeight: 800, fontSize: 36, color: '#fff', marginTop: 10}}>{v.small}</div>
       </div>
     );
@@ -345,7 +483,7 @@ const EndCard: React.FC<{text: string; accent: string}> = ({text, accent}) => {
 export const VShort: React.FC<{spec: VShortSpec}> = ({spec: s}) => {
   const total = Math.ceil(outLen(s) * FPS);
   const autoSfx: [number, string, number][] = s.inserts.filter((i) => i.sfx !== false).map((i) => [
-    toOut(s, i.t), i.sfx || (i.kind === 'full' ? 'whoosh' : i.kind === 'split' ? 'swell' : 'pop'), 0.35]);
+    toOut(s, i.t), i.sfx || (i.kind === 'full' ? 'whoosh' : i.kind === 'split' ? 'swell' : i.kind === 'news' ? 'shutter' : i.kind === 'vs' ? 'hit' : 'pop'), 0.35]);
   const manual = (s.sfx ?? []).map(([t, n, v]) => [toOut(s, t), n, v ?? 0.4] as [number, string, number]);
   const mv = s.musicVol ?? 0.1;
   return (

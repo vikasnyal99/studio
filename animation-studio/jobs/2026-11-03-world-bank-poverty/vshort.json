@@ -1,0 +1,496 @@
+{
+ "cam": "vshorts/2026-11-03-world-bank-poverty/cam.mp4",
+ "voice": "vshorts/2026-11-03-world-bank-poverty/voice.wav",
+ "music": "vshorts/music/Stay_the_Course.mp3",
+ "musicVol": 0.09,
+ "pieces": "auto",
+ "noise": -30,
+ "gap": 0.28,
+ "accent": "#3DDC84",
+ "kicker": "World Bank · Oct 2026",
+ "title": "<b>50 crore</b> log<br/>garibi se bahar?",
+ "end": "Aapki raay? Comment karo 👇",
+ "captions": [
+  [
+   0.0,
+   "World Bank ki <b>latest report</b>"
+  ],
+  [
+   1.48,
+   "ke hisaab se India mein"
+  ],
+  [
+   2.8,
+   "karib <b>49.6 crore</b> log"
+  ],
+  [
+   4.46,
+   "yaani almost <b>50 crore</b>"
+  ],
+  [
+   6.02,
+   "<b>garibi rekha</b> se upar aa chuke"
+  ],
+  [
+   7.42,
+   "pichhle <b>12 saal</b> mein"
+  ],
+  [
+   8.46,
+   "World Bank ne data"
+  ],
+  [
+   9.86,
+   "nikala <b>kaise</b>?"
+  ],
+  [
+   10.52,
+   "Sabse pehle samajhiye"
+  ],
+  [
+   12.04,
+   "<b>2011-12</b> mein India mein"
+  ],
+  [
+   14.0,
+   "<b>extreme poverty</b>"
+  ],
+  [
+   14.56,
+   "lagbhag <b>27%</b> thi"
+  ],
+  [
+   16.06,
+   "yaani 100 mein se"
+  ],
+  [
+   17.32,
+   "karib <b>27 log</b>"
+  ],
+  [
+   18.22,
+   "extreme poverty mein the"
+  ],
+  [
+   19.54,
+   "Aur <b>2023-24</b> ke data mein"
+  ],
+  [
+   21.84,
+   "ye number ghatkar"
+  ],
+  [
+   22.98,
+   "<b>2.6%</b> ho gaya"
+  ],
+  [
+   24.36,
+   "Ek doosra measurement bhi hai"
+  ],
+  [
+   26.16,
+   "<b>Lower Middle Income</b>"
+  ],
+  [
+   27.42,
+   "countries poverty line"
+  ],
+  [
+   28.6,
+   "Iske according"
+  ],
+  [
+   29.82,
+   "<b>2011-12</b> mein"
+  ],
+  [
+   31.52,
+   "<b>57.7%</b> population"
+  ],
+  [
+   33.22,
+   "poverty line ke neeche thi"
+  ],
+  [
+   34.8,
+   "Lekin <b>2023-24</b> mein"
+  ],
+  [
+   36.38,
+   "ye number ghatkar"
+  ],
+  [
+   37.08,
+   "<b>16%</b> reh gaya"
+  ],
+  [
+   38.14,
+   "Aur isi calculation se"
+  ],
+  [
+   39.8,
+   "lagbhag <b>50 crore log</b>"
+  ],
+  [
+   41.0,
+   "garibi rekha se upar aaye"
+  ],
+  [
+   42.0,
+   "Lekin World Bank ne"
+  ],
+  [
+   43.4,
+   "calculation ki <b>kaise</b>?"
+  ],
+  [
+   44.62,
+   "Iske liye World Bank"
+  ],
+  [
+   45.66,
+   "<b>household consumption</b>"
+  ],
+  [
+   46.46,
+   "ka data use karta hai"
+  ],
+  [
+   47.7,
+   "Extreme poverty line ke liye"
+  ],
+  [
+   49.94,
+   "<b>$3</b> per person"
+  ],
+  [
+   50.98,
+   "aur lower middle income line"
+  ],
+  [
+   53.2,
+   "<b>$4.2</b> per person"
+  ],
+  [
+   54.64,
+   "ka benchmark use karta hai"
+  ],
+  [
+   56.48,
+   "Yahan ek important concept hai"
+  ],
+  [
+   57.74,
+   "<b>PPP</b>"
+  ],
+  [
+   58.32,
+   "yaani <b>purchasing power parity</b>"
+  ],
+  [
+   60.18,
+   "Ab iska matlab samjhiye"
+  ],
+  [
+   61.14,
+   "Agar kisi vyakti ka"
+  ],
+  [
+   62.7,
+   "<b>estimated consumption</b>"
+  ],
+  [
+   63.46,
+   "is benchmark se upar hai"
+  ],
+  [
+   64.9,
+   "toh use us international"
+  ],
+  [
+   66.56,
+   "poverty measurement mein"
+  ],
+  [
+   68.06,
+   "<b>gareeb nahi</b> gina jayega"
+  ],
+  [
+   69.2,
+   "Ek taraf ye numbers dikhate hain"
+  ],
+  [
+   70.78,
+   "India mein poverty"
+  ],
+  [
+   71.34,
+   "<b>bahut tezi</b> se ghat rahi hai"
+  ],
+  [
+   72.6,
+   "Lekin doosri taraf"
+  ],
+  [
+   73.74,
+   "<b>employment</b>, <b>salary</b>"
+  ],
+  [
+   74.8,
+   "<b>savings</b>, <b>inflation</b>"
+  ],
+  [
+   75.66,
+   "aur <b>income inequality</b>"
+  ],
+  [
+   76.66,
+   "jaise indicators ko"
+  ],
+  [
+   77.66,
+   "bhi dekhna chahiye"
+  ]
+ ],
+ "inserts": [
+  {
+   "t": 2.8,
+   "d": 3.2,
+   "kind": "split",
+   "vid": "vshorts/2026-11-03-world-bank-poverty/ie_496m.mp4",
+   "label": "496 million = 49.6 crore",
+   "credit": "Video: The Indian Express (excerpt)",
+   "sfx": "pop"
+  },
+  {
+   "t": 6.02,
+   "d": 2.4,
+   "kind": "split",
+   "img": "vshorts/2026-11-03-world-bank-poverty/dharavi.jpg",
+   "move": "in",
+   "label": "Garibi rekha se upar",
+   "credit": "Photo: erin from Evanston / Wikimedia Commons · CC BY 2.0"
+  },
+  {
+   "t": 8.46,
+   "d": 3.4,
+   "kind": "news",
+   "top": true,
+   "img": "vshorts/2026-11-03-world-bank-poverty/shot_dh_26.png",
+   "src": "Deccan Herald · 31 Oct",
+   "ar": 2.53,
+   "hl": [
+    [
+     0.7,
+     0.03,
+     0.24,
+     0.13,
+     0.5
+    ]
+   ],
+   "credit": "Deccan Herald (PTI) · deccanherald.com"
+  },
+  {
+   "t": 12.04,
+   "d": 2.5,
+   "kind": "split",
+   "vid": "vshorts/2026-11-03-world-bank-poverty/ie_slum_canal.mp4",
+   "label": "2011-12",
+   "credit": "Video: The Indian Express (excerpt)"
+  },
+  {
+   "t": 14.56,
+   "d": 4.9,
+   "kind": "stat",
+   "img": "vshorts/2026-11-03-world-bank-poverty/mumbai_aerial.jpg",
+   "label": "2011-12 · extreme poverty",
+   "a": {
+    "big": "27%",
+    "small": "100 mein se 27 log"
+   },
+   "credit": "World Bank, via India TV / Deccan Herald"
+  },
+  {
+   "t": 19.54,
+   "d": 4.8,
+   "kind": "compare",
+   "label": "Extreme poverty · $3/din",
+   "a": {
+    "big": "27.1%",
+    "small": "2011-12",
+    "tone": "bad"
+   },
+   "b": {
+    "big": "2.6%",
+    "small": "2023",
+    "tone": "good"
+   },
+   "credit": "World Bank, via India TV",
+   "sfx": "whoosh"
+  },
+  {
+   "t": 24.36,
+   "d": 3.4,
+   "kind": "split",
+   "img": "vshorts/2026-11-03-world-bank-poverty/road_workers.jpg",
+   "move": "left",
+   "label": "Doosri line: $4.20/din",
+   "credit": "Photo: ShivaShankara / Wikimedia Commons · CC BY-SA 4.0"
+  },
+  {
+   "t": 28.6,
+   "d": 3.0,
+   "kind": "split",
+   "vid": "vshorts/2026-11-03-world-bank-poverty/ie_chart_lmic.mp4",
+   "vidFrom": 3.5,
+   "label": "Lower-middle income line",
+   "credit": "Video: The Indian Express (excerpt)"
+  },
+  {
+   "t": 31.52,
+   "d": 3.2,
+   "kind": "news",
+   "top": true,
+   "img": "vshorts/2026-11-03-world-bank-poverty/shot_itv_27_26.png",
+   "src": "India TV · 30 Oct",
+   "ar": 2.93,
+   "hl": [
+    [
+     0.8,
+     0.055,
+     0.16,
+     0.14,
+     0.3
+    ],
+    [
+     0.0,
+     0.22,
+     0.09,
+     0.13,
+     0.6
+    ],
+    [
+     0.16,
+     0.925,
+     0.255,
+     0.06,
+     1.1
+    ]
+   ],
+   "credit": "India TV · indiatvnews.com"
+  },
+  {
+   "t": 34.8,
+   "d": 3.3,
+   "kind": "compare",
+   "label": "$4.20/din line",
+   "a": {
+    "big": "57.7%",
+    "small": "2011-12",
+    "tone": "bad"
+   },
+   "b": {
+    "big": "16.1%",
+    "small": "2023",
+    "tone": "good"
+   },
+   "credit": "World Bank, via India TV"
+  },
+  {
+   "t": 38.14,
+   "d": 3.7,
+   "kind": "split",
+   "vid": "vshorts/2026-11-03-world-bank-poverty/ie_slum_drone.mp4",
+   "label": "~50 crore garibi se bahar",
+   "credit": "Video: The Indian Express (excerpt)"
+  },
+  {
+   "t": 42.0,
+   "d": 2.5,
+   "kind": "split",
+   "img": "vshorts/2026-11-03-world-bank-poverty/wb_hq.jpg",
+   "move": "in",
+   "label": "World Bank ka formula",
+   "credit": "Photo: Victorgrigas / Wikimedia Commons · CC BY-SA 3.0"
+  },
+  {
+   "t": 44.62,
+   "d": 3.0,
+   "kind": "split",
+   "img": "vshorts/2026-11-03-world-bank-poverty/fruit_stand.jpg",
+   "move": "right",
+   "label": "Ghar ka kharcha = consumption",
+   "credit": "Photo: Prof. Mohamed Shareef / Wikimedia Commons · CC BY-SA 2.0"
+  },
+  {
+   "t": 47.7,
+   "d": 7.6,
+   "kind": "compare",
+   "img": "vshorts/2026-11-03-world-bank-poverty/rupee_notes.jpg",
+   "label": "Per person · per din (2021 PPP)",
+   "a": {
+    "big": "$3",
+    "small": "extreme poverty line"
+   },
+   "b": {
+    "big": "$4.20",
+    "small": "lower-middle income line"
+   },
+   "credit": "World Bank · photo: Monito / Wikimedia Commons · CC BY 2.0"
+  },
+  {
+   "t": 56.48,
+   "d": 4.0,
+   "kind": "stat",
+   "label": "Important concept",
+   "a": {
+    "big": "PPP",
+    "small": "purchasing power parity"
+   },
+   "sfx": "pop"
+  },
+  {
+   "t": 61.14,
+   "d": 3.7,
+   "kind": "split",
+   "img": "vshorts/2026-11-03-world-bank-poverty/farmers.jpg",
+   "move": "in",
+   "label": "Kharcha > benchmark = gareeb nahi",
+   "credit": "Photo: Yann / Wikimedia Commons · CC BY-SA 4.0"
+  },
+  {
+   "t": 69.2,
+   "d": 3.3,
+   "kind": "split",
+   "label": "Poverty tezi se ghati",
+   "credit": "Video: India Today (excerpt)",
+   "vid": "vshorts/2026-11-03-world-bank-poverty/it_milestone.mp4"
+  },
+  {
+   "t": 72.6,
+   "d": 4.9,
+   "kind": "split",
+   "vid": "vshorts/2026-11-03-world-bank-poverty/ie_youth_unemp.mp4",
+   "label": "Doosra pehlu: rozgaar",
+   "credit": "Video: The Indian Express (excerpt)"
+  }
+ ],
+ "sfx": [
+  [
+   22.98,
+   "hit",
+   0.3
+  ],
+  [
+   37.08,
+   "hit",
+   0.25
+  ]
+ ],
+ "thumb": {
+  "img": "vshorts/2026-11-03-world-bank-poverty/dharavi.jpg",
+  "face": 4.6,
+  "text": "<b>27%</b> se<br/><b>2.6%</b>?",
+  "stamp": "WORLD BANK"
+ }
+}

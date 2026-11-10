@@ -1,7 +1,7 @@
 import React from 'react';
 import {
   AbsoluteFill, Audio, CalculateMetadataFunction, Easing, Img, OffthreadVideo, Sequence, interpolate, random, staticFile,
-  useCurrentFrame, useVideoConfig,
+  useCurrentFrame, useVideoConfig, spring,
 } from 'remotion';
 import {noise2D} from '@remotion/noise';
 
@@ -41,6 +41,7 @@ export type DocSpec = {
   music?: {src: string; vol?: number};
   sfx?: [number, string, number?][]; // [second, staticFile path, volume]
   mark?: string; // corner watermark text
+  captions?: [number, string][]; // [second, 'Roman Hinglish 2-4 words'], <b>..</b> = yellow; '' hides (e.g. under a slam)
   shots: DocShot[];
 };
 
@@ -49,7 +50,7 @@ const f = (s: number) => Math.round(s * FPS);
 const ease = Easing.inOut(Easing.cubic);
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 
-const Fonts: React.FC = () => (
+export const Fonts: React.FC = () => (
   <style>{`
     @font-face{font-family:Inter;src:url(${staticFile('fonts/Inter.ttf')});font-weight:100 900}
     @font-face{font-family:Serif;src:url(${staticFile('fonts/DMSerifDisplay-Regular.ttf')})}
@@ -67,7 +68,7 @@ const MOVES: Record<string, {z: [number, number]; dx: number; dy: number}> = {
 };
 
 // --- living-light effects (all deterministic per frame) ---
-const Particles: React.FC<{n: number; seed: string; color: string; rise: number; size: number; glow?: boolean}> = ({n, seed, color, rise, size, glow}) => {
+export const Particles: React.FC<{n: number; seed: string; color: string; rise: number; size: number; glow?: boolean}> = ({n, seed, color, rise, size, glow}) => {
   const frame = useCurrentFrame();
   const {width: W, height: H} = useVideoConfig();
   return (
@@ -84,7 +85,7 @@ const Particles: React.FC<{n: number; seed: string; color: string; rise: number;
   );
 };
 
-const Smoke: React.FC<{opacity: number; seed: string; low?: boolean}> = ({opacity, seed, low}) => {
+export const Smoke: React.FC<{opacity: number; seed: string; low?: boolean}> = ({opacity, seed, low}) => {
   const frame = useCurrentFrame();
   return (
     <AbsoluteFill style={{mixBlendMode: 'screen', opacity}}>
@@ -97,7 +98,7 @@ const Smoke: React.FC<{opacity: number; seed: string; low?: boolean}> = ({opacit
   );
 };
 
-const Rain: React.FC = () => {
+export const Rain: React.FC = () => {
   const frame = useCurrentFrame();
   const {width: W, height: H} = useVideoConfig();
   return (
@@ -113,7 +114,7 @@ const Rain: React.FC = () => {
   );
 };
 
-const Rays: React.FC<{focus: [number, number]}> = ({focus}) => {
+export const Rays: React.FC<{focus: [number, number]}> = ({focus}) => {
   const frame = useCurrentFrame();
   const a = noise2D('rays', 0, frame / 90) * 3;
   const o = 0.22 + noise2D('raysO', 0, frame / 50) * 0.06;
@@ -163,14 +164,14 @@ const Grade: React.FC<{g: keyof typeof GRADES}> = ({g}) => {
 };
 
 // --- overlays ---
-const Label: React.FC<{l: NonNullable<DocShot['label']>; len: number}> = ({l, len}) => {
+export const Label: React.FC<{l: NonNullable<DocShot['label']>; len: number}> = ({l, len}) => {
   const frame = useCurrentFrame();
-  const {height: H} = useVideoConfig();
+  const {width: W0, height: H0} = useVideoConfig(); const H = Math.min(W0, H0);
   const a = f(l.at ?? 0.4), b = Math.min(len, a + f(l.dur ?? 3.5));
   const o = interpolate(frame, [a, a + 8, b - 8, b], [0, 1, 1, 0], clamp);
   const x = interpolate(frame, [a, a + 12], [-30, 0], {...clamp, easing: Easing.out(Easing.cubic)});
   return (
-    <div style={{position: 'absolute', left: H * 0.06, bottom: H * 0.1, opacity: o, transform: `translateX(${x}px)`, fontFamily: 'Inter', fontStyle: 'italic', color: '#fff', textShadow: '0 4px 14px rgba(0,0,0,0.85), 0 0 2px #000'}}>
+    <div style={{position: 'absolute', left: H * 0.06, bottom: H0 > W0 ? H0 * 0.24 : H * 0.1, opacity: o, transform: `translateX(${x}px)`, fontFamily: 'Inter', fontStyle: 'italic', color: '#fff', textShadow: '0 4px 14px rgba(0,0,0,0.85), 0 0 2px #000'}}>
       <div style={{fontWeight: 900, fontSize: H * 0.058}}>{l.text}</div>
       {l.sub && <div style={{fontWeight: 600, fontSize: H * 0.03, opacity: 0.9}}>{l.sub}</div>}
     </div>
@@ -267,9 +268,9 @@ const Still: React.FC<{s: DocShot; len: number; grade: keyof typeof GRADES}> = (
 };
 
 // big kinetic word: drops in from 1.6x with a jolt, gold underline wipes in
-const Slam: React.FC<{sl: NonNullable<DocShot['slam']>}> = ({sl}) => {
+export const Slam: React.FC<{sl: NonNullable<DocShot['slam']>}> = ({sl}) => {
   const frame = useCurrentFrame() - f(sl.at ?? 0);
-  const {height: H} = useVideoConfig();
+  const {width: W0, height: H0} = useVideoConfig(); const H = Math.min(W0, H0);
   if (frame < 0) return null;
   const sc = interpolate(frame, [0, 6, 10], [1.7, 0.96, 1], {...clamp, easing: Easing.out(Easing.cubic)});
   const o = interpolate(frame, [0, 4], [0, 1], clamp);
@@ -286,14 +287,14 @@ const Slam: React.FC<{sl: NonNullable<DocShot['slam']>}> = ({sl}) => {
   );
 };
 
-const Flash: React.FC = () => {
+export const Flash: React.FC = () => {
   const frame = useCurrentFrame();
   return <AbsoluteFill style={{background: '#fff8e8', opacity: interpolate(frame, [0, 2, 7], [0.95, 0.7, 0], clamp)}} />;
 };
 
 const Card: React.FC<{s: DocShot; len: number}> = ({s, len}) => {
   const frame = useCurrentFrame();
-  const {height: H} = useVideoConfig();
+  const {width: W0, height: H0} = useVideoConfig(); const H = Math.min(W0, H0);
   const o = interpolate(frame, [0, 10, len - 8, len], [0, 1, 1, 0], clamp);
   const sc = interpolate(frame, [0, len], [0.96, 1.04]);
   return (
@@ -303,9 +304,9 @@ const Card: React.FC<{s: DocShot; len: number}> = ({s, len}) => {
   );
 };
 
-const Title: React.FC<{s: DocShot; len: number}> = ({s, len}) => {
+export const Title: React.FC<{s: DocShot; len: number}> = ({s, len}) => {
   const frame = useCurrentFrame();
-  const {height: H} = useVideoConfig();
+  const {width: W0, height: H0} = useVideoConfig(); const H = Math.min(W0, H0);
   const o = interpolate(frame, [0, 14, len - 10, len], [0, 1, 1, 0], clamp);
   const sc = interpolate(frame, [0, len], [1.1, 1.0], {easing: Easing.out(Easing.cubic)});
   const sweep = interpolate(frame, [8, 38], [-30, 130], clamp);
@@ -326,7 +327,7 @@ const XF = 12; // crossfade / dip frames
 
 export const Doc: React.FC<{spec: DocSpec}> = ({spec}) => {
   const grade = spec.grade ?? 'warm';
-  const {height: H} = useVideoConfig();
+  const {width: W0, height: H0} = useVideoConfig(); const H = Math.min(W0, H0);
   return (
     <AbsoluteFill style={{background: '#000'}}>
       <Fonts />
@@ -347,12 +348,35 @@ export const Doc: React.FC<{spec: DocSpec}> = ({spec}) => {
         );
       })}
       {spec.mark && <div style={{position: 'absolute', right: H * 0.025, bottom: H * 0.02, fontFamily: 'Inter', fontWeight: 800, fontSize: H * 0.022, color: '#fff', opacity: 0.8, textShadow: '0 1px 4px #000'}}>{spec.mark}</div>}
+      {spec.captions && <DocCaptions cs={spec.captions} end={spec.end} />}
       {spec.audio && <Audio src={staticFile(spec.audio)} />}
       {spec.music && <Audio src={staticFile(spec.music.src)} volume={(fr) => (spec.music!.vol ?? 0.12) * interpolate(fr, [0, 30, f(spec.end) - 45, f(spec.end)], [0, 1, 1, 0], clamp)} />}
       {(spec.sfx ?? []).map(([t, src, vol], i) => (
         <Sequence key={`x${i}`} from={f(t)} layout="none"><Audio src={staticFile(src)} volume={vol ?? 0.6} /></Sequence>
       ))}
     </AbsoluteFill>
+  );
+};
+
+export const DocCaptions: React.FC<{cs: [number, string][]; end: number}> = ({cs, end}) => {
+  const frame = useCurrentFrame();
+  const {width: W, height: H} = useVideoConfig();
+  const sec = frame / FPS;
+  let k = -1;
+  for (let j = 0; j < cs.length; j++) if (cs[j][0] <= sec + 0.02) k = j;
+  if (k < 0 || !cs[k][1]) return null;
+  const [t0, text] = cs[k];
+  const next = k + 1 < cs.length ? cs[k + 1][0] : end;
+  if (sec > Math.min(next, t0 + 2.6)) return null;
+  const pop = spring({frame: Math.round((sec - t0) * FPS), fps: FPS, config: {damping: 12, stiffness: 220}});
+  const U = Math.min(W, H);
+  const html = text.replace(/<b>/g, '<span style="color:#ffd84a">').replace(/<\/b>/g, '</span>');
+  return (
+    <div style={{position: 'absolute', left: U * 0.05, right: U * 0.05, top: H > W ? H * 0.615 : H * 0.8, textAlign: 'center'}}>
+      <span style={{display: 'inline-block', padding: `${U * 0.009}px ${U * 0.024}px ${U * 0.013}px`, borderRadius: U * 0.017, background: 'rgba(0,0,0,.5)',
+        fontFamily: 'Inter', fontWeight: 900, fontSize: U * 0.065, lineHeight: 1.12, color: '#fff', textShadow: '0 4px 0 rgba(0,0,0,.6)',
+        transform: `scale(${0.8 + 0.2 * pop}) translateY(${(1 - pop) * 16}px)`}} dangerouslySetInnerHTML={{__html: html}} />
+    </div>
   );
 };
 

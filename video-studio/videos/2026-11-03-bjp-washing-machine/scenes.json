@@ -1,0 +1,898 @@
+{
+ "voice": "videos/2026-11-03-bjp-washing-machine/raw/narration_v4.wav",
+ "duration": 435.5,
+ "map": "south_asia",
+ "music": [
+  {
+   "file": "library/music/Interloper.mp3",
+   "from": 0,
+   "to": 435.5,
+   "below_voice_db": 4
+  }
+ ],
+ "scenes": [
+  {
+   "t": 0,
+   "type": "photo",
+   "img": "ed_office.jpg",
+   "move": "in",
+   "cap": [
+    "Corruption ke aarop",
+    "<b>ED</b> aur <b>CBI</b>",
+    3.9
+   ],
+   "credit": "Photo: Sharadindu Bhattacharya / Wikimedia Commons · CC BY-SA 4.0",
+   "bg": "ed_office.jpg"
+  },
+  {
+   "t": 5.2,
+   "type": "clip",
+   "clip": "v_sarnaik_son.mp4",
+   "from": 0,
+   "zoom": 1.04,
+   "credit": "Video: India TV / YouTube (excerpt)",
+   "cap": [
+    "Raid · questioning",
+    "Agency <b>action</b>",
+    6.6
+   ]
+  },
+  {
+   "t": 8.5,
+   "type": "clip",
+   "clip": "v_mn_ajit.mp4",
+   "from": 0,
+   "zoom": 1.04,
+   "credit": "Video: Mirror Now / YouTube (excerpt)"
+  },
+  {
+   "t": 10.6,
+   "type": "clip",
+   "clip": "k_corrupt.mp4",
+   "from": 0,
+   "zoom": 1.0
+  },
+  {
+   "t": 13.1,
+   "type": "clip",
+   "clip": "v_ajit_sign.mp4",
+   "from": 0,
+   "zoom": 1.04,
+   "credit": "Video: WION / YouTube (excerpt)",
+   "cap": [
+    "Phir ek din",
+    "Party <b>switch</b>",
+    13.6
+   ]
+  },
+  {
+   "t": 17.4,
+   "type": "clip",
+   "clip": "k_phir.mp4",
+   "from": 0,
+   "zoom": 1.0
+  },
+  {
+   "t": 28.3,
+   "type": "clip",
+   "clip": "v_mamata_in.mp4",
+   "from": 0,
+   "zoom": 1.04,
+   "credit": "Video: NDTV / YouTube (excerpt)",
+   "cap": [
+    "Kolkata · 29 March 2023",
+    "\"Washing machine <b>BJP</b>\"",
+    28.6
+   ]
+  },
+  {
+   "t": 32.9,
+   "type": "clip",
+   "clip": "wash_hook.mp4",
+   "from": 0,
+   "zoom": 1.0,
+   "credit": "Animation · photos: GODL-India (Wikimedia Commons)"
+  },
+  {
+   "t": 39.6,
+   "type": "clip",
+   "clip": "v_mamata_out.mp4",
+   "from": 0,
+   "zoom": 1.04,
+   "credit": "Video: NDTV / YouTube (excerpt)",
+   "cap": [
+    "Kaale kapde andar",
+    "Safed <b>bahar</b>",
+    40.0
+   ]
+  },
+  {
+   "t": 43.0,
+   "type": "balance",
+   "label": "Sach kya hai?",
+   "left": [
+    "megaphone",
+    "Propaganda?",
+    43.3
+   ],
+   "right": [
+    "file-text",
+    "Documented cases",
+    45.9
+   ],
+   "tilt": [
+    [
+     44.5,
+     -6
+    ],
+    [
+     46.6,
+     9
+    ]
+   ],
+   "under": [
+    "Aaj ki <b>case files</b>",
+    49.8
+   ],
+   "bg": "ed_office.jpg"
+  },
+  {
+   "t": 53.3,
+   "type": "card",
+   "img": "shot_tnm_23.png",
+   "chip": "The News Minute · 3 April 2024",
+   "cap": [
+    "The Indian Express investigation",
+    "<b>April 2024</b>",
+    56.1
+   ],
+   "bg": "cbi_bldg.jpg"
+  },
+  {
+   "t": 60.8,
+   "type": "clip",
+   "clip": "v_mn_2325.mp4",
+   "from": 0,
+   "zoom": 1.0,
+   "credit": "Video: Mirror Now / YouTube (excerpt)"
+  },
+  {
+   "t": 67.0,
+   "type": "icons",
+   "bg": "cbi_bldg.jpg",
+   "label": "Central agencies ki jaanch",
+   "tiles": [
+    [
+     "search",
+     "CBI",
+     67.4
+    ],
+    [
+     "briefcase",
+     "ED",
+     68.0
+    ],
+    [
+     "banknote",
+     "Income Tax",
+     68.6
+    ]
+   ],
+   "under": [
+    "Corruption <b>investigations</b>",
+    69.8
+   ]
+  },
+  {
+   "t": 71.8,
+   "type": "clip",
+   "clip": "d_25.mp4",
+   "from": 0,
+   "zoom": 1.0
+  },
+  {
+   "t": 86.9,
+   "type": "clip",
+   "clip": "v_mn_cases.mp4",
+   "from": 0,
+   "zoom": 1.0,
+   "credit": "Video: Mirror Now / YouTube (excerpt)"
+  },
+  {
+   "t": 95.4,
+   "type": "title",
+   "label": "Case 01 · Assam",
+   "title": "Hua kya tha?",
+   "size": 120,
+   "at": 95.6,
+   "dur": 0.7,
+   "pop": true,
+   "bg": "himanta.jpg"
+  },
+  {
+   "t": 98.9,
+   "type": "person",
+   "bg": "cbi_bldg.jpg",
+   "img": "himanta.jpg",
+   "name": "Himanta Biswa Sarma",
+   "role": "Assam ke Chief Minister",
+   "at": 99.6,
+   "cap": [
+    "2014",
+    "Tab <b>Congress</b> mein",
+    105.4
+   ],
+   "credit": "Photo: President's Secretariat / Wikimedia Commons · GODL-India · Photo: Pulakit Singh / Wikimedia Commons · CC BY-SA 4.0"
+  },
+  {
+   "t": 107.9,
+   "type": "clip",
+   "clip": "v_himanta_cbi.mp4",
+   "from": 0,
+   "zoom": 1.04,
+   "credit": "Video: The Arup Edit / YouTube (excerpt)",
+   "cap": [
+    "Saradha chit fund case",
+    "CBI office <b>pahunche</b> (file)",
+    108.2
+   ]
+  },
+  {
+   "t": 112.2,
+   "type": "timeline",
+   "label": "Himanta Biswa Sarma · Saradha",
+   "events": [
+    [
+     "Aug 2014",
+     "CBI raid",
+     112.6
+    ],
+    [
+     "Nov 2014",
+     "CBI questioning",
+     116.3
+    ]
+   ],
+   "bg": "cbi_bldg.jpg"
+  },
+  {
+   "t": 119.4,
+   "type": "icons",
+   "label": "Saradha chit fund scam",
+   "bg": "cbi_bldg.jpg",
+   "tiles": [
+    [
+     "users",
+     "Aam investors",
+     120.3
+    ],
+    [
+     "trending-down",
+     "Paisa doob gaya",
+     121.5
+    ],
+    [
+     "file-text",
+     "Irregularities",
+     122.5
+    ]
+   ]
+  },
+  {
+   "t": 125.0,
+   "type": "clip",
+   "clip": "v_himanta_bjp.mp4",
+   "from": 0,
+   "zoom": 1.04,
+   "credit": "Video: Himanta Biswa Sarma / YouTube (excerpt)",
+   "cap": [
+    "August 2015",
+    "<b>BJP</b> mein shaamil",
+    125.9
+   ]
+  },
+  {
+   "t": 129.0,
+   "type": "card",
+   "img": "shot_nen_himanta.png",
+   "chip": "Northeast Now · 4 February 2019",
+   "bg": "cbi_bldg.jpg"
+  },
+  {
+   "t": 132.9,
+   "type": "card",
+   "img": "shot_mp_sarma.png",
+   "chip": "Millennium Post · 5 February 2019",
+   "cap": [
+    "IE, April 2024",
+    "Koi <b>notable progress</b> nahi",
+    134.66
+   ],
+   "bg": "cbi_bldg.jpg"
+  },
+  {
+   "t": 137.06,
+   "type": "balance",
+   "label": "Ek baat clear",
+   "left": [
+    "clock",
+    "Progress nahi",
+    138.96
+   ],
+   "right": [
+    "gavel",
+    "Acquittal nahi",
+    140.56
+   ],
+   "tilt": [
+    [
+     139.76,
+     -6
+    ],
+    [
+     141.26,
+     0
+    ]
+   ],
+   "under": [
+    "Par <b>timeline</b> par debate",
+    141.96
+   ],
+   "bg": "cbi_bldg.jpg"
+  },
+  {
+   "t": 145.16,
+   "type": "person",
+   "bg": "bombay_hc.jpg",
+   "img": "ajit.jpg",
+   "name": "Ajit Pawar",
+   "role": "NCP · Maharashtra",
+   "at": 147.16,
+   "cap": [
+    "Maharashtra State Co-op Bank",
+    "MSC Bank <b>case</b>",
+    148.76
+   ],
+   "credit": "Photo: Prime Minister's Office / Wikimedia Commons · GODL-India · Photo: Pinakpani / Wikimedia Commons · CC BY-SA 4.0"
+  },
+  {
+   "t": 152.26,
+   "type": "chain",
+   "label": "Aarop kya the?",
+   "nodes": [
+    [
+     "Co-op bank loans",
+     152.76
+    ],
+    [
+     "Sugar factories",
+     154.56
+    ],
+    [
+     "Recovery · auction · sale",
+     157.16
+    ]
+   ],
+   "bg": "bombay_hc.jpg"
+  },
+  {
+   "t": 160.36,
+   "type": "timeline",
+   "label": "Ajit Pawar · MSC Bank case",
+   "events": [
+    [
+     "Aug 2019",
+     "HC ke baad EOW FIR",
+     160.76
+    ],
+    [
+     "2020",
+     "EOW closure report",
+     171.16
+    ],
+    [
+     "2022",
+     "Govt badli: aage jaanch",
+     174.96
+    ]
+   ],
+   "bg": "bombay_hc.jpg"
+  },
+  {
+   "t": 181.26,
+   "type": "clip",
+   "clip": "v_ajit_oath.mp4",
+   "from": 0,
+   "zoom": 1.04,
+   "credit": "Video: WION / YouTube (excerpt)",
+   "cap": [
+    "2 July 2023",
+    "NDA govt mein <b>Deputy CM</b>",
+    182.36
+   ]
+  },
+  {
+   "t": 189.46,
+   "type": "timeline",
+   "label": "Ajit Pawar · aage kya hua",
+   "events": [
+    [
+     "Jul 2023",
+     "Deputy CM",
+     189.66
+    ],
+    [
+     "Jan 2024",
+     "EOW: dobara closure",
+     190.66,
+     true
+    ],
+    [
+     "Feb 2026",
+     "Court: closure accept",
+     193.36
+    ]
+   ],
+   "bg": "bombay_hc.jpg"
+  },
+  {
+   "t": 194.16,
+   "type": "card",
+   "img": "shot_fpj_mscb.png",
+   "chip": "Free Press Journal · 27 February 2026",
+   "cap": [
+    "27 Feb 2026 · Special court",
+    "Closure report <b>accept</b>",
+    195.36
+   ],
+   "bg": "bombay_hc.jpg"
+  },
+  {
+   "t": 200.76,
+   "type": "person",
+   "img": "anna.jpg",
+   "bg": "bombay_hc.jpg",
+   "name": "Anna Hazare",
+   "role": "Protest petition: reject",
+   "at": 201.16,
+   "credit": "Photo: ramesh_lalwani / Wikimedia Commons · CC BY 2.0"
+  },
+  {
+   "t": 206.06,
+   "type": "balance",
+   "label": "Important distinction",
+   "left": [
+    "gavel",
+    "Judicial decision",
+    207.96
+   ],
+   "right": [
+    "link",
+    "Political timeline",
+    214.16
+   ],
+   "tilt": [
+    [
+     210.76,
+     -7
+    ],
+    [
+     214.76,
+     6
+    ]
+   ],
+   "under": [
+    "<b>Washing machine</b> debate ko fuel",
+    216.36
+   ],
+   "bg": "bombay_hc.jpg"
+  },
+  {
+   "t": 219.66,
+   "type": "person",
+   "bg": "ed_office.jpg",
+   "img": "sarnaik.jpg",
+   "name": "Pratap Sarnaik",
+   "role": "Shiv Sena MLA · Thane",
+   "at": 220.16,
+   "credit": "Photo: Pratap Sarnaik / Wikimedia Commons · CC0 · Photo: Sharadindu Bhattacharya / Wikimedia Commons · CC BY-SA 4.0"
+  },
+  {
+   "t": 222.06,
+   "type": "clip",
+   "clip": "v_sarnaik_raid.mp4",
+   "from": 2,
+   "zoom": 1.04,
+   "credit": "Video: India TV / YouTube (excerpt)",
+   "cap": [
+    "24 November 2020",
+    "ED <b>raid</b>",
+    222.76
+   ]
+  },
+  {
+   "t": 225.96,
+   "type": "card",
+   "img": "shot_hit_sarnaik_raid.png",
+   "chip": "The Hitavada · 25 November 2020",
+   "cap": [
+    "Security services company",
+    "Money laundering <b>case</b>",
+    227.76
+   ],
+   "bg": "ed_office.jpg"
+  },
+  {
+   "t": 231.96,
+   "type": "card",
+   "img": "shot_fpj_sarnaik_letter.png",
+   "chip": "Free Press Journal · 20 June 2021",
+   "cap": [
+    "June 2021 · Uddhav ko letter",
+    "BJP se <b>reconciliation</b>",
+    238.16
+   ],
+   "bg": "ed_office.jpg"
+  },
+  {
+   "t": 243.06,
+   "type": "collage",
+   "imgs": [
+    [
+     "uddhav.jpg",
+     243.26
+    ],
+    [
+     "shinde.jpg",
+     245.76
+    ]
+   ],
+   "cap": [
+    "2022 · Shiv Sena split",
+    "<b>Shinde</b> camp + BJP govt",
+    246.76
+   ],
+   "credit": "Photo: Cxtnl / Wikimedia Commons · CC0 · Photo: Real96kmaratha / Wikimedia Commons · CC BY-SA 4.0",
+   "bg": "ed_office.jpg"
+  },
+  {
+   "t": 252.86,
+   "type": "timeline",
+   "label": "Pratap Sarnaik · timeline",
+   "events": [
+    [
+     "Nov 2020",
+     "ED raid",
+     253.16
+    ],
+    [
+     "Jun 2021",
+     "Letter to Uddhav",
+     254.36
+    ],
+    [
+     "Jun 2022",
+     "Shinde camp",
+     255.36
+    ],
+    [
+     "Sep 2022",
+     "EOW closure accept",
+     256.36,
+     true
+    ]
+   ],
+   "bg": "ed_office.jpg"
+  },
+  {
+   "t": 265.06,
+   "type": "person",
+   "bg": "lok_sabha.jpg",
+   "img": "suvendu.jpg",
+   "name": "Suvendu Adhikari",
+   "role": "Pehle TMC · ab BJP",
+   "at": 265.56,
+   "cap": [
+    "Bengal",
+    "Narada <b>sting</b> case",
+    271.66
+   ],
+   "credit": "Photo: Vice President's Secretariat / Wikimedia Commons · GODL-India · Photo: Ministry of Parliamentary Affairs / Wikimedia Commons · GODL-India"
+  },
+  {
+   "t": 274.16,
+   "type": "clip",
+   "clip": "v_narada_cash.mp4",
+   "from": 0,
+   "zoom": 1.04,
+   "credit": "Video: DD News / YouTube (excerpt) · Narada sting footage",
+   "cap": [
+    "Narada sting (2016 mein saamne aaya)",
+    "Camera par <b>cash</b>?",
+    274.76
+   ]
+  },
+  {
+   "t": 283.16,
+   "type": "timeline",
+   "label": "Suvendu Adhikari · Narada",
+   "events": [
+    [
+     "2017",
+     "CBI FIR",
+     283.36
+    ],
+    [
+     "Aug 2019",
+     "Speaker se sanction maanga",
+     285.46
+    ]
+   ],
+   "bg": "lok_sabha.jpg"
+  },
+  {
+   "t": 293.76,
+   "type": "clip",
+   "clip": "v_suvendu_join.mp4",
+   "from": 0,
+   "zoom": 1.04,
+   "credit": "Video: CNN-News18 / YouTube (excerpt)",
+   "cap": [
+    "19 December 2020 · Midnapore",
+    "Amit Shah ki rally mein <b>BJP</b>",
+    294.06
+   ]
+  },
+  {
+   "t": 297.46,
+   "type": "card",
+   "img": "shot_fpj_suvendu.png",
+   "chip": "Free Press Journal · 19 December 2020",
+   "cap": [
+    "IE, April 2024",
+    "Sanction <b>pending</b>",
+    300.36
+   ],
+   "bg": "lok_sabha.jpg"
+  },
+  {
+   "t": 303.16,
+   "type": "pills",
+   "bg": "lok_sabha.jpg",
+   "label": "Toh status kya?",
+   "pills": [
+    [
+     "Case open",
+     303.36
+    ],
+    [
+     "Sawaal bhi",
+     305.36
+    ]
+   ],
+   "join": "+"
+  },
+  {
+   "t": 308.26,
+   "type": "title",
+   "label": "Doosra paksh",
+   "title": "Agencies ka jawab",
+   "size": 110,
+   "at": 308.56,
+   "dur": 0.7,
+   "pop": true,
+   "bg": "cbi_bldg.jpg"
+  },
+  {
+   "t": 314.26,
+   "type": "icons",
+   "bg": "cbi_bldg.jpg",
+   "label": "CBI officials (Indian Express ko)",
+   "tiles": [
+    [
+     "search",
+     "Evidence",
+     316.36
+    ],
+    [
+     "gavel",
+     "Tabhi action",
+     318.76
+    ]
+   ],
+   "join": "→"
+  },
+  {
+   "t": 321.16,
+   "type": "icons",
+   "bg": "ed_office.jpg",
+   "label": "ED officials",
+   "tiles": [
+    [
+     "file-text",
+     "FIR / scheduled offence",
+     325.96
+    ],
+    [
+     "briefcase",
+     "Phir PMLA case",
+     327.76
+    ]
+   ],
+   "join": "→"
+  },
+  {
+   "t": 330.86,
+   "type": "balance",
+   "label": "Aur ye bhi sach",
+   "left": [
+    "refresh-cw",
+    "Party badli",
+    332.76
+   ],
+   "right": [
+    "scale",
+    "Innocent nahi",
+    334.26
+   ],
+   "tilt": [
+    [
+     334.56,
+     0
+    ]
+   ],
+   "bg": "cbi_bldg.jpg"
+  },
+  {
+   "t": 337.26,
+   "type": "pills",
+   "bg": "cbi_bldg.jpg",
+   "label": "Har leader ko clean chit nahi",
+   "pills": [
+    [
+     "Y.S. Chowdary · TDP",
+     342.76
+    ],
+    [
+     "Jyoti Mirdha · Congress",
+     343.96
+    ]
+   ],
+   "under": [
+    "Inke case mein <b>let-up</b> ka saboot nahi",
+    346.36
+   ]
+  },
+  {
+   "t": 347.96,
+   "type": "clip",
+   "clip": "d_95.mp4",
+   "from": 0,
+   "zoom": 1.0
+  },
+  {
+   "t": 361.76,
+   "type": "icons",
+   "bg": "ed_office.jpg",
+   "label": "ED ka jawab",
+   "tiles": [
+    [
+     "ban",
+     "Political bias: reject",
+     362.16
+    ],
+    [
+     "scale",
+     "Evidence + legal process",
+     364.56
+    ]
+   ],
+   "join": "+"
+  },
+  {
+   "t": 367.86,
+   "type": "clip",
+   "clip": "wash_recap.mp4",
+   "from": 0,
+   "zoom": 1.0,
+   "credit": "Animation · photos: GODL-India (Wikimedia Commons)"
+  },
+  {
+   "t": 378.16,
+   "type": "clip",
+   "clip": "k_questions.mp4",
+   "from": 0,
+   "zoom": 1.0
+  },
+  {
+   "t": 398.96,
+   "type": "icons",
+   "label": "Jawab kahan se milega?",
+   "tiles": [
+    [
+     "search",
+     "Transparent investigation",
+     401.06
+    ],
+    [
+     "book-open",
+     "Court records",
+     403.76
+    ],
+    [
+     "scale",
+     "Consistent action",
+     404.86
+    ]
+   ],
+   "bg": "bombay_hc.jpg"
+  },
+  {
+   "t": 406.76,
+   "type": "pills",
+   "bg": "lok_sabha.jpg",
+   "label": "Democracy mein sabse zaroori",
+   "pills": [
+    [
+     "BJP",
+     409.36
+    ],
+    [
+     "Congress",
+     411.06
+    ],
+    [
+     "TMC",
+     411.56
+    ],
+    [
+     "Koi bhi party",
+     412.76
+    ]
+   ],
+   "under": [
+    "Kanoon <b>sab ke liye ek</b>",
+    415.16
+   ]
+  },
+  {
+   "t": 419.76,
+   "type": "balance",
+   "label": "Investigation sab ki",
+   "left": [
+    "flag",
+    "Opposition",
+    420.06
+   ],
+   "right": [
+    "landmark",
+    "Ruling party",
+    422.66
+   ],
+   "tilt": [
+    [
+     423.26,
+     0
+    ]
+   ],
+   "under": [
+    "Innocent ko <b>court</b> se relief",
+    425.26
+   ],
+   "bg": "bombay_hc.jpg"
+  },
+  {
+   "t": 428.76,
+   "type": "title",
+   "label": "Kanoon ki nazar mein",
+   "title": "Party ka colour nahi, <b>evidence</b> ka weight",
+   "size": 82,
+   "at": 429.06,
+   "dur": 1.2,
+   "bg": "bombay_hc.jpg"
+  }
+ ],
+ "duck": {
+  "db": 6
+ }
+}

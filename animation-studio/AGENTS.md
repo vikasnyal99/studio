@@ -1,6 +1,6 @@
 # Animation Studio for Codex
 
-Read the root AGENTS.md. Use `animate-shot`, `doc-animation`, `closeup-shots`, `proof-shots`, `shorts-from-video`, and `chatgpt-image-sheets` in `../docs/codex-skills/`. Run Node/npm from this folder.
+Read the root AGENTS.md. Use `anim-director` (plan first), `animate-shot`, `doc-animation`, `closeup-shots`, `proof-shots`, `shorts-from-video`, and `chatgpt-image-sheets` in `../docs/codex-skills/`. Run Node/npm from this folder.
 
 Generate new art directly in Codex with the built-in imagegen skill/tool by default (user preference, 28 October 2026). Save the actual generated assets into this workspace before referencing them in Remotion. Use chatgpt-image-sheets only when Chrome is explicitly requested.
 

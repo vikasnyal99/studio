@@ -1,5 +1,10 @@
 {
   "pairs": {
+    "anim-director": {
+      "claude_path": "animation-studio/.claude/skills/anim-director/SKILL.md",
+      "claude_sha256": "018db1f92bc3f42f3dbd79caef9e8399721faff41a37ca3fd7907f7666b3605e",
+      "codex_sha256": "19d35f2f2348847dc774bbf837de09200a75bac6a9ff781a530d0f01a275fba0"
+    },
     "animate": {
       "claude_path": "video-studio/.claude/skills/animate/SKILL.md",
       "claude_sha256": "96a09eb0e46197df02b7ca11bea1482ea635106c237060c47de1263d99d042d6",
@@ -7,8 +12,8 @@
     },
     "animate-shot": {
       "claude_path": "animation-studio/.claude/skills/animate-shot/SKILL.md",
-      "claude_sha256": "ce16b21bb459b97a19758810f7092975cb26791e31065f911f565b43acb03095",
-      "codex_sha256": "c1715bf2a9ad6c951879c405910f564afead2d9394af999dc6daddda2b075f23"
+      "claude_sha256": "d723b4fad01b64fcb647e9442a4ea5bfa93aec31402803f842705f05d51c90bd",
+      "codex_sha256": "58fcf1afc100b832c6cf21961fa8d9e1096785ad20b18f20d6cccfb6b639adc1"
     },
     "chatgpt-image-sheets": {
       "claude_path": "animation-studio/.claude/skills/chatgpt-image-sheets/SKILL.md",

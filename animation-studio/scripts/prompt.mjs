@@ -37,6 +37,13 @@ const parts = {
   '[BACKGROUND PLATE]': blockAfter(style, 'Add to BACKGROUND'),
   '[CHARACTER DNA]': blockAfter(md, 'CHARACTER DNA') ?? '',
 };
+// "Style block: `prompts/scenes/<set>.md`" in a character file → [STYLE] = that file's "## STYLE" block
+const styleRef = md.match(/Style block: `([^`]+)`/);
+const styleSrc = styleRef && fs.existsSync(styleRef[1]) ? fs.readFileSync(styleRef[1], 'utf8') : md;
+const sceneStyle = blockAfter(styleSrc, 'STYLE');
+if (sceneStyle) parts['[STYLE]'] = sceneStyle;
+// Cut-out puppet parts-sheet rules (anim-director)
+if (fs.existsSync('prompts/rig-sheet.md')) parts['[RIG SHEET RULES]'] = blockAfter(fs.readFileSync('prompts/rig-sheet.md', 'utf8'), 'RIG SHEET RULES');
 
 const promptHead = md.split('\n').find((l) => l.startsWith(`## Prompt ${id} `));
 let body = blockAfter(md, `Prompt ${id} `);
@@ -52,6 +59,8 @@ body = body.replace(/^((?:\[[A-Z ]+\]\s*)+)$/m, (line) =>
     .filter(Boolean)
     .join('\n\n') + '\n',
 );
+// Placeholders inside a sentence ("[STYLE] but LANDSCAPE ...") expand in place
+body = body.replace(/\[[A-Z ]+\]/g, (k) => (parts[k] ? `\n${parts[k]}\n` : k)).replace(/\n{3,}/g, '\n\n');
 
 const attach = md.split(promptHead)[1].split('\n').find((l) => l.startsWith('Attach:'));
 fs.mkdirSync('prompts/out', {recursive: true});

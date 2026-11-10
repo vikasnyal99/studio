@@ -1,0 +1,1775 @@
+{
+ "fps": 30,
+ "w": 1080,
+ "h": 1920,
+ "shots": [
+  {
+   "name": "s01",
+   "start": 0.0,
+   "dur": 3.5,
+   "bg": {
+    "img": "p_hut.png",
+    "dist": 30
+   },
+   "layers": [
+    {
+     "img": "c_l_stand.png",
+     "dist": 6,
+     "cx": -0.18,
+     "cy": 0.36,
+     "h": 0.66,
+     "tint": [
+      0.82,
+      0.88,
+      1.0
+     ],
+     "breathe": true,
+     "focus": true
+    }
+   ],
+   "cam": {
+    "push": 1.2,
+    "rz": [
+     2,
+     -1
+    ]
+   },
+   "fx": [
+    {
+     "type": "embers",
+     "at": [
+      0.18,
+      0.22,
+      12
+     ],
+     "spread": [
+      0.3,
+      0.1
+     ],
+     "count": 140
+    }
+   ],
+   "rays": {
+    "from": [
+     3,
+     30,
+     12
+    ]
+   }
+  },
+  {
+   "name": "s02",
+   "start": 3.5,
+   "dur": 2.9,
+   "bg": {
+    "img": "p_hut.png",
+    "dist": 30,
+    "cx": 0.25
+   },
+   "layers": [
+    {
+     "img": "c_l_face.png",
+     "dist": 2.6,
+     "cx": 0,
+     "cy": 0.42,
+     "h": 0.95,
+     "breathe": true,
+     "focus": true
+    }
+   ],
+   "cam": {
+    "push": 0.45,
+    "rz": [
+     0,
+     0
+    ]
+   },
+   "fstop": 1.6,
+   "fx": [
+    {
+     "type": "embers",
+     "at": [
+      0,
+      0.1,
+      2.2
+     ],
+     "spread": [
+      1,
+      0.1
+     ],
+     "count": 60
+    }
+   ]
+  },
+  {
+   "name": "s03",
+   "start": 6.4,
+   "dur": 4.5,
+   "bg": {
+    "img": "p_cliff.png",
+    "dist": 30
+   },
+   "layers": [
+    {
+     "img": "c_l_sitback.png",
+     "dist": 5,
+     "cx": 0.0,
+     "cy": 0.2,
+     "h": 0.42
+    }
+   ],
+   "cam": {
+    "push": 0.3,
+    "dz": 0.25,
+    "rx": [
+     -1,
+     3
+    ]
+   },
+   "fog": {
+    "density": 0.003,
+    "color": [
+     0.7,
+     0.8,
+     1
+    ]
+   },
+   "fx": [
+    {
+     "type": "moon",
+     "from": [
+      -0.4,
+      0.62
+     ],
+     "to": [
+      0.4,
+      0.62
+     ],
+     "arc": 0.08,
+     "dist": 24,
+     "size": 0.04
+    },
+    {
+     "type": "sparkles",
+     "at": [
+      0,
+      0.4,
+      8
+     ],
+     "spread": [
+      1,
+      0.4
+     ],
+     "count": 50,
+     "size": 0.012,
+     "color": [
+      0.8,
+      0.9,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "s04",
+   "start": 10.9,
+   "dur": 1.9,
+   "bg": {
+    "img": "p_window.png",
+    "dist": 25
+   },
+   "layers": [
+    {
+     "img": "c_u_lamp.png",
+     "dist": 4.5,
+     "cx": -0.18,
+     "cy": 0.42,
+     "h": 0.82,
+     "breathe": true,
+     "focus": true
+    }
+   ],
+   "cam": {
+    "push": 0.5,
+    "dx": 0.12
+   },
+   "fog": {
+    "density": 0.004,
+    "color": [
+     1,
+     0.85,
+     0.6
+    ]
+   },
+   "world": [
+    [
+     0.05,
+     0.03,
+     0.02
+    ],
+    0.5
+   ],
+   "fx": [
+    {
+     "type": "glow",
+     "at": [
+      0.05,
+      0.45,
+      4.2
+     ],
+     "energy": 600,
+     "color": [
+      1,
+      0.7,
+      0.35
+     ]
+    },
+    {
+     "type": "dust",
+     "at": [
+      0,
+      0.5,
+      4
+     ],
+     "spread": [
+      1,
+      0.8
+     ],
+     "count": 120
+    }
+   ]
+  },
+  {
+   "name": "s05",
+   "start": 12.8,
+   "dur": 1.8,
+   "bg": {
+    "img": "p_courtyard.png",
+    "dist": 25
+   },
+   "layers": [
+    {
+     "img": "c_sita.png",
+     "dist": 6,
+     "cx": -0.22,
+     "cy": 0.42,
+     "h": 0.72,
+     "keys": [
+      [
+       0,
+       -0.05,
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       1.8,
+       0.02,
+       0,
+       0,
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "img": "c_u_happy.png",
+     "dist": 5.6,
+     "cx": 0.22,
+     "cy": 0.42,
+     "h": 0.72,
+     "focus": true,
+     "keys": [
+      [
+       0,
+       0.05,
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       1.8,
+       -0.02,
+       0,
+       0,
+       1,
+       1
+      ]
+     ]
+    }
+   ],
+   "cam": {
+    "push": 0.4
+   },
+   "fog": {
+    "density": 0.002,
+    "color": [
+     1,
+     0.95,
+     0.85
+    ]
+   },
+   "world": [
+    [
+     0.3,
+     0.25,
+     0.2
+    ],
+    0.6
+   ],
+   "fx": [
+    {
+     "type": "petals",
+     "at": [
+      0,
+      0.95,
+      5
+     ],
+     "spread": [
+      1.2,
+      0.1
+     ],
+     "count": 90
+    }
+   ]
+  },
+  {
+   "name": "s06",
+   "start": 14.6,
+   "dur": 1.1,
+   "bg": {
+    "img": "p_chamber.png",
+    "dist": 25
+   },
+   "layers": [
+    {
+     "img": "c_couple.png",
+     "dist": 4.5,
+     "cx": 0,
+     "cy": 0.42,
+     "h": 0.85,
+     "focus": true,
+     "breathe": true
+    }
+   ],
+   "cam": {
+    "push": 0.35,
+    "rz": [
+     1.5,
+     0
+    ]
+   },
+   "fog": {
+    "density": 0.004,
+    "color": [
+     1,
+     0.85,
+     0.6
+    ]
+   },
+   "world": [
+    [
+     0.05,
+     0.03,
+     0.02
+    ],
+    0.5
+   ],
+   "fx": [
+    {
+     "type": "dust",
+     "at": [
+      0,
+      0.5,
+      4
+     ],
+     "spread": [
+      1,
+      0.8
+     ],
+     "count": 100
+    }
+   ]
+  },
+  {
+   "name": "s07",
+   "start": 15.7,
+   "dur": 2.3,
+   "bg": {
+    "img": "p_gate.png",
+    "dist": 30
+   },
+   "layers": [
+    {
+     "img": "c_trio.png",
+     "dist": 4,
+     "cx": 0,
+     "cy": 0.3,
+     "h": 0.55,
+     "bob": 0.025,
+     "keys": [
+      [
+       0,
+       0,
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       2.3,
+       0,
+       0.06,
+       5,
+       1,
+       1
+      ]
+     ]
+    }
+   ],
+   "cam": {
+    "push": 0.6
+   },
+   "fog": {
+    "density": 0.004,
+    "color": [
+     1,
+     0.92,
+     0.75
+    ]
+   },
+   "world": [
+    [
+     0.3,
+     0.25,
+     0.2
+    ],
+    0.6
+   ],
+   "rays": {
+    "from": [
+     0,
+     40,
+     12
+    ],
+    "color": [
+     1,
+     0.9,
+     0.7
+    ],
+    "energy": 30000
+   },
+   "fx": [
+    {
+     "type": "dust",
+     "at": [
+      0,
+      0.4,
+      6
+     ],
+     "spread": [
+      1,
+      0.8
+     ],
+     "count": 140
+    }
+   ]
+  },
+  {
+   "name": "s08",
+   "start": 18.0,
+   "dur": 1.8,
+   "bg": {
+    "img": "p_balcony.png",
+    "dist": 25
+   },
+   "layers": [
+    {
+     "img": "c_u_balcony.png",
+     "dist": 3.2,
+     "cx": -0.12,
+     "cy": 0.42,
+     "h": 0.95,
+     "focus": true,
+     "sway": 0.6
+    }
+   ],
+   "cam": {
+    "push": 0.3,
+    "dx": 0.2
+   },
+   "fog": {
+    "density": 0.002,
+    "color": [
+     1,
+     0.85,
+     0.6
+    ]
+   },
+   "world": [
+    [
+     0.3,
+     0.2,
+     0.15
+    ],
+    0.5
+   ],
+   "fx": [
+    {
+     "type": "petals",
+     "at": [
+      0,
+      0.95,
+      3
+     ],
+     "spread": [
+      1.2,
+      0.1
+     ],
+     "count": 40
+    }
+   ]
+  },
+  {
+   "name": "s09",
+   "start": 19.8,
+   "dur": 2.0,
+   "bg": {
+    "img": "p_hut.png",
+    "dist": 26,
+    "cx": 0.15
+   },
+   "layers": [
+    {
+     "img": "c_l_sit.png",
+     "dist": 4.5,
+     "cx": -0.2,
+     "cy": 0.3,
+     "h": 0.55,
+     "tint": [
+      0.82,
+      0.88,
+      1.0
+     ],
+     "breathe": true,
+     "focus": true
+    }
+   ],
+   "cam": {
+    "push": 0.5,
+    "rz": [
+     -2,
+     0
+    ]
+   },
+   "fx": [
+    {
+     "type": "sparkles",
+     "at": [
+      0,
+      0.35,
+      6
+     ],
+     "spread": [
+      1,
+      0.5
+     ],
+     "count": 40,
+     "color": [
+      1,
+      0.9,
+      0.5
+     ],
+     "size": 0.012
+    }
+   ],
+   "rays": {
+    "from": [
+     -3,
+     30,
+     12
+    ]
+   }
+  },
+  {
+   "name": "s10",
+   "start": 21.8,
+   "dur": 6.6,
+   "bg": {
+    "img": "u3d_bg.png",
+    "dist": 33,
+    "cover": 1.25
+   },
+   "layers": [
+    {
+     "img": "u3d_mid.png",
+     "dist": 17,
+     "cx": 0,
+     "cy": 0.55,
+     "h": 1.15,
+     "tint": [
+      0.8,
+      0.88,
+      1
+     ]
+    },
+    {
+     "img": "u3d_nidra.png",
+     "dist": 11,
+     "cx": 0.18,
+     "cy": 0.62,
+     "h": 0.52,
+     "glow": 1.3,
+     "bob": 0.12,
+     "sway": 2,
+     "keys": [
+      [
+       0,
+       0,
+       -0.2,
+       0,
+       0,
+       1
+      ],
+      [
+       1.5,
+       0,
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       6.6,
+       0,
+       0,
+       0,
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "img": "u3d_lakshman.png",
+     "dist": 8,
+     "cx": -0.2,
+     "cy": 0.3,
+     "h": 0.48,
+     "tint": [
+      0.78,
+      0.85,
+      1
+     ],
+     "breathe": true,
+     "focus": true,
+     "keys": [
+      [
+       0,
+       -0.6,
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       3.2,
+       -0.6,
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       3.9,
+       0,
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       6.6,
+       0,
+       0,
+       0,
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "img": "u3d_fg.png",
+     "dist": 4.8,
+     "cx": 0,
+     "cy": 0.5,
+     "h": 1.2,
+     "glow": 0.55,
+     "tint": [
+      0.6,
+      0.7,
+      0.9
+     ]
+    }
+   ],
+   "cam": {
+    "push": 2.2,
+    "dx": -0.5,
+    "rz": [
+     3,
+     -3
+    ]
+   },
+   "rays": {
+    "from": [
+     4,
+     30,
+     12
+    ]
+   },
+   "fx": [
+    {
+     "type": "sparkles",
+     "at": [
+      0.18,
+      0.5,
+      11
+     ],
+     "spread": [
+      0.5,
+      0.4
+     ],
+     "count": 140,
+     "start": 0.2
+    },
+    {
+     "type": "glow",
+     "at": [
+      0.18,
+      0.55,
+      10.5
+     ],
+     "energy": 2500,
+     "start": 0.2
+    }
+   ]
+  },
+  {
+   "name": "s11",
+   "start": 28.4,
+   "dur": 3.9,
+   "bg": {
+    "img": "p_mist.png",
+    "dist": 20
+   },
+   "layers": [
+    {
+     "img": "c_l_plea.png",
+     "dist": 2.6,
+     "cx": 0,
+     "cy": 0.42,
+     "h": 0.95,
+     "breathe": true,
+     "focus": true
+    }
+   ],
+   "cam": {
+    "push": 0.45
+   },
+   "fstop": 1.8,
+   "fx": [
+    {
+     "type": "sparkles",
+     "at": [
+      0,
+      0.5,
+      3
+     ],
+     "spread": [
+      1,
+      0.8
+     ],
+     "count": 90,
+     "size": 0.008
+    },
+    {
+     "type": "glow",
+     "at": [
+      0.3,
+      0.8,
+      2
+     ],
+     "energy": 800
+    }
+   ]
+  },
+  {
+   "name": "s12",
+   "start": 32.3,
+   "dur": 2.3,
+   "bg": {
+    "img": "p_hut.png",
+    "dist": 22,
+    "cx": 0.3
+   },
+   "layers": [
+    {
+     "img": "c_l_back.png",
+     "dist": 2.3,
+     "cx": -0.18,
+     "cy": 0.45,
+     "h": 1.1
+    }
+   ],
+   "cam": {
+    "push": 0.3,
+    "dx": 0.1
+   },
+   "fx": [
+    {
+     "type": "embers",
+     "at": [
+      0.3,
+      0.2,
+      10
+     ],
+     "spread": [
+      0.3,
+      0.1
+     ],
+     "count": 80
+    },
+    {
+     "type": "sparkles",
+     "at": [
+      0,
+      0.4,
+      8
+     ],
+     "spread": [
+      1,
+      0.4
+     ],
+     "count": 30,
+     "color": [
+      1,
+      0.9,
+      0.5
+     ],
+     "size": 0.012
+    }
+   ]
+  },
+  {
+   "name": "s13",
+   "start": 34.6,
+   "dur": 3.2,
+   "bg": {
+    "img": "p_mist.png",
+    "dist": 20,
+    "cx": 0.2,
+    "cy": 0.6
+   },
+   "layers": [
+    {
+     "img": "c_n_bust.png",
+     "dist": 3.5,
+     "cx": 0,
+     "cy": 0.42,
+     "h": 0.95,
+     "glow": 1.15,
+     "sway": 1.2,
+     "bob": 0.04,
+     "focus": true
+    }
+   ],
+   "cam": {
+    "push": 0.4,
+    "rz": [
+     -1,
+     1
+    ]
+   },
+   "fx": [
+    {
+     "type": "sparkles",
+     "at": [
+      0,
+      0.5,
+      4
+     ],
+     "spread": [
+      1,
+      0.8
+     ],
+     "count": 110,
+     "size": 0.01
+    }
+   ]
+  },
+  {
+   "name": "s14",
+   "start": 37.8,
+   "dur": 2.4,
+   "bg": {
+    "img": "p_mist.png",
+    "dist": 20,
+    "cx": -0.2,
+    "cy": 0.35
+   },
+   "layers": [
+    {
+     "img": "c_n_hand.png",
+     "dist": 3.5,
+     "cx": 0,
+     "cy": 0.42,
+     "h": 0.95,
+     "glow": 1.1,
+     "bob": 0.03,
+     "focus": true
+    }
+   ],
+   "cam": {
+    "push": 0.5
+   },
+   "fx": [
+    {
+     "type": "orb",
+     "at": [
+      0.0,
+      0.27,
+      3.2
+     ],
+     "size": 0.04,
+     "start": 0.2
+    },
+    {
+     "type": "sparkles",
+     "at": [
+      0,
+      0.5,
+      4
+     ],
+     "spread": [
+      1,
+      0.8
+     ],
+     "count": 60,
+     "size": 0.008
+    }
+   ]
+  },
+  {
+   "name": "s15",
+   "start": 40.2,
+   "dur": 2.1,
+   "bg": {
+    "img": "p_ayodhya.png",
+    "dist": 30
+   },
+   "layers": [
+    {
+     "img": "c_n_fly.png",
+     "dist": 8,
+     "cx": 0,
+     "cy": 0.7,
+     "h": 0.3,
+     "glow": 1.2,
+     "keys": [
+      [
+       0,
+       -0.75,
+       -0.03,
+       0,
+       1,
+       1
+      ],
+      [
+       2.1,
+       0.55,
+       0.05,
+       0,
+       1,
+       1
+      ]
+     ]
+    }
+   ],
+   "cam": {
+    "push": 0.5,
+    "dx": 0.3
+   },
+   "fog": {
+    "density": 0.003,
+    "color": [
+     0.7,
+     0.78,
+     1
+    ]
+   },
+   "fx": [
+    {
+     "type": "sparkles",
+     "at": [
+      0,
+      0.7,
+      8
+     ],
+     "spread": [
+      1.2,
+      0.1
+     ],
+     "count": 120,
+     "size": 0.015
+    }
+   ]
+  },
+  {
+   "name": "s16",
+   "start": 42.3,
+   "dur": 1.9,
+   "bg": {
+    "img": "p_bedroom_night.png",
+    "dist": 25
+   },
+   "layers": [
+    {
+     "img": "c_u_surprised.png",
+     "dist": 5,
+     "cx": -0.24,
+     "cy": 0.4,
+     "h": 0.72,
+     "breathe": true,
+     "focus": true
+    },
+    {
+     "img": "u3d_nidra.png",
+     "dist": 6,
+     "cx": 0.22,
+     "cy": 0.52,
+     "h": 0.72,
+     "glow": 1.3,
+     "bob": 0.06,
+     "keys": [
+      [
+       0,
+       0,
+       -0.05,
+       0,
+       0,
+       1
+      ],
+      [
+       0.8,
+       0,
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       1.9,
+       0,
+       0,
+       0,
+       1,
+       1
+      ]
+     ]
+    }
+   ],
+   "cam": {
+    "push": 0.4
+   },
+   "fx": [
+    {
+     "type": "sparkles",
+     "at": [
+      0.22,
+      0.5,
+      6
+     ],
+     "spread": [
+      0.5,
+      0.5
+     ],
+     "count": 100
+    },
+    {
+     "type": "glow",
+     "at": [
+      0.22,
+      0.5,
+      5.5
+     ],
+     "energy": 2000
+    }
+   ]
+  },
+  {
+   "name": "s17",
+   "start": 44.2,
+   "dur": 1.6,
+   "bg": {
+    "img": "p_bedroom_night.png",
+    "dist": 22,
+    "cx": -0.25
+   },
+   "layers": [
+    {
+     "img": "c_u_close.png",
+     "dist": 2.6,
+     "cx": 0,
+     "cy": 0.42,
+     "h": 0.95,
+     "focus": true,
+     "breathe": true
+    }
+   ],
+   "cam": {
+    "push": 0.35
+   },
+   "fstop": 1.8,
+   "fx": [
+    {
+     "type": "sparkles",
+     "at": [
+      0,
+      0.5,
+      2.4
+     ],
+     "spread": [
+      1,
+      0.8
+     ],
+     "count": 80,
+     "size": 0.008
+    },
+    {
+     "type": "glow",
+     "at": [
+      0.3,
+      0.6,
+      2
+     ],
+     "energy": 600
+    }
+   ]
+  },
+  {
+   "name": "s18",
+   "start": 45.8,
+   "dur": 2.8,
+   "bg": {
+    "img": "p_rain.png",
+    "dist": 25
+   },
+   "layers": [
+    {
+     "img": "c_l_rain.png",
+     "dist": 5,
+     "cx": 0,
+     "cy": 0.38,
+     "h": 0.72,
+     "tint": [
+      0.82,
+      0.88,
+      1.0
+     ],
+     "breathe": true,
+     "focus": true
+    }
+   ],
+   "cam": {
+    "push": 0.6,
+    "rz": [
+     1,
+     -1
+    ]
+   },
+   "world": [
+    [
+     0.02,
+     0.025,
+     0.04
+    ],
+    0.4
+   ],
+   "fx": [
+    {
+     "type": "rain",
+     "at": [
+      0,
+      0.5,
+      4
+     ],
+     "spread": [
+      1,
+      1
+     ],
+     "count": 6000
+    },
+    {
+     "type": "lightning",
+     "times": [
+      0.25,
+      1.9
+     ]
+    }
+   ]
+  },
+  {
+   "name": "s19",
+   "start": 48.6,
+   "dur": 3.5,
+   "bg": {
+    "img": "p_bedroom_night.png",
+    "dist": 22,
+    "cx": -0.22,
+    "cy": 0.5,
+    "cover": 1.45
+   },
+   "layers": [
+    {
+     "img": "c_u_sleep.png",
+     "dist": 5,
+     "cx": 0.22,
+     "cy": 0.52,
+     "h": 0.26,
+     "breathe": true,
+     "focus": true
+    }
+   ],
+   "cam": {
+    "push": 1.6,
+    "dx": 0.35,
+    "dz": 0.1
+   },
+   "fx": [
+    {
+     "type": "sparkles",
+     "at": [
+      0.22,
+      0.55,
+      4
+     ],
+     "spread": [
+      0.6,
+      0.4
+     ],
+     "count": 70,
+     "size": 0.01
+    },
+    {
+     "type": "glow",
+     "at": [
+      0.22,
+      0.55,
+      3.6
+     ],
+     "energy": 500
+    }
+   ]
+  },
+  {
+   "name": "s20",
+   "start": 52.1,
+   "dur": 3.2,
+   "bg": {
+    "img": "p_lanka.png",
+    "dist": 30
+   },
+   "layers": [
+    {
+     "img": "c_i_chariot.png",
+     "dist": 8,
+     "cx": 0.1,
+     "cy": 0.72,
+     "h": 0.4,
+     "bob": 0.08,
+     "keys": [
+      [
+       0,
+       0.55,
+       0.05,
+       0,
+       1,
+       1
+      ],
+      [
+       3.2,
+       0.05,
+       0,
+       0,
+       1,
+       1
+      ]
+     ]
+    }
+   ],
+   "cam": {
+    "push": 0.6
+   },
+   "world": [
+    [
+     0.03,
+     0.02,
+     0.05
+    ],
+    0.4
+   ],
+   "fog": {
+    "density": 0.004,
+    "color": [
+     0.75,
+     0.65,
+     1
+    ]
+   },
+   "fx": [
+    {
+     "type": "lightning",
+     "times": [
+      0.35,
+      2.3
+     ]
+    },
+    {
+     "type": "embers",
+     "at": [
+      0,
+      0.15,
+      10
+     ],
+     "spread": [
+      1,
+      0.2
+     ],
+     "count": 90
+    }
+   ]
+  },
+  {
+   "name": "s21",
+   "start": 55.3,
+   "dur": 4.3,
+   "bg": {
+    "img": "p_storm.png",
+    "dist": 20
+   },
+   "layers": [
+    {
+     "img": "c_i_bust.png",
+     "dist": 2.8,
+     "cx": 0,
+     "cy": 0.42,
+     "h": 0.95,
+     "focus": true,
+     "breathe": true
+    }
+   ],
+   "cam": {
+    "push": 0.5,
+    "rz": [
+     1,
+     -1
+    ]
+   },
+   "world": [
+    [
+     0.03,
+     0.02,
+     0.05
+    ],
+    0.4
+   ],
+   "fx": [
+    {
+     "type": "lightning",
+     "times": [
+      0.5,
+      2.7
+     ]
+    },
+    {
+     "type": "embers",
+     "at": [
+      0,
+      0.05,
+      2.5
+     ],
+     "spread": [
+      1,
+      0.1
+     ],
+     "count": 70
+    }
+   ]
+  },
+  {
+   "name": "s22",
+   "start": 59.6,
+   "dur": 2.3,
+   "bg": {
+    "img": "p_battle.png",
+    "dist": 25
+   },
+   "layers": [
+    {
+     "img": "c_l_bow.png",
+     "dist": 4.8,
+     "cx": -0.12,
+     "cy": 0.4,
+     "h": 0.75,
+     "focus": true,
+     "breathe": true
+    }
+   ],
+   "cam": {
+    "push": 0.5
+   },
+   "world": [
+    [
+     0.08,
+     0.04,
+     0.02
+    ],
+    0.5
+   ],
+   "fx": [
+    {
+     "type": "embers",
+     "at": [
+      0,
+      0.1,
+      6
+     ],
+     "spread": [
+      1,
+      0.2
+     ],
+     "count": 120
+    },
+    {
+     "type": "arrow",
+     "from": [
+      0.12,
+      0.53,
+      4.8
+     ],
+     "to": [
+      0.9,
+      0.6,
+      9
+     ],
+     "start": 1.6,
+     "dur": 0.25
+    }
+   ]
+  },
+  {
+   "name": "s23",
+   "start": 61.9,
+   "dur": 4.1,
+   "bg": {
+    "img": "p_battle.png",
+    "dist": 25,
+    "cy": 0.25
+   },
+   "layers": [
+    {
+     "img": "c_u_ghost.png",
+     "dist": 14,
+     "cx": 0.1,
+     "cy": 0.7,
+     "h": 0.6,
+     "glow": 1.2,
+     "keys": [
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       1.5,
+       0,
+       0,
+       0,
+       0.85,
+       1
+      ],
+      [
+       4.1,
+       0,
+       0,
+       0,
+       0.85,
+       1
+      ]
+     ]
+    },
+    {
+     "img": "c_l_release.png",
+     "dist": 5,
+     "cx": -0.16,
+     "cy": 0.34,
+     "h": 0.72,
+     "focus": true
+    }
+   ],
+   "cam": {
+    "push": 0.5,
+    "rx": [
+     0,
+     3
+    ]
+   },
+   "world": [
+    [
+     0.08,
+     0.04,
+     0.02
+    ],
+    0.5
+   ],
+   "fx": [
+    {
+     "type": "arrow",
+     "from": [
+      0.05,
+      0.55,
+      5
+     ],
+     "to": [
+      0.45,
+      1.1,
+      14
+     ],
+     "start": 0.05,
+     "dur": 0.35
+    },
+    {
+     "type": "embers",
+     "at": [
+      0,
+      0.1,
+      6
+     ],
+     "spread": [
+      1,
+      0.2
+     ],
+     "count": 90
+    },
+    {
+     "type": "glow",
+     "at": [
+      0.1,
+      0.7,
+      12
+     ],
+     "energy": 3000,
+     "start": 0.5
+    }
+   ]
+  },
+  {
+   "name": "s24",
+   "start": 66.0,
+   "dur": 3.8,
+   "bg": {
+    "img": "p_bedroom_dawn.png",
+    "dist": 25
+   },
+   "layers": [
+    {
+     "img": "c_u_wake.png",
+     "dist": 4,
+     "cx": 0.08,
+     "cy": 0.41,
+     "h": 0.9,
+     "focus": true,
+     "breathe": true
+    }
+   ],
+   "cam": {
+    "push": 0.45
+   },
+   "world": [
+    [
+     0.3,
+     0.22,
+     0.12
+    ],
+    0.6
+   ],
+   "fog": {
+    "density": 0.005,
+    "color": [
+     1,
+     0.85,
+     0.6
+    ]
+   },
+   "rays": {
+    "from": [
+     -4,
+     20,
+     6
+    ],
+    "color": [
+     1,
+     0.85,
+     0.6
+    ],
+    "energy": 20000
+   },
+   "fx": [
+    {
+     "type": "dust",
+     "at": [
+      0,
+      0.5,
+      4
+     ],
+     "spread": [
+      1,
+      0.8
+     ],
+     "count": 160
+    }
+   ]
+  },
+  {
+   "name": "s25",
+   "start": 69.8,
+   "dur": 2.9,
+   "bg": {
+    "img": "p_hill.png",
+    "dist": 30
+   },
+   "layers": [
+    {
+     "img": "c_l_hero.png",
+     "dist": 5,
+     "cx": 0,
+     "cy": 0.4,
+     "h": 0.8,
+     "focus": true,
+     "breathe": true,
+     "sway": 0.4
+    }
+   ],
+   "cam": {
+    "push": 0.5,
+    "dz": -0.2,
+    "rx": [
+     0,
+     4
+    ]
+   },
+   "world": [
+    [
+     0.3,
+     0.2,
+     0.1
+    ],
+    0.6
+   ],
+   "fog": {
+    "density": 0.003,
+    "color": [
+     1,
+     0.85,
+     0.6
+    ]
+   },
+   "fx": [
+    {
+     "type": "dust",
+     "at": [
+      0,
+      0.5,
+      5
+     ],
+     "spread": [
+      1,
+      0.8
+     ],
+     "count": 100
+    }
+   ]
+  },
+  {
+   "name": "s26",
+   "start": 72.7,
+   "dur": 4.3,
+   "bg": {
+    "img": "p_hall.png",
+    "dist": 30
+   },
+   "layers": [
+    {
+     "img": "c_u_alone.png",
+     "dist": 11,
+     "cx": 0,
+     "cy": 0.27,
+     "h": 0.24,
+     "focus": true
+    }
+   ],
+   "cam": {
+    "push": -1.5,
+    "dz": 0.2
+   },
+   "world": [
+    [
+     0.02,
+     0.02,
+     0.03
+    ],
+    0.4
+   ],
+   "fog": {
+    "density": 0.005,
+    "color": [
+     0.8,
+     0.85,
+     0.95
+    ]
+   },
+   "rays": {
+    "from": [
+     -6,
+     30,
+     14
+    ],
+    "color": [
+     0.85,
+     0.9,
+     1
+    ],
+    "energy": 20000
+   },
+   "fx": [
+    {
+     "type": "dust",
+     "at": [
+      0,
+      0.5,
+      8
+     ],
+     "spread": [
+      1,
+      0.8
+     ],
+     "count": 160
+    }
+   ]
+  }
+ ]
+}

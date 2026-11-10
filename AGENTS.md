@@ -14,7 +14,7 @@ Read `docs/PRODUCTION.md` for rules shared with Claude and `docs/ASSISTANTS.md` 
 | Timestamped changes | video-studio | revise-video |
 | Join audio parts, remove retakes, enhance voice | video-studio + audio-studio | studio-audio |
 | Animated insert into an edit | video-studio + animation-studio | animate |
-| Animated story or Short | animation-studio | animate-shot |
+| Animated story or Short | animation-studio | anim-director → animate-shot |
 | Cinematic documentary keyframes | animation-studio | doc-animation |
 | Action storyboard panels | animation-studio | closeup-shots |
 | Generate animation art directly in Codex | animation-studio | imagegen |

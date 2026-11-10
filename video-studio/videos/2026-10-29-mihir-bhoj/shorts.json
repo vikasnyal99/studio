@@ -1,0 +1,1458 @@
+{
+ "source": "shorts_src/upload_h264.mp4",
+ "note": "Times are seconds of the UPLOADED video (YouTube UYJkC288O4s, 9:43), not output/final.mp4. Words: shorts_src/upload_words.json, scene cuts: shorts_src/cuts.txt. Avoid narration with wrong years (372-377, 495.3-498.9, 537-540).",
+ "shorts": {
+  "s1_kaun_tha_samrat": {
+   "layout": "reframe",
+   "kicker": "GURJAR ITIHAS",
+   "title": "Kaun tha yeh<br/><b>Gurjar Samrat?</b>",
+   "cta": "Poori kahani ▶ channel par",
+   "pieces": [
+    [
+     0,
+     48.2
+    ]
+   ],
+   "shots": [
+    {
+     "t": 0,
+     "m": "split",
+     "a": [
+      24,
+      40,
+      1.35
+     ],
+     "b": [
+      80,
+      38,
+      1.35
+     ]
+    },
+    {
+     "t": 6.3,
+     "m": "fill",
+     "x": 40,
+     "y": 45,
+     "z": 1.0,
+     "x2": 30
+    },
+    {
+     "t": 8.7,
+     "m": "fill",
+     "x": 25,
+     "y": 40,
+     "z": 1.0,
+     "x2": 70
+    },
+    {
+     "t": 12.0,
+     "m": "fill",
+     "x": 47,
+     "y": 42,
+     "z": 1.0,
+     "x2": 50,
+     "z2": 1.08
+    },
+    {
+     "t": 15.5,
+     "m": "fill",
+     "x": 48,
+     "y": 46,
+     "z": 1.0,
+     "x2": 60
+    },
+    {
+     "t": 23.2,
+     "m": "split",
+     "a": [
+      33,
+      58,
+      1.35
+     ],
+     "b": [
+      68,
+      46,
+      1.35
+     ]
+    },
+    {
+     "t": 29.8,
+     "m": "fill",
+     "x": 22,
+     "y": 45,
+     "z": 1.0,
+     "x2": 62
+    },
+    {
+     "t": 34.3,
+     "m": "fill",
+     "x": 55,
+     "y": 55,
+     "z": 1.0,
+     "x2": 63
+    },
+    {
+     "t": 39.9,
+     "m": "card",
+     "lines": [
+      [
+       "9th century ke",
+       70
+      ],
+      [
+       "ARAB ACCOUNTS",
+       100
+      ],
+      [
+       "mein",
+       60
+      ],
+      [
+       "ISLAM KA",
+       120
+      ],
+      [
+       "SABSE BADA DUSHMAN",
+       120,
+       "#e0453a"
+      ]
+     ]
+    },
+    {
+     "t": 45.0,
+     "m": "card",
+     "lines": [
+      [
+       "Naam tha",
+       80
+      ],
+      [
+       "MIHIR BHOJ",
+       190,
+       "#e8b34b"
+      ],
+      [
+       "GURJAR SAMRAT",
+       90
+      ]
+     ]
+    }
+   ],
+   "captions": [
+    [
+     0.0,
+     "Saal <b>711–712</b> ke beech"
+    ],
+    [
+     2.1,
+     "Muhammad bin Qasim ke campaign ne"
+    ],
+    [
+     4.2,
+     "Sindh mein <b>Arab rule</b> bana diya"
+    ],
+    [
+     6.3,
+     "Raja Dahir ki army <b>haari</b>"
+    ],
+    [
+     8.3,
+     "aur Sindh ke kai bade centres"
+    ],
+    [
+     10.3,
+     "Arab control mein aa gaye"
+    ],
+    [
+     11.5,
+     "Ab Arab governors ki nazar"
+    ],
+    [
+     13.4,
+     "Sindh se aage <b>Western India</b> par thi"
+    ],
+    [
+     15.5,
+     "8th century ki shuruaat mein"
+    ],
+    [
+     17.6,
+     "unki armies ne"
+    ],
+    [
+     18.6,
+     "<b>Gujarat, Saurashtra, Kutch</b>"
+    ],
+    [
+     20.5,
+     "aur <b>Malwa</b> mein campaign chalaye"
+    ],
+    [
+     22.6,
+     "aur yahan unhe aise Indian rulers ka"
+    ],
+    [
+     24.8,
+     "<b>resistance</b> face karna pada"
+    ],
+    [
+     26.3,
+     "jiski unhone <b>kalpana bhi nahi</b> ki thi"
+    ],
+    [
+     29.3,
+     "Ek aisa <b>samrat</b>"
+    ],
+    [
+     30.7,
+     "jiski <b>cavalry</b> ki taakat ka zikr"
+    ],
+    [
+     32.5,
+     "<b>Arab travellers</b> tak ne kiya"
+    ],
+    [
+     33.9,
+     "Ek aisa ruler"
+    ],
+    [
+     35.2,
+     "jiska empire <b>Kannauj</b> se lekar"
+    ],
+    [
+     37.2,
+     "Northern India ke bade regions tak tha"
+    ]
+   ]
+  },
+  "s6_arab_record_cavalry": {
+   "layout": "reframe",
+   "kicker": "ARAB RECORD · 9th CENTURY",
+   "title": "Arab record mein<br/><b>Gurjar cavalry</b>",
+   "cta": "Poori kahani ▶ channel par",
+   "pieces": [
+    [
+     485.1,
+     495.3
+    ],
+    [
+     498.9,
+     528.4
+    ]
+   ],
+   "shots": [
+    {
+     "t": 485.1,
+     "m": "fill",
+     "x": 25,
+     "y": 55,
+     "z": 1.0,
+     "x2": 65
+    },
+    {
+     "t": 491.8,
+     "m": "fill",
+     "x": 50,
+     "y": 50,
+     "z": 0.72,
+     "y2": 47,
+     "z2": 0.82
+    },
+    {
+     "t": 498.9,
+     "m": "fill",
+     "x": 50,
+     "y": 44,
+     "z": 0.95,
+     "z2": 1.15
+    },
+    {
+     "t": 507.2,
+     "m": "fill",
+     "x": 22,
+     "y": 45,
+     "z": 1.0,
+     "x2": 62
+    },
+    {
+     "t": 516.4,
+     "m": "split",
+     "a": [
+      16,
+      30,
+      1.6
+     ],
+     "b": [
+      15,
+      62,
+      1.6
+     ]
+    },
+    {
+     "t": 520.3,
+     "m": "fill",
+     "x": 20,
+     "y": 38,
+     "z": 1.1,
+     "x2": 72
+    },
+    {
+     "t": 524.4,
+     "m": "split",
+     "a": [
+      70,
+      32,
+      1.5
+     ],
+     "b": [
+      35,
+      62,
+      1.5
+     ]
+    }
+   ],
+   "captions": [
+    [
+     485.1,
+     "Gurjar Samrat <b>Mihir Bhoj</b> ki"
+    ],
+    [
+     487.3,
+     "military reputation ka zikr"
+    ],
+    [
+     488.6,
+     "Indian records ke alawa"
+    ],
+    [
+     489.9,
+     "<b>foreign accounts</b> mein bhi milta hai"
+    ],
+    [
+     491.4,
+     "9th century ke"
+    ],
+    [
+     492.6,
+     "<b>Arab merchant Sulaiman</b> se"
+    ],
+    [
+     494.2,
+     "jude ek account mein"
+    ],
+    [
+     498.9,
+     "Gurjar king ki <b>cavalry</b> ko"
+    ],
+    [
+     500.7,
+     "Indian rulers mein"
+    ],
+    [
+     502.0,
+     "<b>sabse strong</b> bataya gaya"
+    ],
+    [
+     503.1,
+     "Isi account mein Mihir Bhoj ko"
+    ],
+    [
+     504.8,
+     "Islam ka <b>bahut bada dushman</b>"
+    ],
+    [
+     506.1,
+     "bataya jata hai"
+    ],
+    [
+     506.8,
+     "Yeh us waqt ki"
+    ],
+    [
+     508.3,
+     "political aur military <b>rivalry</b> ka"
+    ],
+    [
+     509.9,
+     "evidence hai"
+    ],
+    [
+     510.9,
+     "Isse pata chalta hai ki"
+    ],
+    [
+     512.5,
+     "Gurjar dynasty ki military power"
+    ],
+    [
+     514.6,
+     "<b>India ke bahar</b> bhi mashhoor thi"
+    ],
+    [
+     516.2,
+     "Us period mein <b>cavalry</b>"
+    ],
+    [
+     517.4,
+     "bahut zaroori thi"
+    ],
+    [
+     518.9,
+     "<b>Tez ghode</b>"
+    ],
+    [
+     520.3,
+     "armies ko lambi doori"
+    ],
+    [
+     521.5,
+     "cover karne mein"
+    ],
+    [
+     522.3,
+     "battlefield mein <b>mobility</b>"
+    ],
+    [
+     524.4,
+     "aur rival forces ke khilaaf"
+    ],
+    [
+     526.1,
+     "<b>strategic advantage</b> lene mein"
+    ],
+    [
+     527.5,
+     "madad karte the"
+    ]
+   ]
+  },
+  "s7_varaha": {
+   "layout": "reframe",
+   "kicker": "GURJAR ITIHAS",
+   "title": "Flag par <b>Varaha</b><br/>kyun?",
+   "cta": "Poori kahani ▶ channel par",
+   "pieces": [
+    [
+     557.6,
+     581.9
+    ]
+   ],
+   "shots": [
+    {
+     "t": 557.6,
+     "m": "card",
+     "lines": [
+      [
+       "Gurjar Samrat",
+       80
+      ],
+      [
+       "MIHIR BHOJ",
+       170,
+       "#e8b34b"
+      ],
+      [
+       "ka famous title",
+       80
+      ]
+     ]
+    },
+    {
+     "t": 560.0,
+     "m": "card",
+     "lines": [
+      [
+       "title tha",
+       80
+      ],
+      [
+       "ADI VARAHA",
+       190,
+       "#e8b34b"
+      ]
+     ]
+    },
+    {
+     "t": 562.2,
+     "m": "fill",
+     "x": 50,
+     "y": 55,
+     "z": 0.86,
+     "y2": 48,
+     "z2": 0.95
+    },
+    {
+     "t": 566.6,
+     "m": "fill",
+     "x": 50,
+     "y": 52,
+     "z": 0.72,
+     "z2": 0.8
+    },
+    {
+     "t": 569.3,
+     "m": "fill",
+     "x": 50,
+     "y": 52,
+     "z": 0.72,
+     "z2": 0.76
+    },
+    {
+     "t": 573.3,
+     "m": "card",
+     "lines": [
+      [
+       "COINS",
+       190,
+       "#e8b34b"
+      ],
+      [
+       "kisi bhi raja ki",
+       80
+      ],
+      [
+       "HISTORY KA",
+       120
+      ],
+      [
+       "important source",
+       80
+      ]
+     ]
+    },
+    {
+     "t": 576.4,
+     "m": "fill",
+     "x": 15,
+     "y": 45,
+     "z": 1.0,
+     "x2": 40
+    }
+   ],
+   "captions": [
+    [
+     559.7,
+     "ek famous title tha"
+    ],
+    [
+     560.8,
+     "<b>Adi Varaha</b>"
+    ],
+    [
+     561.9,
+     "Varaha, Hindu tradition mein"
+    ],
+    [
+     563.9,
+     "<b>Bhagwan Vishnu</b> ke"
+    ],
+    [
+     564.7,
+     "boar avatar hain"
+    ],
+    [
+     565.7,
+     "Mihir Bhoj se jude coins par"
+    ],
+    [
+     567.8,
+     "<b>Varaha</b> ki imagery milti hai"
+    ],
+    [
+     569.3,
+     "aur <b>Adi Varaha</b> title"
+    ],
+    [
+     570.5,
+     "unki royal identity ka"
+    ],
+    [
+     572.2,
+     "important hissa tha"
+    ],
+    [
+     576.1,
+     "Unse humein unke <b>titles</b>"
+    ],
+    [
+     577.9,
+     "religious symbolism, <b>currency</b>"
+    ],
+    [
+     579.2,
+     "aur political authority ke baare mein"
+    ],
+    [
+     580.9,
+     "jaankari milti hai"
+    ]
+   ]
+  },
+  "s2_memes_vs_itihas": {
+   "layout": "reframe",
+   "kicker": "SOCIAL MEDIA vs ITIHAS",
+   "title": "Gurjar = sirf<br/><b>memes?</b>",
+   "cta": "Poori kahani ▶ channel par",
+   "pieces": [
+    [
+     49.1,
+     97.8
+    ]
+   ],
+   "shots": [
+    {
+     "t": 49.1,
+     "m": "fill",
+     "x": 55,
+     "y": 45,
+     "z": 1.0,
+     "x2": 62
+    },
+    {
+     "t": 52.9,
+     "m": "card",
+     "lines": [
+      [
+       "1 VIRAL VIDEO",
+       120
+      ],
+      [
+       "1 CONTROVERSY",
+       110
+      ],
+      [
+       "1 INCIDENT",
+       110
+      ]
+     ],
+     "dim": true
+    },
+    {
+     "t": 58.0,
+     "m": "card",
+     "lines": [
+      [
+       "aur poori",
+       80
+      ],
+      [
+       "COMMUNITY",
+       160,
+       "#e8b34b"
+      ],
+      [
+       "par ek LABEL",
+       110
+      ]
+     ],
+     "dim": true
+    },
+    {
+     "t": 60.3,
+     "m": "card",
+     "lines": [
+      [
+       "GUJJARON",
+       170,
+       "#e8b34b"
+      ],
+      [
+       "ke saath bhi",
+       80
+      ],
+      [
+       "KAI BAAR",
+       130,
+       "#e0453a"
+      ]
+     ],
+     "dim": true
+    },
+    {
+     "t": 62.5,
+     "m": "card",
+     "lines": [
+      [
+       "NCR",
+       120
+      ],
+      [
+       "PROPERTY POLITICS",
+       105,
+       "#e8b34b"
+      ],
+      [
+       "rent · local dominance",
+       70
+      ]
+     ],
+     "dim": true
+    },
+    {
+     "t": 66.2,
+     "m": "card",
+     "lines": [
+      [
+       "SOCIAL MEDIA",
+       100
+      ],
+      [
+       "MEMES",
+       200,
+       "#e0453a"
+      ],
+      [
+       "limited narratives",
+       80
+      ]
+     ],
+     "dim": true
+    },
+    {
+     "t": 71.9,
+     "m": "split",
+     "a": [
+      22,
+      45,
+      1.15
+     ],
+     "b": [
+      75,
+      45,
+      1.15
+     ]
+    },
+    {
+     "t": 76.8,
+     "m": "fill",
+     "x": 50,
+     "y": 50,
+     "z": 0.8,
+     "z2": 0.9
+    },
+    {
+     "t": 81.2,
+     "m": "fill",
+     "x": 22,
+     "y": 45,
+     "z": 1.0,
+     "x2": 78
+    },
+    {
+     "t": 83.7,
+     "m": "card",
+     "lines": [
+      [
+       "EK NAAM",
+       170,
+       "#e8b34b"
+      ],
+      [
+       "jise aaj log",
+       70
+      ],
+      [
+       "local politics aur controversies mein",
+       56
+      ],
+      [
+       "sunte hain",
+       70
+      ]
+     ]
+    },
+    {
+     "t": 88.5,
+     "m": "card",
+     "lines": [
+      [
+       "EARLY MEDIEVAL",
+       110
+      ],
+      [
+       "INDIA",
+       170,
+       "#e8b34b"
+      ],
+      [
+       "ke powerful empires",
+       70
+      ]
+     ]
+    },
+    {
+     "t": 93.1,
+     "m": "fill",
+     "x": 52,
+     "y": 45,
+     "z": 1.0,
+     "z2": 1.15
+    },
+    {
+     "t": 95.8,
+     "m": "card",
+     "lines": [
+      [
+       "GURJAR-PRATIHARA",
+       115,
+       "#e8b34b"
+      ],
+      [
+       "DYNASTY",
+       120
+      ]
+     ]
+    }
+   ],
+   "captions": [
+    [
+     49.1,
+     "Aaj <b>social media</b> ke daur mein"
+    ],
+    [
+     50.7,
+     "kisi bhi community ki image banane mein"
+    ],
+    [
+     52.7,
+     "zyada time nahi lagta"
+    ],
+    [
+     53.8,
+     "Ek viral video, ek controversy"
+    ],
+    [
+     56.6,
+     "ya kisi ek insaan ka incident"
+    ],
+    [
+     58.0,
+     "aur poori community ko ek label"
+    ],
+    [
+     60.3,
+     "Gujjaron ke saath bhi aisa kai baar hota hai"
+    ],
+    [
+     62.5,
+     "NCR ki <b>property politics</b> ho"
+    ],
+    [
+     64.4,
+     "rent aur <b>local dominance</b> ki baat ho"
+    ],
+    [
+     66.2,
+     "social media par bante memes"
+    ],
+    [
+     71.9,
+     "Lekin kisi community ki aaj ki image"
+    ],
+    [
+     74.4,
+     "aur uski poori <b>historical journey</b>"
+    ],
+    [
+     75.7,
+     "dono ek cheez nahi hain"
+    ],
+    [
+     76.8,
+     "Aaj ki generation ko apni pehchaan"
+    ],
+    [
+     79.1,
+     "sirf <b>memes aur stereotypes</b> se nahi"
+    ],
+    [
+     81.0,
+     "balki <b>history</b> se bhi pata honi chahiye"
+    ],
+    [
+     82.9,
+     "Kyunki jis naam ko aaj log"
+    ],
+    [
+     88.5,
+     "usse judi historical stories"
+    ],
+    [
+     89.8,
+     "humein early medieval India ke"
+    ],
+    [
+     91.7,
+     "<b>powerful empires</b> tak le jaati hain"
+    ],
+    [
+     93.1,
+     "Aur yahin se kahani ka <b>scale</b> badal jata hai"
+    ],
+    [
+     95.4,
+     "Hum baat kar rahe hain"
+    ],
+    [
+     96.5,
+     "<b>Gurjar-Pratihara dynasty</b> ki"
+    ]
+   ]
+  },
+  "s3_nagabhata": {
+   "layout": "reframe",
+   "kicker": "GWALIOR INSCRIPTION",
+   "title": "Arab sena ke saamne<br/><b>Nagabhata</b>",
+   "cta": "Poori kahani ▶ channel par",
+   "pieces": [
+    [
+     249.9,
+     295.6
+    ]
+   ],
+   "shots": [
+    {
+     "t": 249.9,
+     "m": "fill",
+     "x": 55,
+     "y": 35,
+     "z": 1.0,
+     "x2": 48,
+     "y2": 52
+    },
+    {
+     "t": 259.2,
+     "m": "fill",
+     "x": 30,
+     "y": 40,
+     "z": 1.0,
+     "x2": 42
+    },
+    {
+     "t": 261.2,
+     "m": "fill",
+     "x": 28,
+     "y": 40,
+     "z": 0.85,
+     "x2": 42,
+     "y2": 50,
+     "label": "Wikipedia · Nagabhata I"
+    },
+    {
+     "t": 268.8,
+     "m": "fill",
+     "x": 35,
+     "y": 50,
+     "z": 1.0,
+     "x2": 65,
+     "label": "Gwalior"
+    },
+    {
+     "t": 272.2,
+     "m": "fill",
+     "x": 38,
+     "y": 44,
+     "z": 1.0,
+     "x2": 62,
+     "label": "Epigraphia Indica vol. 18 · Gwalior prasasti, p. 101"
+    },
+    {
+     "t": 277.2,
+     "m": "fill",
+     "x": 38,
+     "y": 32,
+     "z": 1.0,
+     "x2": 62,
+     "label": "Epigraphia Indica vol. 18"
+    },
+    {
+     "t": 283.8,
+     "m": "split",
+     "a": [
+      15,
+      45,
+      1.4
+     ],
+     "b": [
+      52,
+      35,
+      1.4
+     ]
+    },
+    {
+     "t": 290.7,
+     "m": "fill",
+     "x": 55,
+     "y": 38,
+     "z": 1.0,
+     "x2": 48
+    }
+   ],
+   "captions": [
+    [
+     249.9,
+     "Isi period mein <b>Central Asia</b> ki taraf"
+    ],
+    [
+     252.1,
+     "bhi Arab expansion hua"
+    ],
+    [
+     253.1,
+     "aur East mein"
+    ],
+    [
+     254.3,
+     "Indian subcontinent ke <b>western frontier</b> par"
+    ],
+    [
+     256.6,
+     "bhi unki nazar pahunch chuki thi"
+    ],
+    [
+     259.0,
+     "Inhi rulers mein se ek powerful naam tha"
+    ],
+    [
+     261.0,
+     "Gurjar-Pratihara dynasty ke <b>Nagabhata</b>"
+    ],
+    [
+     263.2,
+     "8th century ke first half mein"
+    ],
+    [
+     265.2,
+     "Nagabhata ne apni political"
+    ],
+    [
+     266.6,
+     "aur military power establish ki"
+    ],
+    [
+     268.2,
+     "Samrat Mihir Bhoj ke raj mein bane"
+    ],
+    [
+     270.9,
+     "<b>Gwalior inscription</b> mein"
+    ],
+    [
+     272.1,
+     "Nagabhata ki tareef karte hue"
+    ],
+    [
+     273.5,
+     "kaha gaya ki usne"
+    ],
+    [
+     275.2,
+     "ek <b>Mlechchha army</b> ko haraya"
+    ],
+    [
+     276.7,
+     "Historians is reference ko"
+    ],
+    [
+     278.2,
+     "us period ke <b>Arab campaigns</b> ke"
+    ],
+    [
+     279.6,
+     "context mein samajhte hain"
+    ],
+    [
+     280.8,
+     "Yaani jab Sindh mein"
+    ],
+    [
+     281.9,
+     "Arab rule ban chuka tha"
+    ],
+    [
+     283.5,
+     "aur Western India mein unki armies"
+    ],
+    [
+     285.3,
+     "aage badhne ki koshish kar rahi thi"
+    ],
+    [
+     287.0,
+     "tab <b>Nagabhata</b> jaise rulers"
+    ],
+    [
+     288.7,
+     "unke saamne khade the"
+    ],
+    [
+     290.9,
+     "Nagabhata ka <b>resistance</b>"
+    ],
+    [
+     291.9,
+     "Gurjar-Pratihara dynasty ke uday ka"
+    ],
+    [
+     294.4,
+     "ek important chapter bana"
+    ]
+   ]
+  },
+  "s4_kannauj": {
+   "layout": "reframe",
+   "kicker": "MIHIR BHOJ KA EMPIRE",
+   "title": "Kannauj itna<br/><b>important</b> kyun tha?",
+   "cta": "Poori kahani ▶ channel par",
+   "pieces": [
+    [
+     411.1,
+     453.2
+    ]
+   ],
+   "shots": [
+    {
+     "t": 411.1,
+     "m": "fill",
+     "x": 45,
+     "y": 45,
+     "z": 1.0,
+     "x2": 70
+    },
+    {
+     "t": 413.9,
+     "m": "card",
+     "lines": [
+      [
+       "Northern India ki",
+       80
+      ],
+      [
+       "POLITICAL SUPREMACY",
+       105,
+       "#e8b34b"
+      ],
+      [
+       "ka centre",
+       80
+      ]
+     ]
+    },
+    {
+     "t": 416.8,
+     "m": "fill",
+     "x": 50,
+     "y": 50,
+     "z": 0.75,
+     "z2": 0.85,
+     "label": "Kannauj aaj · Ganga plains"
+    },
+    {
+     "t": 420.1,
+     "m": "fill",
+     "x": 20,
+     "y": 45,
+     "z": 1.0,
+     "x2": 75
+    },
+    {
+     "t": 425.4,
+     "m": "fill",
+     "x": 30,
+     "y": 45,
+     "z": 1.0,
+     "x2": 70
+    },
+    {
+     "t": 432.7,
+     "m": "fill",
+     "x": 58,
+     "y": 44,
+     "z": 1.2,
+     "x2": 60,
+     "z2": 1.26
+    },
+    {
+     "t": 437.5,
+     "m": "fill",
+     "x": 52,
+     "y": 44,
+     "z": 1.2,
+     "z2": 1.26
+    },
+    {
+     "t": 441.4,
+     "m": "fill",
+     "x": 60,
+     "y": 44,
+     "z": 1.2,
+     "x2": 58,
+     "label": "Map approximate · boundaries badalti rahin",
+     "z2": 1.26
+    },
+    {
+     "t": 448.7,
+     "m": "fill",
+     "x": 45,
+     "y": 40,
+     "z": 1.0,
+     "x2": 60
+    }
+   ],
+   "captions": [
+    [
+     411.1,
+     "Us period mein <b>Kannauj</b>"
+    ],
+    [
+     412.5,
+     "sirf ek city nahi tha"
+    ],
+    [
+     416.5,
+     "Kannauj par control ka matlab tha"
+    ],
+    [
+     418.5,
+     "<b>Ganga plains</b> mein influence"
+    ],
+    [
+     420.3,
+     "important political networks par"
+    ],
+    [
+     421.8,
+     "authority"
+    ],
+    [
+     422.6,
+     "aur doosre powerful rajaon ke saamne"
+    ],
+    [
+     424.5,
+     "apni position banana"
+    ],
+    [
+     426.1,
+     "Mihir Bhoj ke raj mein Pratihara"
+    ],
+    [
+     428.5,
+     "Kannauj ko apne <b>imperial power centre</b>"
+    ],
+    [
+     430.4,
+     "ki tarah banaye rakhne mein safal rahe"
+    ],
+    [
+     432.3,
+     "Unka influence aaj ke"
+    ],
+    [
+     433.8,
+     "<b>UP, Rajasthan aur MP</b>"
+    ],
+    [
+     436.1,
+     "ke bade hisson tak pahunchta tha"
+    ],
+    [
+     437.5,
+     "<b>North-Western India</b> mein bhi"
+    ],
+    [
+     439.1,
+     "Pratihara authority ke saboot milte hain"
+    ],
+    [
+     441.4,
+     "Empires ki exact boundaries"
+    ],
+    [
+     442.9,
+     "waqt ke saath badalti rahin"
+    ],
+    [
+     444.5,
+     "isliye aaj ki state boundaries ko"
+    ],
+    [
+     446.2,
+     "us daur ke map par"
+    ],
+    [
+     447.1,
+     "seedha apply nahi karna chahiye"
+    ],
+    [
+     448.4,
+     "Is scale ki political authority"
+    ],
+    [
+     450.6,
+     "banaye rakhna"
+    ],
+    [
+     451.4,
+     "us waqt ek <b>badi achievement</b> thi"
+    ]
+   ]
+  },
+  "s5_tripartite": {
+   "layout": "reframe",
+   "kicker": "TRIPARTITE STRUGGLE",
+   "title": "3 empires,<br/>1 city: <b>Kannauj</b>",
+   "cta": "Poori kahani ▶ channel par",
+   "pieces": [
+    [
+     453.2,
+     485.1
+    ]
+   ],
+   "shots": [
+    {
+     "t": 453.2,
+     "m": "fill",
+     "x": 38,
+     "y": 42,
+     "z": 1.0,
+     "x2": 62
+    },
+    {
+     "t": 456.9,
+     "m": "fill",
+     "x": 30,
+     "y": 40,
+     "z": 1.0,
+     "x2": 50,
+     "label": "Rashtrakutas · Deccan"
+    },
+    {
+     "t": 462.2,
+     "m": "fill",
+     "x": 30,
+     "y": 40,
+     "z": 0.85,
+     "x2": 38,
+     "y2": 50,
+     "label": "Wikipedia · Tripartite Struggle"
+    },
+    {
+     "t": 466.7,
+     "m": "fill",
+     "x": 50,
+     "y": 50,
+     "z": 0.8,
+     "z2": 0.88,
+     "label": "Pala school · Vishnu murti"
+    },
+    {
+     "t": 470.3,
+     "m": "fill",
+     "x": 40,
+     "y": 50,
+     "z": 1.0,
+     "x2": 60,
+     "label": "Kailasa mandir, Ellora · Rashtrakuta"
+    },
+    {
+     "t": 473.2,
+     "m": "fill",
+     "x": 52,
+     "y": 50,
+     "z": 1.0,
+     "z2": 1.08
+    },
+    {
+     "t": 483.3,
+     "m": "card",
+     "lines": [
+      [
+       "TRIPARTITE",
+       150,
+       "#e8b34b"
+      ],
+      [
+       "STRUGGLE",
+       150
+      ]
+     ]
+    }
+   ],
+   "captions": [
+    [
+     453.2,
+     "Kyunki Mihir Bhoj ke saamne"
+    ],
+    [
+     454.6,
+     "sirf chhote regional raja nahi the"
+    ],
+    [
+     456.9,
+     "balki subcontinent ke"
+    ],
+    [
+     458.3,
+     "<b>powerful empires</b> bhi the"
+    ],
+    [
+     459.4,
+     "jaise <b>Palas</b> aur <b>Rashtrakutas</b>"
+    ],
+    [
+     461.9,
+     "Mihir Bhoj ke samay"
+    ],
+    [
+     463.2,
+     "Northern India mein ek bada"
+    ],
+    [
+     464.6,
+     "political contest chal raha tha"
+    ],
+    [
+     466.4,
+     "Ek taraf Bengal aur Bihar mein"
+    ],
+    [
+     468.4,
+     "powerful <b>Pala dynasty</b>"
+    ],
+    [
+     469.8,
+     "doosri taraf Deccan mein"
+    ],
+    [
+     470.8,
+     "<b>Rashtrakutas</b> ka influence tha"
+    ],
+    [
+     473.0,
+     "aur Northern India mein <b>Gurjar-Pratihara</b>"
+    ],
+    [
+     475.0,
+     "apni supremacy banana chahte the"
+    ],
+    [
+     477.6,
+     "<b>Kannauj</b> aur uske aaspaas ke ilaake par"
+    ],
+    [
+     479.4,
+     "influence ke liye"
+    ],
+    [
+     480.1,
+     "in powers ke beech lambe chale conflict ko"
+    ],
+    [
+     482.5,
+     "history mein kaha jata hai"
+    ]
+   ]
+  }
+ }
+}

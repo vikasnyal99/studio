@@ -5,7 +5,9 @@ description: Entry point for "animate this" from ANY project: make an animated S
 
 # Animate with animation-studio (from any project)
 
-Pick the method first:
+**Plan first with `anim-director`**: it loads the video/span, recommends the style per part (`director/styles.md`),
+writes the world and character bibles and names the engine. The steps below are for getting audio and delivering.
+Older method pick (still valid inside the director's plan):
 - **Story / documentary / explainer beats** (true events, people, places, history; 16:9 inserts or long-form) → `doc-animation`
   (AniDoc look: cinematic keyframes + slow 2.5D moves, labels, year cards). Its own steps replace 3-5 below.
 - **Fights and fast action Shorts** → close-up storyboard edit (`closeup-shots`), which the user liked far more than rigged puppets.

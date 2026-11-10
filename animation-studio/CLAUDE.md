@@ -44,7 +44,12 @@ Never edit video-studio's `voice/`, `inbox/` or timing files from here; only add
 
 ## Skills
 
-The user prefers strong keyframes cut to narration over rigged character animation where illustrated art fits. Two looks:
+**Start every animation with `anim-director`** (`.claude/skills/anim-director/`): load the video part → style per part
+(`director/styles.md`) → world bible (`jobs/<video>/world.md`) → character bibles (`prompts/characters/`) → engine.
+Since 7 Nov 2026 the user wants MOVING PARTS (blink, lip sync, limbs, crowds, armies), not still slideshows: strong
+keyframe cuts stay, but every shot needs motion inside the frame. Third-party engines (Remotion skills, Manim,
+GSAP explainer, hand-drawn) are in `vendor/` (see `vendor/README.md`); tools in `~/tools` (Rhubarb, Manim venv, Blender).
+Earlier looks:
 - **Documentary (AniDoc look, `doc-animation`)**: 16:9 cinematic documentary visuals led by real documents/photos/maps, then unique illustrated keyframes where needed, purposeful Remotion moves + living light, name labels,
   year cards, chrome title, TV/CCTV frames, dips to black, no captions, no gore. Composition `Doc` (`src/doc/Doc.tsx`, data spec),
   `npm run doc`, `npm run prep-doc`, style `prompts/style-lock-doc.md`, shot plan `prompts/doc-frames.md`. Used for inserts other

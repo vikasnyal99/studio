@@ -1,0 +1,354 @@
+{
+ "nd_flat": {
+  "head": {
+   "src": "puppet/urmila/nd_flat/head.png",
+   "w": 477,
+   "h": 418,
+   "top": [
+    110,
+    26
+   ],
+   "bottom": [
+    406,
+    390
+   ],
+   "centre": [
+    210,
+    209
+   ],
+   "left": [
+    44,
+    95
+   ],
+   "right": [
+    209,
+    95
+   ]
+  },
+  "uarm_a": {
+   "src": "puppet/urmila/nd_flat/uarm_a.png",
+   "w": 153,
+   "h": 268,
+   "top": [
+    54,
+    17
+   ],
+   "bottom": [
+    113,
+    249
+   ],
+   "centre": [
+    78,
+    127
+   ],
+   "left": [
+    18,
+    61
+   ],
+   "right": [
+    94,
+    61
+   ]
+  },
+  "uarm_b": {
+   "src": "puppet/urmila/nd_flat/uarm_b.png",
+   "w": 159,
+   "h": 270,
+   "top": [
+    51,
+    18
+   ],
+   "bottom": [
+    119,
+    251
+   ],
+   "centre": [
+    82,
+    128
+   ],
+   "left": [
+    18,
+    62
+   ],
+   "right": [
+    94,
+    62
+   ]
+  },
+  "hair1": {
+   "src": "puppet/urmila/nd_flat/hair1.png",
+   "w": 202,
+   "h": 492,
+   "top": [
+    97,
+    29
+   ],
+   "bottom": [
+    50,
+    461
+   ],
+   "centre": [
+    98,
+    241
+   ],
+   "left": [
+    72,
+    110
+   ],
+   "right": [
+    144,
+    110
+   ]
+  },
+  "hair2": {
+   "src": "puppet/urmila/nd_flat/hair2.png",
+   "w": 165,
+   "h": 484,
+   "top": [
+    88,
+    28
+   ],
+   "bottom": [
+    110,
+    454
+   ],
+   "centre": [
+    77,
+    238
+   ],
+   "left": [
+    13,
+    109
+   ],
+   "right": [
+    62,
+    109
+   ]
+  },
+  "hair3": {
+   "src": "puppet/urmila/nd_flat/hair3.png",
+   "w": 141,
+   "h": 368,
+   "top": [
+    39,
+    22
+   ],
+   "bottom": [
+    103,
+    344
+   ],
+   "centre": [
+    73,
+    174
+   ],
+   "left": [
+    49,
+    83
+   ],
+   "right": [
+    83,
+    83
+   ]
+  },
+  "torso": {
+   "src": "puppet/urmila/nd_flat/torso.png",
+   "w": 442,
+   "h": 361,
+   "top": [
+    152,
+    23
+   ],
+   "bottom": [
+    385,
+    337
+   ],
+   "centre": [
+    188,
+    166
+   ],
+   "left": [
+    37,
+    82
+   ],
+   "right": [
+    234,
+    82
+   ]
+  },
+  "farm_a": {
+   "src": "puppet/urmila/nd_flat/farm_a.png",
+   "w": 119,
+   "h": 303,
+   "top": [
+    46,
+    19
+   ],
+   "bottom": [
+    83,
+    282
+   ],
+   "centre": [
+    57,
+    142
+   ],
+   "left": [
+    15,
+    69
+   ],
+   "right": [
+    78,
+    69
+   ]
+  },
+  "farm_b": {
+   "src": "puppet/urmila/nd_flat/farm_b.png",
+   "w": 112,
+   "h": 302,
+   "top": [
+    67,
+    19
+   ],
+   "bottom": [
+    36,
+    281
+   ],
+   "centre": [
+    55,
+    142
+   ],
+   "left": [
+    34,
+    69
+   ],
+   "right": [
+    96,
+    69
+   ]
+  },
+  "hand_palm": {
+   "src": "puppet/urmila/nd_flat/hand_palm.png",
+   "w": 245,
+   "h": 106,
+   "top": [
+    112,
+    9
+   ],
+   "bottom": [
+    140,
+    95
+   ],
+   "centre": [
+    123,
+    55
+   ],
+   "left": [
+    60,
+    25
+   ],
+   "right": [
+    168,
+    25
+   ]
+  },
+  "hand_open": {
+   "src": "puppet/urmila/nd_flat/hand_open.png",
+   "w": 216,
+   "h": 147,
+   "top": [
+    107,
+    11
+   ],
+   "bottom": [
+    43,
+    134
+   ],
+   "centre": [
+    101,
+    61
+   ],
+   "left": [
+    57,
+    34
+   ],
+   "right": [
+    171,
+    34
+   ]
+  },
+  "veil1": {
+   "src": "puppet/urmila/nd_flat/veil1.png",
+   "w": 402,
+   "h": 254,
+   "top": [
+    68,
+    17
+   ],
+   "bottom": [
+    174,
+    235
+   ],
+   "centre": [
+    172,
+    103
+   ],
+   "left": [
+    54,
+    58
+   ],
+   "right": [
+    347,
+    58
+   ]
+  },
+  "skirt": {
+   "src": "puppet/urmila/nd_flat/skirt.png",
+   "w": 742,
+   "h": 331,
+   "top": [
+    90,
+    21
+   ],
+   "bottom": [
+    360,
+    309
+   ],
+   "centre": [
+    294,
+    191
+   ],
+   "left": [
+    35,
+    75
+   ],
+   "right": [
+    213,
+    75
+   ]
+  },
+  "veil2": {
+   "src": "puppet/urmila/nd_flat/veil2.png",
+   "w": 392,
+   "h": 303,
+   "top": [
+    344,
+    20
+   ],
+   "bottom": [
+    103,
+    282
+   ],
+   "centre": [
+    185,
+    133
+   ],
+   "left": [
+    67,
+    70
+   ],
+   "right": [
+    328,
+    70
+   ]
+  }
+ }
+}

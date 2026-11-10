@@ -18,7 +18,20 @@ export type ShortSpec = {
   facePos?: string;
   cta?: string;
   badge?: string;
+  // 'stack': full 16:9 frame on top + a slow-moving close-up of the same shot below (no plain crop)
+  layout?: 'stack' | 'reframe';
+  // close-up framing for the lower panel from a source second on: [sec, x%, y%, zoom]
+  focus?: [number, number, number, number][];
+  kicker?: string;
+  // 'reframe' layout: per-shot direction from a source second on (see ReframePiece)
+  //  {t, m:'fill', x, y, z, x2?, y2?, z2?}  full 9:16 window on the shot, moving (x,y,z) -> (x2,y2,z2); z>=1
+  //  {t, m:'split', a:[x,y,z], b:[x,y,z]}   two stacked windows on two parts of the same shot
+  //  {t, m:'card', lines:[[text, size, color?]]}  native vertical text over the blurred shot
+  shots?: Shot[];
 };
+
+export type Shot = {t: number; m: 'fill' | 'split' | 'card'; x?: number; y?: number; z?: number; x2?: number; y2?: number; z2?: number;
+  a?: [number, number, number]; b?: [number, number, number]; lines?: [string, number, string?][]; label?: string; dim?: boolean};
 
 const FPS = 30;
 const GOLD = '#e8b34b';
@@ -54,6 +67,112 @@ const Piece: React.FC<{s: ShortSpec; from: number}> = ({s, from}) => {
   );
 };
 
+const PW = 1000, PH = 562, PA = 500, PB = 1100;
+const focusAt = (s: ShortSpec, srcT: number): [number, number, number, number] => {
+  const fs = [...(s.focus ?? [])].sort((a, b) => a[0] - b[0]);
+  const cur = [...fs].reverse().find((x) => x[0] <= srcT) ?? [0, 50, 45, 1.7];
+  return cur;
+};
+
+const StackPiece: React.FC<{s: ShortSpec; from: number; len: number}> = ({s, from, len}) => {
+  const f = useCurrentFrame();
+  const srcT = from + f / FPS;
+  const src = staticFile(s.video);
+  const start = Math.round(from * FPS);
+  const [fa, x, y, z] = focusAt(s, srcT);
+  // drift slowly inside each focus span so the close-up never sits still
+  const fs = [...(s.focus ?? [])].sort((a, b) => a[0] - b[0]);
+  const nxt = fs.find((q) => q[0] > fa)?.[0] ?? from + len;
+  const k = interpolate(srcT, [Math.max(fa, from), Math.max(nxt, fa + 0.1)], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const zoom = z * (1 + 0.08 * k);
+  const dx = (k - 0.5) * 3;
+  const push = 1 + 0.03 * (f / Math.max(1, len * FPS));
+  const single = z <= 0; // zoom 0 in focus = one centred panel (text cards, where a close-up would just repeat)
+  const panel = (top: number, children: React.ReactNode) => (
+    <div style={{position: 'absolute', left: (1080 - PW) / 2, top, width: PW, height: PH, borderRadius: 26, overflow: 'hidden',
+      boxShadow: '0 18px 50px rgba(0,0,0,0.65), 0 0 0 3px rgba(232,179,75,0.55)'}}>{children}</div>
+  );
+  return (
+    <AbsoluteFill>
+      <AbsoluteFill>
+        <OffthreadVideo src={src} startFrom={start} muted style={{width: '100%', height: '100%', objectFit: 'cover', filter: 'blur(40px) brightness(0.45) saturate(1.3)', transform: 'scale(1.25)'}} />
+      </AbsoluteFill>
+      {panel(single ? (PA + PB) / 2 : PA, <OffthreadVideo src={src} startFrom={start} volume={1} style={{width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${push})`}} />)}
+      {single ? null : panel(PB, <OffthreadVideo src={src} startFrom={start} muted style={{width: '100%', height: '100%', objectFit: 'cover',
+        transform: `scale(${zoom})`, transformOrigin: `${x + dx}% ${y}%`}} />)}
+    </AbsoluteFill>
+  );
+};
+
+// window of a 1920x1080 frame inside a box: point (x%,y%) centred, zoom z over "cover", clamped to stay covered
+const win = (bw: number, bh: number, x: number, y: number, z: number): React.CSSProperties => {
+  // z < 1 shows more of the frame (narrow objects: coins, book pages) over the blurred fill
+  const sc = Math.max(bw / 1920, bh / 1080) * z;
+  const w = 1920 * sc, h = 1080 * sc;
+  const left = w <= bw ? (bw - w) / 2 : Math.min(0, Math.max(bw - w, bw / 2 - (x / 100) * w));
+  const top = h <= bh ? (bh - h) / 2 : Math.min(0, Math.max(bh - h, bh / 2 - (y / 100) * h));
+  return {position: 'absolute', width: w, height: h, left, top, maxWidth: 'none'};
+};
+
+const ReframePiece: React.FC<{s: ShortSpec; from: number; len: number}> = ({s, from, len}) => {
+  const f = useCurrentFrame();
+  const srcT = from + f / FPS;
+  const src = staticFile(s.video);
+  const start = Math.round(from * FPS);
+  const shots = [...(s.shots ?? [])].sort((a, b) => a.t - b.t);
+  const i = Math.max(0, shots.findIndex((q, k) => q.t <= srcT && (k + 1 >= shots.length || shots[k + 1].t > srcT)));
+  const sh: Shot = shots[i] ?? {t: 0, m: 'fill', x: 50, y: 50, z: 1};
+  const end = i + 1 < shots.length ? shots[i + 1].t : from + len;
+  const k = interpolate(srcT, [sh.t, Math.max(end, sh.t + 0.1)], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const e = k * k * (3 - 2 * k);
+  const lerp = (a: number, b: number | undefined) => a + ((b ?? a) - a) * e;
+  const local = f - Math.round((sh.t - from) * FPS);
+  const bg = (
+    <AbsoluteFill>
+      <OffthreadVideo src={src} startFrom={start} muted style={{width: '100%', height: '100%', objectFit: 'cover', filter: 'blur(36px) brightness(0.35) saturate(1.2)', transform: 'scale(1.2)'}} />
+    </AbsoluteFill>
+  );
+  const audio = <OffthreadVideo src={src} startFrom={start} volume={1} style={{position: 'absolute', width: 2, height: 2, opacity: 0}} />;
+  if (sh.m === 'card') {
+    return (
+      <AbsoluteFill style={{background: '#0b0d12'}}>
+        {sh.dim ? null : bg}{audio}
+        <AbsoluteFill style={{justifyContent: 'center', alignItems: 'center', flexDirection: 'column', padding: '0 70px', gap: 18}}>
+          {(sh.lines ?? []).map(([text, size, color], j) => {
+            const p = spring({frame: local - j * 8, fps: FPS, config: {damping: 13, stiffness: 180}});
+            return <div key={j} style={{fontFamily: 'Bang', fontSize: size, lineHeight: 1, color: color ?? '#f3efe6', textAlign: 'center', letterSpacing: 2,
+              textShadow: '0 8px 30px rgba(0,0,0,0.9)', opacity: p, transform: `translateY(${(1 - p) * 60}px) scale(${0.9 + 0.1 * p})`}}>{text}</div>;
+          })}
+        </AbsoluteFill>
+      </AbsoluteFill>
+    );
+  }
+  if (sh.m === 'split') {
+    const H2 = 950, gap = 20;
+    const box = (top: number, [x, y, z]: [number, number, number], drift: number) => (
+      <div style={{position: 'absolute', left: 0, top, width: 1080, height: H2, overflow: 'hidden'}}>
+        <OffthreadVideo src={src} startFrom={start} muted style={win(1080, H2, x + drift * e, y, z * (1 + 0.06 * e))} />
+      </div>
+    );
+    return (
+      <AbsoluteFill style={{background: '#0b0d12'}}>
+        {audio}
+        {box(0, sh.a ?? [30, 50, 1.2], 2)}
+        {box(H2 + gap, sh.b ?? [70, 50, 1.2], -2)}
+        <div style={{position: 'absolute', top: H2, left: 0, right: 0, height: gap, background: GOLD}} />
+      </AbsoluteFill>
+    );
+  }
+  const x = lerp(sh.x ?? 50, sh.x2), y = lerp(sh.y ?? 50, sh.y2), z = lerp(sh.z ?? 1, sh.z2 ?? (sh.z ?? 1) * 1.06);
+  return (
+    <AbsoluteFill style={{background: '#0b0d12', overflow: 'hidden'}}>
+      {z < 1 ? bg : null}
+      {audio}
+      <OffthreadVideo src={src} startFrom={start} muted style={win(1080, 1920, x, y, z)} />
+    </AbsoluteFill>
+  );
+};
+
 export const ShortCut: React.FC<{spec: ShortSpec}> = ({spec: s}) => {
   const f = useCurrentFrame();
   const {durationInFrames, fps} = useVideoConfig();
@@ -70,7 +189,11 @@ export const ShortCut: React.FC<{spec: ShortSpec}> = ({spec: s}) => {
     .sort((a, b) => a.at - b.at);
   const cur = [...caps].reverse().find((c) => c.at <= t);
   const next = cur ? caps[caps.indexOf(cur) + 1] : undefined;
-  const showCap = cur && t < (next ? next.at : cur.at + 2.5) && t < cur.at + 3.2;
+  // source second now (for the reframe shot list): captions hide while a native text card is up
+  const srcNow = (() => { let acc = 0; for (const [a, b] of s.pieces) { if (t < acc + (b - a)) return a + (t - acc); acc += b - a; } return 0; })();
+  const shotNow = [...(s.shots ?? [])].sort((a, b) => a.t - b.t).filter((q) => q.t <= srcNow).pop();
+  const onCard = s.layout === 'reframe' && shotNow?.m === 'card';
+  const showCap = cur && !onCard && t < (next ? next.at : cur.at + 2.5) && t < cur.at + 3.2;
   const pop = cur ? spring({frame: f - Math.round(cur.at * fps), fps, config: {damping: 14, stiffness: 260}}) : 0;
   const end = durationInFrames / fps;
   const ctaP = interpolate(t, [end - 2.4, end - 2.0], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
@@ -80,13 +203,18 @@ export const ShortCut: React.FC<{spec: ShortSpec}> = ({spec: s}) => {
       <Fonts />
       {s.pieces.map(([a, b], i) => (
         <Sequence key={i} from={Math.round(offs[i] * fps)} durationInFrames={Math.round((b - a) * fps)}>
-          <Piece s={s} from={a} />
+          {s.layout === 'reframe' ? <ReframePiece s={s} from={a} len={b - a} /> : s.layout === 'stack' ? <StackPiece s={s} from={a} len={b - a} /> : <Piece s={s} from={a} />}
         </Sequence>
       ))}
       {/* title band */}
-      <AbsoluteFill style={{height: 520, bottom: 'auto', background: 'linear-gradient(180deg, rgba(11,13,18,0.92) 55%, transparent)'}} />
-      <div style={{position: 'absolute', top: 150, left: 60, right: 60, textAlign: 'center', fontFamily: 'Bang', fontSize: 104, lineHeight: 1.02,
-        color: '#f3efe6', letterSpacing: 2, textShadow: '0 6px 30px rgba(0,0,0,0.8)', transform: `scale(${0.8 + titleP * 0.2})`, opacity: titleP}}
+      {s.layout === 'stack' ? null : <AbsoluteFill style={{height: 520, bottom: 'auto', background: 'linear-gradient(180deg, rgba(11,13,18,0.92) 55%, transparent)'}} />}
+      {s.kicker ? (
+        <div style={{position: 'absolute', top: 92, left: 0, right: 0, display: 'flex', justifyContent: 'center', opacity: titleP}}>
+          <div style={{background: '#c62828', color: '#fff', fontWeight: 900, fontSize: 32, letterSpacing: 3, padding: '8px 24px', borderRadius: 8}}>{s.kicker}</div>
+        </div>
+      ) : null}
+      <div style={{position: 'absolute', top: s.layout === 'stack' ? 168 : 150, left: 60, right: 60, textAlign: 'center', fontFamily: 'Bang', fontSize: 104, lineHeight: 1.02,
+        color: '#f3efe6', letterSpacing: 2, textShadow: '0 6px 30px rgba(0,0,0,0.8)', transform: `scale(${0.8 + titleP * 0.2})`, opacity: s.layout ? titleP * (1 - ctaP) : titleP}}
         dangerouslySetInnerHTML={{__html: s.title.replace(/<b>/g, `<span style="color:${GOLD}">`).replace(/<\/b>/g, '</span>')}} />
       {s.badge ? (
         <div style={{position: 'absolute', top: 395, left: 0, right: 0, display: 'flex', justifyContent: 'center', opacity: titleP}}>
@@ -95,16 +223,28 @@ export const ShortCut: React.FC<{spec: ShortSpec}> = ({spec: s}) => {
         </div>
       ) : null}
       {/* captions */}
-      {showCap && cur ? (
-        <div style={{position: 'absolute', top: 1300, left: 50, right: 50, textAlign: 'center', fontWeight: 900, fontSize: 70, lineHeight: 1.12, color: '#fff',
+      {s.layout === 'stack' ? (
+        <div style={{position: 'absolute', top: PA + PH + 8, height: PB - PA - PH - 16, left: 0, right: 0, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
+          <div style={{width: 120, height: 4, borderRadius: 2, background: GOLD, opacity: 0.8}} />
+        </div>
+      ) : null}
+      {showCap && cur && (s.layout || ctaP < 0.5) ? (
+        <div style={{position: 'absolute', top: s.layout === 'stack' ? 1700 : s.layout === 'reframe' ? 1420 : 1300, left: 50, right: 50, textAlign: 'center', fontWeight: 900, fontSize: 70, lineHeight: 1.12, color: '#fff',
           textShadow: '0 4px 0 #000, 0 0 24px rgba(0,0,0,0.9)', WebkitTextStroke: '2px #000', transform: `scale(${0.85 + pop * 0.15})`}}
           dangerouslySetInnerHTML={{__html: cur.text.replace(/<b>/g, `<span style="color:${GOLD}">`).replace(/<\/b>/g, '</span>')}} />
+      ) : null}
+      {/* source label for a reframed shot (crop can hide the original chip) */}
+      {s.layout === 'reframe' && shotNow?.label && ctaP < 0.5 ? (
+        <div style={{position: 'absolute', top: 1325, left: 0, right: 0, display: 'flex', justifyContent: 'center'}}>
+          <div style={{background: 'rgba(8,10,14,0.82)', borderLeft: `6px solid ${GOLD}`, color: '#e9e4d8', fontWeight: 700, fontSize: 30,
+            padding: '8px 20px', borderRadius: 6, letterSpacing: 0.5}}>{shotNow.label}</div>
+        </div>
       ) : null}
       {/* progress bar */}
       <div style={{position: 'absolute', bottom: 0, left: 0, height: 10, width: `${(t / end) * 100}%`, background: GOLD}} />
       {/* end card */}
       {ctaP > 0 ? (
-        <div style={{position: 'absolute', bottom: 190, left: 0, right: 0, display: 'flex', justifyContent: 'center', opacity: ctaP, transform: `translateY(${(1 - ctaP) * 40}px)`}}>
+        <div style={{position: 'absolute', ...(s.layout ? {top: 230} : {bottom: 190}), left: 0, right: 0, display: 'flex', justifyContent: 'center', opacity: ctaP, transform: `translateY(${(1 - ctaP) * 40}px)`}}>
           <div style={{background: GOLD, color: '#111', fontWeight: 900, fontSize: 46, padding: '20px 40px', borderRadius: 60}}>{s.cta ?? 'Poora fact-check ▶ channel par'}</div>
         </div>
       ) : null}

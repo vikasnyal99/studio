@@ -1,4 +1,7 @@
 import React from 'react';
+import {Kannauj} from './mihir-shorts/Kannauj';
+import {Cavalry} from './mihir-shorts/Cavalry';
+import {Nagabhata} from './mihir-shorts/Nagabhata';
 import {Composition} from 'remotion';
 import {BEATS, MotionComic} from './compositions/MotionComic';
 import {PuppetPunch} from './compositions/PuppetPunch';
@@ -47,6 +50,9 @@ export const RemotionRoot: React.FC = () => {
           height={1920}
         />
       ))}
+      <Composition id="MihirKannauj" component={Kannauj} durationInFrames={1233} fps={30} width={1080} height={1920} />
+      <Composition id="MihirCavalry" component={Cavalry} durationInFrames={918} fps={30} width={1080} height={1920} />
+      <Composition id="MihirNagabhata" component={Nagabhata} durationInFrames={1767} fps={30} width={1080} height={1920} />
       <Composition id="Proof" component={Proof} defaultProps={{spec: DEMO}} calculateMetadata={proofMetadata} durationInFrames={90} fps={30} width={1920} height={1080} />
       <Composition id="ShortCut" component={ShortCut} defaultProps={{spec: SHORT_DEMO}} calculateMetadata={shortMetadata} durationInFrames={60} fps={30} width={1080} height={1920} />
       <Composition id="Hook" component={Hook} defaultProps={{spec: HOOK_DEMO}} calculateMetadata={hookMetadata} durationInFrames={90} fps={30} width={1920} height={1080} />

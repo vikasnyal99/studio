@@ -1,0 +1,146 @@
+{
+ "shots": {
+  "k_corrupt": {
+   "kind": "kinetic",
+   "dur": 2.5,
+   "bg": "lok_sabha.jpg",
+   "lines": [
+    {
+     "text": "BJP:",
+     "at": 0.1,
+     "size": 80
+    },
+    {
+     "text": "\"CORRUPT!\"",
+     "at": 0.5,
+     "size": 190,
+     "c": "red",
+     "hit": true
+    }
+   ]
+  },
+  "k_phir": {
+   "kind": "kinetic",
+   "dur": 10.9,
+   "bg": "cbi_bldg.jpg",
+   "lines": [
+    {
+     "text": "PHIR KYA HOTA HAI?",
+     "at": 0.1,
+     "size": 96
+    },
+    {
+     "text": "INVESTIGATION SLOW",
+     "at": 2.2,
+     "size": 110,
+     "c": "gold",
+     "hit": true
+    },
+    {
+     "text": "CLOSURE REPORT",
+     "at": 4.2,
+     "size": 110,
+     "c": "gold",
+     "hit": true
+    },
+    {
+     "text": "HEADLINES SE GAYAB",
+     "at": 7.2,
+     "size": 110,
+     "c": "red",
+     "hit": true
+    }
+   ]
+  },
+  "d_25": {
+   "kind": "donut",
+   "dur": 15.1,
+   "title": "BJP mein aaye 25 leaders · since 2014",
+   "total": "23/25",
+   "sub": "ko kisi form mein relief",
+   "slices": [
+    {
+     "label": "Case closed: 3",
+     "v": 3,
+     "c": "red",
+     "at": 5.0
+    },
+    {
+     "label": "Stalled / cold storage: 20",
+     "v": 20,
+     "c": "amber",
+     "at": 6.8
+    },
+    {
+     "label": "Jaanch jaari: 2",
+     "v": 2,
+     "c": "green",
+     "at": 10.4
+    }
+   ],
+   "credit": "The Indian Express investigation, 3 April 2024 (via The News Minute)",
+   "unit": ""
+  },
+  "d_95": {
+   "kind": "donut",
+   "dur": 13.8,
+   "title": "ED ke radar par 121 bade politicians · 2014–Sep 2022",
+   "total": "95%",
+   "sub": "opposition se",
+   "slices": [
+    {
+     "label": "Opposition: 115",
+     "v": 115,
+     "c": "red",
+     "at": 7.3
+    },
+    {
+     "label": "Baaki: 6",
+     "v": 6,
+     "c": "green",
+     "at": 8.8
+    }
+   ],
+   "unit": "",
+   "credit": "The Indian Express investigation, September 2022 (as reported by NewsClick, The Wire) · ED ne bias ke aarop reject kiye"
+  },
+  "k_questions": {
+   "kind": "kinetic",
+   "dur": 20.8,
+   "bg": "bombay_hc.jpg",
+   "lines": [
+    {
+     "text": "PARTY BADLI →",
+     "at": 0.1,
+     "size": 90
+    },
+    {
+     "text": "JAANCH KI SPEED BADLI?",
+     "at": 4.2,
+     "size": 100,
+     "c": "gold",
+     "hit": true
+    },
+    {
+     "text": "COINCIDENCE?",
+     "at": 7.4,
+     "size": 120,
+     "hit": true
+    },
+    {
+     "text": "NAYA EVIDENCE?",
+     "at": 9.6,
+     "size": 110,
+     "hit": true
+    },
+    {
+     "text": "YA INFLUENCE?",
+     "at": 15.2,
+     "size": 130,
+     "c": "red",
+     "hit": true
+    }
+   ]
+  }
+ }
+}

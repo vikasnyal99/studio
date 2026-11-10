@@ -1,0 +1,231 @@
+{
+ "screenshots": [
+  {
+   "file": "assets/shot_outlook_violent.png",
+   "outlet": "Outlook",
+   "date": "2026-10-24",
+   "url": "https://www.outlookindia.com/national/siang-dam-protest-turns-violent-govt-offices-police-vehicles-set-ablaze-in-arunachal-pradesh",
+   "chip": "Outlook · 2026-10-24"
+  },
+  {
+   "file": "assets/shot_rna_40police.png",
+   "outlet": "RNA Media",
+   "date": "2026-10-24",
+   "url": "https://www.rnamedia.in/top-story/siang-dam-protests-turn-violent-in-arunachal-nhpc-office-torched-over-40-police-injured/24976",
+   "chip": "RNA Media · 2026-10-24"
+  },
+  {
+   "file": "assets/shot_wiki_medog.png",
+   "outlet": "Wikipedia",
+   "date": "2026-11-03",
+   "url": "https://en.wikipedia.org/wiki/Medog_Hydropower_Station",
+   "chip": "Wikipedia · 2026-11-03"
+  },
+  {
+   "file": "assets/shot_dte_sharper.png",
+   "outlet": "Down To Earth",
+   "date": "2026-10-28",
+   "url": "https://www.downtoearth.org.in/dams/siang-dam-protest-takes-a-sharper-turn",
+   "chip": "Down To Earth · 2026-10-28"
+  },
+  {
+   "file": "assets/shot_sentinel_nhpc.png",
+   "outlet": "The Sentinel",
+   "date": "2026-10-24",
+   "url": "https://www.sentinelassam.com/topheadlines/protests-turn-violent-in-arunachal-pradesh-over-hydropower-project-nhpc-office-and-police-station-torched",
+   "chip": "The Sentinel · 2026-10-24"
+  },
+  {
+   "file": "assets/shot_bt_flow.png",
+   "outlet": "Business Today",
+   "date": "2025-06-03",
+   "url": "https://www.businesstoday.in/india/story/china-contributes-35-but-india-65-of-total-flow-himanta-biswa-dismantles-pakistans-scare-narrative-over-brahmaputra-478760-2025-06-03",
+   "chip": "Business Today · 2025-06-03"
+  }
+ ],
+ "photos": [
+  {
+   "file": "assets/siang_pasighat.jpg",
+   "title": "Siang River Pasighat.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Siang_River_Pasighat.jpg",
+   "author": "Rashid Jorvee",
+   "licence": "CC BY-SA 4.0",
+   "date": "2023-12-02 11:03:11",
+   "description": "Siang River Pasighat",
+   "credit": "Photo: Rashid Jorvee / Wikimedia Commons · CC BY-SA 4.0"
+  },
+  {
+   "file": "assets/siang_river.jpg",
+   "title": "Siang River in Arunachal.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Siang_River_in_Arunachal.jpg",
+   "author": "ঈশান জ্যোতি বৰা",
+   "licence": "CC BY-SA 4.0",
+   "date": "2019-12-27 14:15:58",
+   "description": "Siang River",
+   "credit": "Photo: ঈশান জ্যোতি বৰা / Wikimedia Commons · CC BY-SA 4.0"
+  },
+  {
+   "file": "assets/pasighat_town.jpg",
+   "title": "Pasighat Town - May2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pasighat_Town_-_May2019.jpg",
+   "author": "Bhavikji",
+   "licence": "CC BY-SA 4.0",
+   "date": "2019-05-09",
+   "description": "View of Pasighat town on 9th May 2019. I clicked this on my trip for Wikipedia article",
+   "credit": "Photo: Bhavikji / Wikimedia Commons · CC BY-SA 4.0"
+  },
+  {
+   "file": "assets/yarlung.jpg",
+   "title": "Yarlung Tsangpo 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yarlung_Tsangpo_2.jpg",
+   "author": "钉钉",
+   "licence": "CC BY-SA 4.0",
+   "date": "2019-10-01",
+   "description": "Yarlung Tsangpo",
+   "credit": "Photo: 钉钉 / Wikimedia Commons · CC BY-SA 4.0"
+  },
+  {
+   "file": "assets/three_gorges.jpg",
+   "title": "Three Gorges Dam 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Three_Gorges_Dam_2014.jpg",
+   "author": "Ekrem Canli",
+   "licence": "CC BY-SA 3.0",
+   "date": "2014-06-10",
+   "description": "Three Gorges Dam",
+   "credit": "Photo: Ekrem Canli / Wikimedia Commons · CC BY-SA 3.0"
+  },
+  {
+   "file": "assets/adi_bari.jpg",
+   "title": "A group of Adi people performing 'Bari' a folk song, Rungong village, Upper Siang district.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:A_group_of_Adi_people_performing_%27Bari%27_a_folk_song,_Rungong_village,_Upper_Siang_district.jpg",
+   "author": "Research Institute of World’s Ancient Traditions Cultures and Heritage",
+   "licence": "CC BY-SA 4.0",
+   "date": "2021-01-26 14:36:16",
+   "description": "This is a picture of a group of Adi people, performing Bari a folk song that describes the story of evolution of earth, the evolution of human, the story of vil",
+   "credit": "Photo: Research Institute of World’s Ancient Traditions Cultures an / Wikimedia Commons · CC BY-SA 4.0"
+  },
+  {
+   "file": "assets/adi_elders.jpg",
+   "title": "Elderly Adi people and their skilled craftmanship, Simong village, Upper Siang district.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Elderly_Adi_people_and_their_skilled_craftmanship,_Simong_village,_Upper_Siang_district.jpg",
+   "author": "Research Institute of World’s Ancient Traditions Cultures and Heritage",
+   "licence": "CC BY-SA 4.0",
+   "date": "2021-01-24 13:38:48",
+   "description": "Elderly Adi people and their skilled craftmanship, Simong village, Upper Siang district, Arunachal Pradesh.",
+   "credit": "Photo: Research Institute of World’s Ancient Traditions Cultures an / Wikimedia Commons · CC BY-SA 4.0"
+  },
+  {
+   "file": "assets/assam_flood.jpg",
+   "title": "EU Civil Protection and Humanitarian Aid, India - Assam floods, aug 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:EU_Civil_Protection_and_Humanitarian_Aid,_India_-_Assam_floods,_aug_2012.jpg",
+   "author": "EU Civil Protection and Humanitarian Aid",
+   "licence": "CC BY-SA 2.0",
+   "date": "2012-07-03 15:33",
+   "description": "EU Civil Protection and Humanitarian Aid, India - Assam floods, aug 2012",
+   "credit": "Photo: EU Civil Protection and Humanitarian Aid / Wikimedia Commons · CC BY-SA 2.0"
+  },
+  {
+   "file": "assets/khandu.jpg",
+   "title": "Pema Khandu in 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pema_Khandu_in_2018.jpg",
+   "author": "Vice President Office, Government of India",
+   "licence": "GODL-India",
+   "date": "2018-06-16 08:56:56",
+   "description": "The Vice President, Shri M. Venkaiah Naidu with the Staff of Rajbhavan, in Itanagar, Arunachal Pradesh on June 16, 2018. The Governor of Arunachal Pradesh, Brig",
+   "credit": "Photo: Vice President Office, Government of India / Wikimedia Commons · GODL-India"
+  },
+  {
+   "file": "assets/bd_border.jpg",
+   "title": "Indo Bangladesh Border, Dakshin Denajpur.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Indo_Bangladesh_Border,_Dakshin_Denajpur.jpg",
+   "author": "Arupparia",
+   "licence": "CC BY-SA 4.0",
+   "date": "2014-08-05 13:28:41",
+   "description": "Indo Bangladesh Border, Dakshin Denajpur.",
+   "credit": "Photo: Arupparia / Wikimedia Commons · CC BY-SA 4.0"
+  },
+  {
+   "file": "assets/subansiri.jpg",
+   "title": "Subansiri Lower Dam Geruka mukh Lakhimpur Assam.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Subansiri_Lower_Dam_Geruka_mukh_Lakhimpur_Assam.jpg",
+   "author": "Nayan j Nath",
+   "licence": "CC BY-SA 4.0",
+   "date": "1 January 2023 (acco",
+   "description": "NHPC project dam in Subansiri River, Lakhimpur Assam",
+   "credit": "Photo: Nayan j Nath / Wikimedia Commons · CC BY-SA 4.0"
+  },
+  {
+   "file": "assets/basin_map.png",
+   "title": "Brahmaputra-river-basin.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Brahmaputra-river-basin.png",
+   "author": "Renzut",
+   "licence": "CC BY 3.0",
+   "date": "2017-11-19",
+   "description": "River map of the Brahmaputra River",
+   "credit": "Photo: Renzut / Wikimedia Commons · CC BY 3.0"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Siang dam protest turned violent in Pasighat on 23 Oct 2026: NHPC office, police station, police vehicles burnt; leaders' homes attacked",
+   "status": "verified",
+   "sources": [
+    "https://www.outlookindia.com/national/siang-dam-protest-turns-violent-govt-offices-police-vehicles-set-ablaze-in-arunachal-pradesh",
+    "https://www.sentinelassam.com/topheadlines/protests-turn-violent-in-arunachal-pradesh-over-hydropower-project-nhpc-office-and-police-station-torched"
+   ]
+  },
+  {
+   "claim": "40+ police injured",
+   "status": "verified (RNA Media citing police); other early reports say 4 injured",
+   "sources": [
+    "https://www.rnamedia.in/top-story/siang-dam-protests-turn-violent-in-arunachal-nhpc-office-torched-over-40-police-injured/24976"
+   ]
+  },
+  {
+   "claim": "25-30 arrested",
+   "status": "roughly verified: reports say 26 arrested incl. 5 minors (15 on 24 Oct); screen shows only the DTE 'Arrests' headline",
+   "sources": [
+    "https://www.downtoearth.org.in/dams/siang-dam-protest-takes-a-sharper-turn",
+    "https://www.aryanage.com/article/49050/arunachal-siang-dam-protests-turn-violent-15-arrested-as-tribal"
+   ]
+  },
+  {
+   "claim": "Medog Hydropower Station 60,000 MW, ~3x Three Gorges",
+   "status": "verified (3x is annual output; capacity 60,000 vs 22,500 MW = 2.7x)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Medog_Hydropower_Station"
+   ]
+  },
+  {
+   "claim": "60% of Brahmaputra water comes from rain",
+   "status": "not found as 60%; Assam CM says ~65% of flow generated in India (monsoon rain); screen shows that headline",
+   "sources": [
+    "https://www.businesstoday.in/india/story/china-contributes-35-but-india-65-of-total-flow-himanta-biswa-dismantles-pakistans-scare-narrative-over-brahmaputra-478760-2025-06-03"
+   ]
+  },
+  {
+   "claim": "India's Siang Upper Multipurpose Project, 11,200 MW, NHPC",
+   "status": "verified",
+   "sources": [
+    "https://www.outlookindia.com/national/siang-dam-protest-turns-violent-govt-offices-police-vehicles-set-ablaze-in-arunachal-pradesh"
+   ]
+  },
+  {
+   "claim": "~8x bigger than India's biggest existing dam",
+   "status": "not found; no source makes this comparison (11,200 MW vs Subansiri Lower 2,000 MW is ~5.6x). Not shown on screen beyond the spoken caption",
+   "sources": []
+  },
+  {
+   "claim": "27 Adi villages to be displaced",
+   "status": "claim of Adi groups/activists (27 submerged; other estimates 13 submerged + 27 affected); shown as 'Adi sangathanon ka daava'",
+   "sources": [
+    "https://arunachaltimes.in/?p=255520",
+    "https://www.sentinelassam.com/north-east-india-news/arunachal-news/arunachal-adi-body-seeks-scrapping-of-siang-mega-dam-project"
+   ]
+  }
+ ],
+ "credits_extra": [
+  "Video excerpts (fair use, news commentary): ABP News https://www.youtube.com/watch?v=pYi_MqY-ptg · Times Now https://www.youtube.com/watch?v=d3F4MxjeCIg · France 24 https://www.youtube.com/watch?v=n6DoRRa626w",
+  "Screenshots: Outlook, RNA Media, Down To Earth, The Sentinel, Business Today, Wikipedia"
+ ]
+}

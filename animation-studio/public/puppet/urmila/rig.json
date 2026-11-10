@@ -1,0 +1,1035 @@
+{
+ "lakshman": {
+  "head": {
+   "src": "puppet/urmila/lakshman/head.png",
+   "w": 216,
+   "h": 332,
+   "top": [
+    93,
+    21
+   ],
+   "bottom": [
+    125,
+    309
+   ],
+   "centre": [
+    107,
+    169
+   ],
+   "left": [
+    56,
+    75
+   ],
+   "right": [
+    165,
+    75
+   ]
+  },
+  "torso": {
+   "src": "puppet/urmila/lakshman/torso.png",
+   "w": 320,
+   "h": 533,
+   "top": [
+    68,
+    31
+   ],
+   "bottom": [
+    178,
+    500
+   ],
+   "centre": [
+    170,
+    285
+   ],
+   "left": [
+    62,
+    119
+   ],
+   "right": [
+    206,
+    119
+   ]
+  },
+  "uarm_near": {
+   "src": "puppet/urmila/lakshman/uarm_near.png",
+   "w": 152,
+   "h": 247,
+   "top": [
+    112,
+    16
+   ],
+   "bottom": [
+    37,
+    229
+   ],
+   "centre": [
+    75,
+    117
+   ],
+   "left": [
+    65,
+    56
+   ],
+   "right": [
+    134,
+    56
+   ]
+  },
+  "uarm_far": {
+   "src": "puppet/urmila/lakshman/uarm_far.png",
+   "w": 98,
+   "h": 239,
+   "top": [
+    49,
+    16
+   ],
+   "bottom": [
+    57,
+    221
+   ],
+   "centre": [
+    49,
+    116
+   ],
+   "left": [
+    16,
+    55
+   ],
+   "right": [
+    79,
+    55
+   ]
+  },
+  "bow": {
+   "src": "puppet/urmila/lakshman/bow.png",
+   "w": 119,
+   "h": 972,
+   "top": [
+    72,
+    53
+   ],
+   "bottom": [
+    50,
+    917
+   ],
+   "centre": [
+    50,
+    483
+   ],
+   "left": [
+    30,
+    216
+   ],
+   "right": [
+    72,
+    216
+   ]
+  },
+  "hair": {
+   "src": "puppet/urmila/lakshman/hair.png",
+   "w": 66,
+   "h": 173,
+   "top": [
+    32,
+    13
+   ],
+   "bottom": [
+    26,
+    157
+   ],
+   "centre": [
+    30,
+    66
+   ],
+   "left": [
+    18,
+    40
+   ],
+   "right": [
+    43,
+    40
+   ]
+  },
+  "legs": {
+   "src": "puppet/urmila/lakshman/legs.png",
+   "w": 487,
+   "h": 499,
+   "top": [
+    357,
+    29
+   ],
+   "bottom": [
+    262,
+    468
+   ],
+   "centre": [
+    308,
+    259
+   ],
+   "left": [
+    251,
+    112
+   ],
+   "right": [
+    425,
+    112
+   ]
+  },
+  "farm_near": {
+   "src": "puppet/urmila/lakshman/farm_near.png",
+   "w": 91,
+   "h": 255,
+   "top": [
+    53,
+    17
+   ],
+   "bottom": [
+    40,
+    236
+   ],
+   "centre": [
+    41,
+    119
+   ],
+   "left": [
+    16,
+    58
+   ],
+   "right": [
+    73,
+    58
+   ]
+  },
+  "farm_far": {
+   "src": "puppet/urmila/lakshman/farm_far.png",
+   "w": 87,
+   "h": 258,
+   "top": [
+    42,
+    17
+   ],
+   "bottom": [
+    39,
+    239
+   ],
+   "centre": [
+    42,
+    121
+   ],
+   "left": [
+    14,
+    59
+   ],
+   "right": [
+    71,
+    59
+   ]
+  },
+  "hand_open": {
+   "src": "puppet/urmila/lakshman/hand_open.png",
+   "w": 103,
+   "h": 250,
+   "top": [
+    70,
+    16
+   ],
+   "bottom": [
+    55,
+    232
+   ],
+   "centre": [
+    49,
+    120
+   ],
+   "left": [
+    37,
+    57
+   ],
+   "right": [
+    82,
+    57
+   ]
+  },
+  "hand_grip": {
+   "src": "puppet/urmila/lakshman/hand_grip.png",
+   "w": 79,
+   "h": 223,
+   "top": [
+    39,
+    15
+   ],
+   "bottom": [
+    37,
+    206
+   ],
+   "centre": [
+    40,
+    114
+   ],
+   "left": [
+    20,
+    51
+   ],
+   "right": [
+    61,
+    51
+   ]
+  },
+  "namaste": {
+   "src": "puppet/urmila/lakshman/namaste.png",
+   "w": 187,
+   "h": 208,
+   "top": [
+    94,
+    14
+   ],
+   "bottom": [
+    91,
+    192
+   ],
+   "centre": [
+    93,
+    124
+   ],
+   "left": [
+    75,
+    48
+   ],
+   "right": [
+    112,
+    48
+   ]
+  }
+ },
+ "lakshman_cu": {
+  "head": {
+   "src": "puppet/urmila/lakshman_cu/head.png",
+   "w": 445,
+   "h": 736,
+   "top": [
+    166,
+    41
+   ],
+   "bottom": [
+    229,
+    693
+   ],
+   "centre": [
+    215,
+    368
+   ],
+   "left": [
+    89,
+    164
+   ],
+   "right": [
+    348,
+    164
+   ]
+  },
+  "hair1": {
+   "src": "puppet/urmila/lakshman_cu/hair1.png",
+   "w": 153,
+   "h": 384,
+   "top": [
+    105,
+    23
+   ],
+   "bottom": [
+    85,
+    359
+   ],
+   "centre": [
+    79,
+    161
+   ],
+   "left": [
+    57,
+    87
+   ],
+   "right": [
+    109,
+    87
+   ]
+  },
+  "hair2": {
+   "src": "puppet/urmila/lakshman_cu/hair2.png",
+   "w": 84,
+   "h": 206,
+   "top": [
+    56,
+    14
+   ],
+   "bottom": [
+    13,
+    190
+   ],
+   "centre": [
+    38,
+    76
+   ],
+   "left": [
+    18,
+    47
+   ],
+   "right": [
+    44,
+    47
+   ]
+  },
+  "chest": {
+   "src": "puppet/urmila/lakshman_cu/chest.png",
+   "w": 614,
+   "h": 564,
+   "top": [
+    326,
+    32
+   ],
+   "bottom": [
+    325,
+    530
+   ],
+   "centre": [
+    310,
+    306
+   ],
+   "left": [
+    155,
+    126
+   ],
+   "right": [
+    435,
+    126
+   ]
+  },
+  "hair3": {
+   "src": "puppet/urmila/lakshman_cu/hair3.png",
+   "w": 58,
+   "h": 153,
+   "top": [
+    30,
+    13
+   ],
+   "bottom": [
+    21,
+    139
+   ],
+   "centre": [
+    27,
+    55
+   ],
+   "left": [
+    33,
+    36
+   ],
+   "right": [
+    48,
+    36
+   ]
+  },
+  "namaste": {
+   "src": "puppet/urmila/lakshman_cu/namaste.png",
+   "w": 431,
+   "h": 495,
+   "top": [
+    247,
+    29
+   ],
+   "bottom": [
+    196,
+    464
+   ],
+   "centre": [
+    225,
+    293
+   ],
+   "left": [
+    196,
+    111
+   ],
+   "right": [
+    284,
+    111
+   ]
+  }
+ },
+ "nidra": {
+  "head": {
+   "src": "puppet/urmila/nidra/head.png",
+   "w": 260,
+   "h": 301,
+   "top": [
+    80,
+    19
+   ],
+   "bottom": [
+    139,
+    280
+   ],
+   "centre": [
+    128,
+    147
+   ],
+   "left": [
+    79,
+    68
+   ],
+   "right": [
+    200,
+    68
+   ]
+  },
+  "gown": {
+   "src": "puppet/urmila/nidra/gown.png",
+   "w": 555,
+   "h": 972,
+   "top": [
+    380,
+    53
+   ],
+   "bottom": [
+    263,
+    917
+   ],
+   "centre": [
+    327,
+    597
+   ],
+   "left": [
+    351,
+    216
+   ],
+   "right": [
+    450,
+    216
+   ]
+  },
+  "uarm_a": {
+   "src": "puppet/urmila/nidra/uarm_a.png",
+   "w": 93,
+   "h": 207,
+   "top": [
+    54,
+    15
+   ],
+   "bottom": [
+    35,
+    190
+   ],
+   "centre": [
+    42,
+    100
+   ],
+   "left": [
+    22,
+    48
+   ],
+   "right": [
+    78,
+    48
+   ]
+  },
+  "uarm_b": {
+   "src": "puppet/urmila/nidra/uarm_b.png",
+   "w": 89,
+   "h": 207,
+   "top": [
+    37,
+    15
+   ],
+   "bottom": [
+    53,
+    190
+   ],
+   "centre": [
+    46,
+    101
+   ],
+   "left": [
+    14,
+    48
+   ],
+   "right": [
+    65,
+    48
+   ]
+  },
+  "hair1": {
+   "src": "puppet/urmila/nidra/hair1.png",
+   "w": 241,
+   "h": 506,
+   "top": [
+    184,
+    29
+   ],
+   "bottom": [
+    104,
+    475
+   ],
+   "centre": [
+    124,
+    246
+   ],
+   "left": [
+    88,
+    113
+   ],
+   "right": [
+    189,
+    113
+   ]
+  },
+  "hair2": {
+   "src": "puppet/urmila/nidra/hair2.png",
+   "w": 180,
+   "h": 483,
+   "top": [
+    102,
+    28
+   ],
+   "bottom": [
+    86,
+    453
+   ],
+   "centre": [
+    86,
+    230
+   ],
+   "left": [
+    41,
+    108
+   ],
+   "right": [
+    110,
+    108
+   ]
+  },
+  "hair3": {
+   "src": "puppet/urmila/nidra/hair3.png",
+   "w": 136,
+   "h": 404,
+   "top": [
+    62,
+    24
+   ],
+   "bottom": [
+    106,
+    378
+   ],
+   "centre": [
+    62,
+    176
+   ],
+   "left": [
+    16,
+    91
+   ],
+   "right": [
+    60,
+    91
+   ]
+  },
+  "hair4": {
+   "src": "puppet/urmila/nidra/hair4.png",
+   "w": 102,
+   "h": 343,
+   "top": [
+    50,
+    21
+   ],
+   "bottom": [
+    83,
+    320
+   ],
+   "centre": [
+    50,
+    141
+   ],
+   "left": [
+    11,
+    78
+   ],
+   "right": [
+    44,
+    78
+   ]
+  },
+  "farm_a": {
+   "src": "puppet/urmila/nidra/farm_a.png",
+   "w": 83,
+   "h": 235,
+   "top": [
+    42,
+    16
+   ],
+   "bottom": [
+    55,
+    217
+   ],
+   "centre": [
+    42,
+    111
+   ],
+   "left": [
+    19,
+    54
+   ],
+   "right": [
+    64,
+    54
+   ]
+  },
+  "farm_b": {
+   "src": "puppet/urmila/nidra/farm_b.png",
+   "w": 84,
+   "h": 235,
+   "top": [
+    40,
+    17
+   ],
+   "bottom": [
+    29,
+    217
+   ],
+   "centre": [
+    40,
+    111
+   ],
+   "left": [
+    17,
+    55
+   ],
+   "right": [
+    62,
+    55
+   ]
+  },
+  "veil1": {
+   "src": "puppet/urmila/nidra/veil1.png",
+   "w": 479,
+   "h": 514,
+   "top": [
+    395,
+    30
+   ],
+   "bottom": [
+    87,
+    481
+   ],
+   "centre": [
+    212,
+    240
+   ],
+   "left": [
+    284,
+    115
+   ],
+   "right": [
+    379,
+    115
+   ]
+  },
+  "hand_open": {
+   "src": "puppet/urmila/nidra/hand_open.png",
+   "w": 85,
+   "h": 169,
+   "top": [
+    34,
+    12
+   ],
+   "bottom": [
+    50,
+    155
+   ],
+   "centre": [
+    40,
+    78
+   ],
+   "left": [
+    18,
+    39
+   ],
+   "right": [
+    56,
+    39
+   ]
+  },
+  "hand_palm": {
+   "src": "puppet/urmila/nidra/hand_palm.png",
+   "w": 174,
+   "h": 86,
+   "top": [
+    88,
+    9
+   ],
+   "bottom": [
+    30,
+    76
+   ],
+   "centre": [
+    75,
+    41
+   ],
+   "left": [
+    46,
+    22
+   ],
+   "right": [
+    99,
+    22
+   ]
+  },
+  "veil2": {
+   "src": "puppet/urmila/nidra/veil2.png",
+   "w": 472,
+   "h": 494,
+   "top": [
+    392,
+    29
+   ],
+   "bottom": [
+    51,
+    462
+   ],
+   "centre": [
+    229,
+    248
+   ],
+   "left": [
+    256,
+    111
+   ],
+   "right": [
+    339,
+    111
+   ]
+  },
+  "veil3": {
+   "src": "puppet/urmila/nidra/veil3.png",
+   "w": 256,
+   "h": 484,
+   "top": [
+    227,
+    28
+   ],
+   "bottom": [
+    86,
+    454
+   ],
+   "centre": [
+    121,
+    244
+   ],
+   "left": [
+    125,
+    109
+   ],
+   "right": [
+    182,
+    109
+   ]
+  }
+ },
+ "nidra_cu": {
+  "head": {
+   "src": "puppet/urmila/nidra_cu/head.png",
+   "w": 371,
+   "h": 434,
+   "top": [
+    114,
+    26
+   ],
+   "bottom": [
+    212,
+    406
+   ],
+   "centre": [
+    180,
+    218
+   ],
+   "left": [
+    111,
+    98
+   ],
+   "right": [
+    290,
+    98
+   ]
+  },
+  "chest": {
+   "src": "puppet/urmila/nidra_cu/chest.png",
+   "w": 403,
+   "h": 441,
+   "top": [
+    196,
+    26
+   ],
+   "bottom": [
+    209,
+    413
+   ],
+   "centre": [
+    199,
+    237
+   ],
+   "left": [
+    93,
+    99
+   ],
+   "right": [
+    293,
+    99
+   ]
+  },
+  "hair1": {
+   "src": "puppet/urmila/nidra_cu/hair1.png",
+   "w": 296,
+   "h": 635,
+   "top": [
+    208,
+    37
+   ],
+   "bottom": [
+    136,
+    596
+   ],
+   "centre": [
+    149,
+    304
+   ],
+   "left": [
+    89,
+    142
+   ],
+   "right": [
+    222,
+    142
+   ]
+  },
+  "hair2": {
+   "src": "puppet/urmila/nidra_cu/hair2.png",
+   "w": 239,
+   "h": 609,
+   "top": [
+    132,
+    34
+   ],
+   "bottom": [
+    121,
+    573
+   ],
+   "centre": [
+    118,
+    289
+   ],
+   "left": [
+    59,
+    136
+   ],
+   "right": [
+    144,
+    136
+   ]
+  },
+  "hair3": {
+   "src": "puppet/urmila/nidra_cu/hair3.png",
+   "w": 136,
+   "h": 479,
+   "top": [
+    80,
+    28
+   ],
+   "bottom": [
+    104,
+    448
+   ],
+   "centre": [
+    67,
+    190
+   ],
+   "left": [
+    12,
+    107
+   ],
+   "right": [
+    63,
+    107
+   ]
+  },
+  "arm_palm": {
+   "src": "puppet/urmila/nidra_cu/arm_palm.png",
+   "w": 407,
+   "h": 381,
+   "top": [
+    275,
+    23
+   ],
+   "bottom": [
+    64,
+    356
+   ],
+   "centre": [
+    155,
+    185
+   ],
+   "left": [
+    188,
+    86
+   ],
+   "right": [
+    283,
+    86
+   ]
+  },
+  "veil1": {
+   "src": "puppet/urmila/nidra_cu/veil1.png",
+   "w": 605,
+   "h": 399,
+   "top": [
+    486,
+    24
+   ],
+   "bottom": [
+    42,
+    372
+   ],
+   "centre": [
+    273,
+    196
+   ],
+   "left": [
+    359,
+    90
+   ],
+   "right": [
+    470,
+    90
+   ]
+  },
+  "veil2": {
+   "src": "puppet/urmila/nidra_cu/veil2.png",
+   "w": 625,
+   "h": 401,
+   "top": [
+    528,
+    24
+   ],
+   "bottom": [
+    82,
+    375
+   ],
+   "centre": [
+    285,
+    186
+   ],
+   "left": [
+    309,
+    90
+   ],
+   "right": [
+    576,
+    90
+   ]
+  }
+ }
+}

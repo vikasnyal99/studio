@@ -171,3 +171,4 @@ audio-studio/_shared/samples/*
 idea-generator/channels/*/data/
 idea-generator/research/counter-videos/*/
 idea-generator/research/benchmarks/*.json
+animation-studio/vendor/skills/gsap-explainer/vendor/
