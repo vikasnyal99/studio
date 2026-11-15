@@ -1,0 +1,1591 @@
+{
+ "city": "Rishikesh",
+ "art": "doc/2026-11-14-rishikesh-ride/",
+ "xfade": 0.7,
+ "music": {
+  "raga": "yaman",
+  "sa": 146.83,
+  "levels": {
+   "map": -3,
+   "ride": -7,
+   "walk": -6
+  }
+ },
+ "sources": "idea-generator/strategy/rishikesh-city-tour-2026-11-14.md",
+ "map": {
+  "title": "Rishikesh",
+  "sub": "ek din ka safar",
+  "end_sub": "ek din \u00b7 chhe padaav",
+  "end_line": "fir milenge, agle shehar mein",
+  "note": "naksha sanketik hai, naap se nahi",
+  "end_notes": [
+   "Ram Jhula July 2026 se marammat ke liye band"
+  ],
+  "river": {
+   "pts": [
+    [
+     850,
+     500
+    ],
+    [
+     800,
+     620
+    ],
+    [
+     700,
+     780
+    ],
+    [
+     640,
+     940
+    ],
+    [
+     580,
+     1100
+    ],
+    [
+     480,
+     1280
+    ],
+    [
+     420,
+     1440
+    ],
+    [
+     400,
+     1560
+    ]
+   ],
+   "width": 54,
+   "label": [
+    "Ganga",
+    470,
+    1330,
+    -1.05
+   ]
+  },
+  "hills": [
+   [
+    [
+     50,
+     760
+    ],
+    [
+     130,
+     650
+    ],
+    [
+     220,
+     720
+    ],
+    [
+     320,
+     640
+    ],
+    [
+     420,
+     740
+    ]
+   ],
+   [
+    [
+     900,
+     1000
+    ],
+    [
+     960,
+     900
+    ],
+    [
+     1010,
+     950
+    ],
+    [
+     1050,
+     880
+    ]
+   ],
+   [
+    [
+     60,
+     1250
+    ],
+    [
+     120,
+     1180
+    ],
+    [
+     190,
+     1230
+    ]
+   ]
+  ],
+  "bridges": [
+   {
+    "name": "Bajrang Setu",
+    "a": [
+     722,
+     648
+    ],
+    "b": [
+     852,
+     694
+    ],
+    "label": [
+     862,
+     668,
+     "left"
+    ]
+   },
+   {
+    "name": "Ram Jhula \u00b7 marammat, band",
+    "a": [
+     568,
+     945
+    ],
+    "b": [
+     712,
+     985
+    ],
+    "label": [
+     548,
+     950,
+     "right"
+    ],
+    "closed": true
+   },
+   {
+    "name": "Janki Setu",
+    "a": [
+     512,
+     1078
+    ],
+    "b": [
+     652,
+     1118
+    ],
+    "label": [
+     668,
+     1112,
+     "left"
+    ]
+   }
+  ],
+  "pins": [
+   {
+    "id": "tapovan",
+    "at": [
+     560,
+     600
+    ],
+    "name": "Tapovan",
+    "sub": "cafe \u00b7 yoga",
+    "label": [
+     530,
+     592,
+     "right"
+    ]
+   },
+   {
+    "id": "swarg",
+    "at": [
+     830,
+     870
+    ],
+    "name": "Swarg Ashram",
+    "label": [
+     1050,
+     940,
+     "right"
+    ]
+   },
+   {
+    "id": "beatles",
+    "at": [
+     745,
+     1235
+    ],
+    "name": "Beatles Ashram",
+    "label": [
+     1050,
+     1306,
+     "right"
+    ]
+   },
+   {
+    "id": "triveni",
+    "at": [
+     262,
+     1440
+    ],
+    "name": "Triveni Ghat",
+    "sub": "shaam ki aarti",
+    "label": [
+     262,
+     1532,
+     "center"
+    ]
+   }
+  ],
+  "start": "tapovan",
+  "finale": "triveni",
+  "legs": [
+   {
+    "mode": "walk",
+    "pts": [
+     [
+      560,
+      600
+     ],
+     [
+      640,
+      636
+     ],
+     [
+      722,
+      648
+     ],
+     [
+      852,
+      694
+     ]
+    ]
+   },
+   {
+    "mode": "walk",
+    "pts": [
+     [
+      852,
+      694
+     ],
+     [
+      882,
+      770
+     ],
+     [
+      850,
+      838
+     ],
+     [
+      830,
+      870
+     ]
+    ]
+   },
+   {
+    "mode": "walk",
+    "pts": [
+     [
+      830,
+      870
+     ],
+     [
+      800,
+      1000
+     ],
+     [
+      770,
+      1130
+     ],
+     [
+      745,
+      1235
+     ]
+    ]
+   },
+   {
+    "mode": "walk",
+    "pts": [
+     [
+      745,
+      1235
+     ],
+     [
+      700,
+      1160
+     ],
+     [
+      650,
+      1118
+     ],
+     [
+      512,
+      1078
+     ]
+    ]
+   },
+   {
+    "mode": "auto",
+    "pts": [
+     [
+      512,
+      1078
+     ],
+     [
+      430,
+      1180
+     ],
+     [
+      340,
+      1320
+     ],
+     [
+      262,
+      1440
+     ]
+    ]
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "s1",
+   "kind": "ride",
+   "img": "bg1.jpg",
+   "frames": 192,
+   "label": [
+    "Tapovan",
+    "AUTO SE \u00b7 CAFE WALI GALI"
+   ],
+   "fg": [
+    0,
+    1
+   ],
+   "fx": [
+    {
+     "t": "glow",
+     "x": 1076,
+     "y": 150,
+     "r": 170,
+     "o": 0.5
+    },
+    {
+     "t": "smoke",
+     "x": 742,
+     "y": 668,
+     "n": 5,
+     "size": 15,
+     "rise": 130,
+     "o": 0.22,
+     "seed": "chai"
+    },
+    {
+     "t": "glow",
+     "x": 46,
+     "y": 690,
+     "r": 80,
+     "o": 0.18,
+     "flick": 0.4
+    },
+    {
+     "t": "glow",
+     "x": 416,
+     "y": 700,
+     "r": 80,
+     "o": 0.16,
+     "flick": 0.4
+    },
+    {
+     "t": "glow",
+     "x": 1340,
+     "y": 690,
+     "r": 80,
+     "o": 0.16,
+     "flick": 0.4
+    }
+   ],
+   "sound": [
+    {
+     "layer": "engine",
+     "gain": -9
+    },
+    {
+     "layer": "birds",
+     "kinds": [
+      "sparrow",
+      "myna",
+      "bulbul"
+     ],
+     "rate": 2.2,
+     "dist": 0.4,
+     "gain": -12
+    },
+    {
+     "layer": "guitar",
+     "gain": -24,
+     "pan": -0.5
+    },
+    {
+     "layer": "crowd",
+     "voices": 8,
+     "far": 0.7,
+     "gain": -20
+    },
+    {
+     "at": 1.2,
+     "sound": "clink",
+     "gain": -26,
+     "pan": -0.4
+    },
+    {
+     "at": 1.5,
+     "sound": "clink",
+     "gain": -26,
+     "pan": -0.4
+    },
+    {
+     "at": 3.3,
+     "sound": "clink",
+     "gain": -26,
+     "pan": -0.4
+    },
+    {
+     "at": 2.3,
+     "sound": "horn2",
+     "gain": -15,
+     "pan": 0.1
+    },
+    {
+     "at": 3.6,
+     "sound": "scooter",
+     "side": -1,
+     "len": 2.6,
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "kind": "walk",
+   "img": "walk_bajrang.jpg",
+   "frames": 252,
+   "label": [
+    "Bajrang Setu",
+    "LAXMAN JHULA KE PAAS \u00b7 KAANCH KA NAYA PUL"
+   ],
+   "motion": "forward",
+   "vp": [
+    520,
+    520
+   ],
+   "dx": -30,
+   "fx": [
+    {
+     "t": "sparkle",
+     "x0": 20,
+     "x1": 420,
+     "y0": 780,
+     "y1": 1500,
+     "n": 70,
+     "color": "#eafcff",
+     "seed": "gl",
+     "drift": 0.4
+    },
+    {
+     "t": "sparkle",
+     "x0": 0,
+     "x1": 300,
+     "y0": 720,
+     "y1": 900,
+     "n": 30,
+     "color": "#ffffff",
+     "seed": "gr"
+    },
+    {
+     "t": "birds",
+     "n": 2,
+     "y": 170,
+     "dir": 1,
+     "circle": true,
+     "x": 640,
+     "size": 1.1
+    },
+    {
+     "t": "glow",
+     "x": 840,
+     "y": 160,
+     "r": 260,
+     "o": 0.22
+    }
+   ],
+   "sound": [
+    {
+     "layer": "river",
+     "roar": 1.3,
+     "gain": -8
+    },
+    {
+     "layer": "wind",
+     "strength": 1,
+     "whistle": 1,
+     "gain": -13
+    },
+    {
+     "layer": "steps",
+     "surface": "glass",
+     "gain": -9
+    },
+    {
+     "layer": "crowd",
+     "voices": 6,
+     "far": 0.6,
+     "gain": -22
+    },
+    {
+     "at": 2.4,
+     "sound": "scooter",
+     "side": 1,
+     "len": 3.2,
+     "gain": -13
+    },
+    {
+     "at": 1.6,
+     "sound": "kite",
+     "pan": 0.5,
+     "gain": -20
+    },
+    {
+     "at": 5.4,
+     "sound": "kite",
+     "pan": -0.3,
+     "gain": -24
+    },
+    {
+     "at": 5.6,
+     "sound": "bell",
+     "f0": 620,
+     "pan": -0.6,
+     "gain": -25
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "kind": "walk",
+   "img": "walk_swarg.jpg",
+   "frames": 228,
+   "label": [
+    "Swarg Ashram",
+    "PAIDAL GALIYAAN \u00b7 ASHRAM AUR MANDIR"
+   ],
+   "motion": "forward",
+   "vp": [
+    640,
+    720
+   ],
+   "dx": 20,
+   "sound_gain": 2,
+   "fx": [
+    {
+     "t": "rays",
+     "x": 760,
+     "y": -40,
+     "w": 120,
+     "h": 900,
+     "angle": 28,
+     "o": 0.4
+    },
+    {
+     "t": "rays",
+     "x": 900,
+     "y": -40,
+     "w": 90,
+     "h": 800,
+     "angle": 26,
+     "o": 0.3
+    },
+    {
+     "t": "smoke",
+     "x": 92,
+     "y": 870,
+     "n": 4,
+     "size": 12,
+     "rise": 220,
+     "o": 0.3,
+     "seed": "inc"
+    },
+    {
+     "t": "glow",
+     "x": 890,
+     "y": 1012,
+     "r": 60,
+     "o": 0.55,
+     "flick": 1,
+     "color": "255,190,96"
+    },
+    {
+     "t": "glow",
+     "x": 898,
+     "y": 760,
+     "r": 40,
+     "o": 0.3,
+     "flick": 0.6
+    },
+    {
+     "t": "sparkle",
+     "x0": 560,
+     "x1": 720,
+     "y0": 690,
+     "y1": 760,
+     "n": 14,
+     "color": "#ffffff",
+     "seed": "sg"
+    }
+   ],
+   "sound": [
+    {
+     "layer": "steps",
+     "surface": "stone",
+     "gain": -10
+    },
+    {
+     "layer": "crowd",
+     "voices": 16,
+     "far": 0.45,
+     "gain": -14
+    },
+    {
+     "layer": "radio",
+     "gain": -22,
+     "pan": 0.55
+    },
+    {
+     "layer": "birds",
+     "kinds": [
+      "sparrow",
+      "myna"
+     ],
+     "rate": 0.8,
+     "dist": 0.6,
+     "gain": -18
+    },
+    {
+     "layer": "river",
+     "roar": 0.4,
+     "gain": -30
+    },
+    {
+     "at": 0.9,
+     "sound": "bell",
+     "f0": 720,
+     "len": 3,
+     "pan": 0.45,
+     "gain": -21
+    },
+    {
+     "at": 3.6,
+     "sound": "bell",
+     "f0": 720,
+     "len": 3,
+     "pan": 0.45,
+     "gain": -21
+    },
+    {
+     "at": 6.1,
+     "sound": "bell",
+     "f0": 720,
+     "len": 3,
+     "pan": 0.45,
+     "gain": -21
+    },
+    {
+     "at": 1.4,
+     "sound": "cowbell",
+     "pan": -0.6,
+     "gain": -24
+    },
+    {
+     "at": 2.2,
+     "sound": "smallbell",
+     "pan": -0.5,
+     "gain": -30
+    },
+    {
+     "at": 4.7,
+     "sound": "smallbell",
+     "pan": -0.4,
+     "gain": -30
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "kind": "walk",
+   "img": "walk_beatles.jpg",
+   "frames": 252,
+   "label": [
+    "Beatles Ashram",
+    "1968 MEIN THE BEATLES YAHAN RUKE THE"
+   ],
+   "motion": "arrive",
+   "vp": [
+    670,
+    820
+   ],
+   "dx": 40,
+   "sound_gain": -3,
+   "music": -4,
+   "fx": [
+    {
+     "t": "rays",
+     "x": 420,
+     "y": -60,
+     "w": 140,
+     "h": 1100,
+     "angle": 22,
+     "o": 0.45
+    },
+    {
+     "t": "rays",
+     "x": 560,
+     "y": -60,
+     "w": 90,
+     "h": 1000,
+     "angle": 20,
+     "o": 0.35
+    },
+    {
+     "t": "rays",
+     "x": 300,
+     "y": -60,
+     "w": 80,
+     "h": 900,
+     "angle": 24,
+     "o": 0.25
+    },
+    {
+     "t": "leaves",
+     "n": 9
+    },
+    {
+     "t": "butterfly",
+     "x": 400,
+     "y": 420
+    }
+   ],
+   "sound": [
+    {
+     "layer": "steps",
+     "surface": "leaves",
+     "gain": -9
+    },
+    {
+     "layer": "birds",
+     "kinds": [
+      "bulbul",
+      "myna",
+      "sparrow"
+     ],
+     "rate": 1.3,
+     "dist": 0.45,
+     "gain": -13
+    },
+    {
+     "layer": "leaves",
+     "gain": -15
+    },
+    {
+     "layer": "cicadas",
+     "gain": -24
+    },
+    {
+     "layer": "river",
+     "roar": 0.3,
+     "gain": -32
+    },
+    {
+     "at": 1.4,
+     "sound": "koel",
+     "pan": -0.4,
+     "gain": -22
+    },
+    {
+     "at": 5.0,
+     "sound": "koel",
+     "pan": 0.5,
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "kind": "walk",
+   "img": "walk_janki.jpg",
+   "frames": 228,
+   "label": [
+    "Janki Setu",
+    "SWARG ASHRAM SE MUNI KI RETI"
+   ],
+   "motion": "forward",
+   "vp": [
+    595,
+    640
+   ],
+   "dx": -20,
+   "fx": [
+    {
+     "t": "glow",
+     "x": 127,
+     "y": 537,
+     "r": 210,
+     "o": 0.55
+    },
+    {
+     "t": "sparkle",
+     "x0": 0,
+     "x1": 260,
+     "y0": 790,
+     "y1": 1040,
+     "n": 50,
+     "color": "#ffd27a",
+     "seed": "jr"
+    },
+    {
+     "t": "birds",
+     "n": 5,
+     "y": 300,
+     "dir": -1,
+     "speed": 1.6,
+     "size": 0.8
+    },
+    {
+     "t": "glow",
+     "x": 150,
+     "y": 720,
+     "r": 26,
+     "o": 0.5,
+     "flick": 0.5,
+     "seed": 0
+    },
+    {
+     "t": "glow",
+     "x": 210,
+     "y": 735,
+     "r": 26,
+     "o": 0.5,
+     "flick": 0.5,
+     "seed": 1
+    },
+    {
+     "t": "glow",
+     "x": 300,
+     "y": 712,
+     "r": 26,
+     "o": 0.5,
+     "flick": 0.5,
+     "seed": 2
+    },
+    {
+     "t": "glow",
+     "x": 380,
+     "y": 705,
+     "r": 26,
+     "o": 0.5,
+     "flick": 0.5,
+     "seed": 3
+    },
+    {
+     "t": "glow",
+     "x": 880,
+     "y": 720,
+     "r": 26,
+     "o": 0.5,
+     "flick": 0.5,
+     "seed": 4
+    },
+    {
+     "t": "glow",
+     "x": 960,
+     "y": 700,
+     "r": 26,
+     "o": 0.5,
+     "flick": 0.5,
+     "seed": 5
+    },
+    {
+     "t": "glow",
+     "x": 930,
+     "y": 912,
+     "r": 60,
+     "o": 0.45,
+     "color": "255,244,210"
+    }
+   ],
+   "sound": [
+    {
+     "layer": "river",
+     "roar": 0.8,
+     "gain": -12
+    },
+    {
+     "layer": "wind",
+     "strength": 0.7,
+     "whistle": 0.4,
+     "gain": -17
+    },
+    {
+     "layer": "steps",
+     "surface": "deck",
+     "gain": -11
+    },
+    {
+     "layer": "birds",
+     "kinds": [
+      "myna",
+      "sparrow"
+     ],
+     "rate": 1.6,
+     "dist": 0.5,
+     "gain": -16
+    },
+    {
+     "layer": "crowd",
+     "voices": 10,
+     "far": 0.55,
+     "gain": -19
+    },
+    {
+     "at": 1.0,
+     "sound": "scooter",
+     "side": 1,
+     "len": 2.8,
+     "gain": -15
+    },
+    {
+     "at": 4.2,
+     "sound": "scooter",
+     "side": 1,
+     "len": 3.0,
+     "gain": -17
+    },
+    {
+     "at": 4.9,
+     "sound": "beep",
+     "pan": 0.7,
+     "gain": -22
+    },
+    {
+     "at": 4.8,
+     "sound": "bell",
+     "f0": 560,
+     "pan": -0.5,
+     "gain": -26
+    },
+    {
+     "at": 6.3,
+     "sound": "bell",
+     "f0": 560,
+     "pan": -0.5,
+     "gain": -26
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "kind": "ride",
+   "img": "bg_oldtown.jpg",
+   "frames": 192,
+   "label": [
+    "Purana Bazaar",
+    "AUTO SE \u00b7 TRIVENI GHAT KI ORE"
+   ],
+   "fg": [
+    2,
+    3
+   ],
+   "night": 0.35,
+   "fx": [
+    {
+     "t": "smoke",
+     "x": 227,
+     "y": 587,
+     "n": 6,
+     "size": 22,
+     "rise": 200,
+     "o": 0.3,
+     "seed": "kad"
+    },
+    {
+     "t": "glow",
+     "x": 60,
+     "y": 533,
+     "r": 46,
+     "o": 0.45,
+     "flick": 0.5,
+     "seed": 0
+    },
+    {
+     "t": "glow",
+     "x": 167,
+     "y": 547,
+     "r": 46,
+     "o": 0.45,
+     "flick": 0.5,
+     "seed": 1
+    },
+    {
+     "t": "glow",
+     "x": 253,
+     "y": 540,
+     "r": 46,
+     "o": 0.45,
+     "flick": 0.5,
+     "seed": 2
+    },
+    {
+     "t": "glow",
+     "x": 560,
+     "y": 530,
+     "r": 46,
+     "o": 0.45,
+     "flick": 0.5,
+     "seed": 3
+    },
+    {
+     "t": "glow",
+     "x": 673,
+     "y": 530,
+     "r": 46,
+     "o": 0.45,
+     "flick": 0.5,
+     "seed": 4
+    },
+    {
+     "t": "glow",
+     "x": 920,
+     "y": 533,
+     "r": 46,
+     "o": 0.45,
+     "flick": 0.5,
+     "seed": 5
+    },
+    {
+     "t": "glow",
+     "x": 973,
+     "y": 533,
+     "r": 46,
+     "o": 0.45,
+     "flick": 0.5,
+     "seed": 6
+    },
+    {
+     "t": "glow",
+     "x": 1433,
+     "y": 167,
+     "r": 46,
+     "o": 0.45,
+     "flick": 0.5,
+     "seed": 7
+    },
+    {
+     "t": "glow",
+     "x": 1300,
+     "y": 532,
+     "r": 46,
+     "o": 0.45,
+     "flick": 0.5,
+     "seed": 8
+    },
+    {
+     "t": "glow",
+     "x": 1390,
+     "y": 532,
+     "r": 46,
+     "o": 0.45,
+     "flick": 0.5,
+     "seed": 9
+    },
+    {
+     "t": "glow",
+     "x": 1460,
+     "y": 540,
+     "r": 46,
+     "o": 0.45,
+     "flick": 0.5,
+     "seed": 10
+    },
+    {
+     "t": "glow",
+     "x": 933,
+     "y": 673,
+     "r": 60,
+     "o": 0.6,
+     "flick": 1,
+     "color": "255,190,96"
+    },
+    {
+     "t": "sparkle",
+     "x0": 0,
+     "x1": 1536,
+     "y0": 880,
+     "y1": 1010,
+     "n": 26,
+     "color": "#ffcf80",
+     "seed": "road"
+    }
+   ],
+   "sound": [
+    {
+     "layer": "engine",
+     "gain": -10
+    },
+    {
+     "layer": "crowd",
+     "voices": 24,
+     "far": 0.4,
+     "gain": -13
+    },
+    {
+     "layer": "sizzle",
+     "until": 3,
+     "gain": -19
+    },
+    {
+     "at": 2.6,
+     "sound": "bell",
+     "f0": 900,
+     "len": 2.5,
+     "pan": 0.2,
+     "gain": -21
+    },
+    {
+     "at": 2.9,
+     "sound": "bell",
+     "f0": 900,
+     "len": 2.5,
+     "pan": 0.2,
+     "gain": -21
+    },
+    {
+     "at": 3.3,
+     "sound": "bell",
+     "f0": 900,
+     "len": 2.5,
+     "pan": 0.2,
+     "gain": -21
+    },
+    {
+     "at": 1.0,
+     "sound": "horn",
+     "pan": -0.6,
+     "gain": -24
+    },
+    {
+     "at": 2.0,
+     "sound": "beep",
+     "pan": 0.7,
+     "gain": -24
+    },
+    {
+     "at": 4.4,
+     "sound": "horn",
+     "pan": -0.4,
+     "gain": -24
+    },
+    {
+     "at": 3.9,
+     "sound": "horn",
+     "pan": 0.1,
+     "gain": -15
+    },
+    {
+     "at": 2.2,
+     "sound": "scooter",
+     "side": -1,
+     "len": 2.4,
+     "gain": -15
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "kind": "walk",
+   "img": "walk_aarti.jpg",
+   "frames": 372,
+   "label": [
+    "Triveni Ghat",
+    "PAIDAL \u00b7 SHAAM KI GANGA AARTI"
+   ],
+   "motion": "arrive",
+   "vp": [
+    540,
+    700
+   ],
+   "dx": -60,
+   "hop": false,
+   "music": -26,
+   "fx": [
+    {
+     "t": "stars",
+     "x0": 120,
+     "x1": 980,
+     "y0": 20,
+     "y1": 250,
+     "n": 22
+    },
+    {
+     "t": "glow",
+     "x": 580,
+     "y": 50,
+     "r": 27,
+     "o": 0.5,
+     "flick": 0.6,
+     "seed": 0
+    },
+    {
+     "t": "glow",
+     "x": 638,
+     "y": 105,
+     "r": 27,
+     "o": 0.5,
+     "flick": 0.6,
+     "seed": 1
+    },
+    {
+     "t": "glow",
+     "x": 710,
+     "y": 150,
+     "r": 27,
+     "o": 0.5,
+     "flick": 0.6,
+     "seed": 2
+    },
+    {
+     "t": "glow",
+     "x": 787,
+     "y": 140,
+     "r": 27,
+     "o": 0.5,
+     "flick": 0.6,
+     "seed": 3
+    },
+    {
+     "t": "glow",
+     "x": 855,
+     "y": 148,
+     "r": 27,
+     "o": 0.5,
+     "flick": 0.6,
+     "seed": 4
+    },
+    {
+     "t": "glow",
+     "x": 937,
+     "y": 138,
+     "r": 27,
+     "o": 0.5,
+     "flick": 0.6,
+     "seed": 5
+    },
+    {
+     "t": "glow",
+     "x": 27,
+     "y": 232,
+     "r": 27,
+     "o": 0.5,
+     "flick": 0.6,
+     "seed": 6
+    },
+    {
+     "t": "glow",
+     "x": 620,
+     "y": 492,
+     "r": 27,
+     "o": 0.5,
+     "flick": 0.6,
+     "seed": 7
+    },
+    {
+     "t": "glow",
+     "x": 672,
+     "y": 486,
+     "r": 27,
+     "o": 0.5,
+     "flick": 0.6,
+     "seed": 8
+    },
+    {
+     "t": "glow",
+     "x": 738,
+     "y": 470,
+     "r": 27,
+     "o": 0.5,
+     "flick": 0.6,
+     "seed": 9
+    },
+    {
+     "t": "glow",
+     "x": 815,
+     "y": 452,
+     "r": 27,
+     "o": 0.5,
+     "flick": 0.6,
+     "seed": 10
+    },
+    {
+     "t": "glow",
+     "x": 883,
+     "y": 432,
+     "r": 27,
+     "o": 0.5,
+     "flick": 0.6,
+     "seed": 11
+    },
+    {
+     "t": "glow",
+     "x": 937,
+     "y": 410,
+     "r": 27,
+     "o": 0.5,
+     "flick": 0.6,
+     "seed": 12
+    },
+    {
+     "t": "glow",
+     "x": 985,
+     "y": 395,
+     "r": 27,
+     "o": 0.5,
+     "flick": 0.6,
+     "seed": 13
+    },
+    {
+     "t": "sparkle",
+     "x0": 20,
+     "x1": 1000,
+     "y0": 690,
+     "y1": 940,
+     "n": 60,
+     "color": "#ffc777",
+     "seed": "tw"
+    },
+    {
+     "t": "glow",
+     "x": 50,
+     "y": 860,
+     "r": 29,
+     "o": 0.45,
+     "flick": 0.7,
+     "seed": 0,
+     "color": "255,200,110"
+    },
+    {
+     "t": "glow",
+     "x": 95,
+     "y": 822,
+     "r": 29,
+     "o": 0.45,
+     "flick": 0.7,
+     "seed": 1,
+     "color": "255,200,110"
+    },
+    {
+     "t": "glow",
+     "x": 330,
+     "y": 855,
+     "r": 29,
+     "o": 0.45,
+     "flick": 0.7,
+     "seed": 2,
+     "color": "255,200,110"
+    },
+    {
+     "t": "glow",
+     "x": 378,
+     "y": 828,
+     "r": 29,
+     "o": 0.45,
+     "flick": 0.7,
+     "seed": 3,
+     "color": "255,200,110"
+    },
+    {
+     "t": "glow",
+     "x": 578,
+     "y": 795,
+     "r": 29,
+     "o": 0.45,
+     "flick": 0.7,
+     "seed": 4,
+     "color": "255,200,110"
+    },
+    {
+     "t": "glow",
+     "x": 663,
+     "y": 802,
+     "r": 29,
+     "o": 0.45,
+     "flick": 0.7,
+     "seed": 5,
+     "color": "255,200,110"
+    },
+    {
+     "t": "glow",
+     "x": 662,
+     "y": 888,
+     "r": 29,
+     "o": 0.45,
+     "flick": 0.7,
+     "seed": 6,
+     "color": "255,200,110"
+    },
+    {
+     "t": "glow",
+     "x": 720,
+     "y": 865,
+     "r": 29,
+     "o": 0.45,
+     "flick": 0.7,
+     "seed": 7,
+     "color": "255,200,110"
+    },
+    {
+     "t": "glow",
+     "x": 960,
+     "y": 780,
+     "r": 29,
+     "o": 0.45,
+     "flick": 0.7,
+     "seed": 8,
+     "color": "255,200,110"
+    },
+    {
+     "t": "glow",
+     "x": 995,
+     "y": 810,
+     "r": 29,
+     "o": 0.45,
+     "flick": 0.7,
+     "seed": 9,
+     "color": "255,200,110"
+    },
+    {
+     "t": "glow",
+     "x": 225,
+     "y": 640,
+     "r": 152,
+     "o": 0.6,
+     "flick": 1,
+     "seed": 0,
+     "color": "255,190,96"
+    },
+    {
+     "t": "glow",
+     "x": 225,
+     "y": 645,
+     "r": 45,
+     "o": 0.55,
+     "flick": 1,
+     "seed": 7,
+     "color": "255,244,200"
+    },
+    {
+     "t": "smoke",
+     "x": 238,
+     "y": 610,
+     "n": 4,
+     "size": 19,
+     "rise": 330,
+     "o": 0.17,
+     "seed": "sm0"
+    },
+    {
+     "t": "glow",
+     "x": 540,
+     "y": 640,
+     "r": 152,
+     "o": 0.6,
+     "flick": 1,
+     "seed": 1,
+     "color": "255,190,96"
+    },
+    {
+     "t": "glow",
+     "x": 540,
+     "y": 645,
+     "r": 45,
+     "o": 0.55,
+     "flick": 1,
+     "seed": 8,
+     "color": "255,244,200"
+    },
+    {
+     "t": "smoke",
+     "x": 553,
+     "y": 610,
+     "n": 4,
+     "size": 19,
+     "rise": 330,
+     "o": 0.17,
+     "seed": "sm1"
+    },
+    {
+     "t": "glow",
+     "x": 885,
+     "y": 640,
+     "r": 152,
+     "o": 0.6,
+     "flick": 1,
+     "seed": 2,
+     "color": "255,190,96"
+    },
+    {
+     "t": "glow",
+     "x": 885,
+     "y": 645,
+     "r": 45,
+     "o": 0.55,
+     "flick": 1,
+     "seed": 9,
+     "color": "255,244,200"
+    },
+    {
+     "t": "smoke",
+     "x": 898,
+     "y": 610,
+     "n": 4,
+     "size": 19,
+     "rise": 330,
+     "o": 0.17,
+     "seed": "sm2"
+    },
+    {
+     "t": "embers",
+     "x0": 120,
+     "x1": 920,
+     "y": 640,
+     "rise": 380,
+     "n": 28
+    },
+    {
+     "t": "warm",
+     "y": 1000,
+     "h": 540
+    }
+   ],
+   "sound": [
+    {
+     "layer": "steps",
+     "surface": "stone",
+     "gain": -12
+    },
+    {
+     "layer": "crowd",
+     "voices": 30,
+     "far": 0.5,
+     "gain": -15
+    },
+    {
+     "layer": "river",
+     "roar": 0.5,
+     "gain": -22
+    },
+    {
+     "layer": "aarti",
+     "at": 0.4,
+     "gain": 0
+    }
+   ]
+  }
+ ]
+}

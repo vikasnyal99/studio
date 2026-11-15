@@ -2,8 +2,8 @@
   "pairs": {
     "anim-director": {
       "claude_path": "animation-studio/.claude/skills/anim-director/SKILL.md",
-      "claude_sha256": "018db1f92bc3f42f3dbd79caef9e8399721faff41a37ca3fd7907f7666b3605e",
-      "codex_sha256": "19d35f2f2348847dc774bbf837de09200a75bac6a9ff781a530d0f01a275fba0"
+      "claude_sha256": "c2725d98fd82647f5ebc896cb2ae794709b7cf5959ab7d30c95ee9dc1c48b78c",
+      "codex_sha256": "cbf4ad61548abde94660218e224ecc574301f0eb1e814ed496d8c04b74bf21ac"
     },
     "animate": {
       "claude_path": "video-studio/.claude/skills/animate/SKILL.md",
@@ -20,6 +20,11 @@
       "claude_sha256": "a5e1bf3db032fcaa660caa4aaf3591fa3c6cab193aa69d96f0238b8271b44b5d",
       "codex_sha256": "2b4e3e56f1d131ceabc8cbaefea910f31128ef7a55715b0efbb533b6d566608f"
     },
+    "city-tour": {
+      "claude_path": "animation-studio/.claude/skills/city-tour/SKILL.md",
+      "claude_sha256": "40bff55355ada1ae76cbb79b1b53b00627e107935ebdd653d4f0ce0eebaebbb1",
+      "codex_sha256": "40d3ee69ab57ea06d590f56beb8a630747a94b592fed4d49218e229ac277b0a3"
+    },
     "closeup-shots": {
       "claude_path": "animation-studio/.claude/skills/closeup-shots/SKILL.md",
       "claude_sha256": "d8b2f6a430174e9fbe7d4ac4efe881fd63e5ebec3ce9dfeae12bc94042a60b3d",
@@ -29,6 +34,11 @@
       "claude_path": "animation-studio/.claude/skills/doc-animation/SKILL.md",
       "claude_sha256": "639dc0b480cd7f84495d96b81302903e929b822b03745c18cf4fc285bb46986e",
       "codex_sha256": "b435b2381c2996841b7c74c46e705d3fcb05ede7d476dc910ae2b0d8a9490bde"
+    },
+    "flat-silhouette": {
+      "claude_path": "animation-studio/.claude/skills/flat-silhouette/SKILL.md",
+      "claude_sha256": "7e91eeba9eec17603bcb141da484b113235853dc0e0ffb9ef78a87784d564cc2",
+      "codex_sha256": "6b60d803b6d752d40fb7c45a92fed881780a534df207ae7545e3cfd6a4c9ed43"
     },
     "make-video": {
       "claude_path": "video-studio/.claude/skills/make-video/SKILL.md",
@@ -52,13 +62,18 @@
     },
     "shorts-from-video": {
       "claude_path": "animation-studio/.claude/skills/shorts-from-video/SKILL.md",
-      "claude_sha256": "80933ed0c7a22a2b5f9c967b609c1b1776c35b623b46f94f7be0ee07c788fd73",
-      "codex_sha256": "a9704c7e3ce097c9a66f9a041e542f3d4e466481b846e68f9dc4495f249b86e9"
+      "claude_sha256": "236b77f0fd5b9865068da9cdf96be7eb7ab96b37c1624faf548a5d7012c436ac",
+      "codex_sha256": "ed827946d98fdbaf9c83a61999a8eda749eadd54b5c4b41ab6605d386b4f10fe"
     },
     "studio-pipeline": {
       "claude_path": ".claude/skills/studio-pipeline/SKILL.md",
       "claude_sha256": "c75a4db346ba53c05ab541379053ee995391d1c30a6a684d1d7ec5a2b82a7ac8",
       "codex_sha256": "f645b5249b68e0e089947fb2e91f3e3aa8a4366831dfa3ae3b317fa70a1f4d03"
+    },
+    "war3d-map": {
+      "claude_path": "animation-studio/.claude/skills/war3d-map/SKILL.md",
+      "claude_sha256": "918f8287ad47d50790f576a95ca90ff3cd1a468e0aec9e3db4db47cefbc750d7",
+      "codex_sha256": "4121cee15f5901d84f3722f649a3fd881d5604d0a8864d5010f765e7608e811a"
     }
   }
 }

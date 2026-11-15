@@ -29,6 +29,9 @@ what the user must decide.
 | separate phone recordings for Shorts | video-studio + animation-studio | individual 9:16 edit using the local VShort/recorded-Short composition |
 | changes with timestamps on an existing video | video-studio | `revise-video` |
 | "animate this", "animation chahiye", cartoon/fight/re-enactment, "kaunsa style" | animation-studio | `anim-director` (plan: style per part, world + character bible) → `animate-shot` / `closeup-shots` / `doc-animation` |
+| "3D map", "asli terrain", battle in 3D | animation-studio | `war3d-map` |
+| "flat animation", "silhouette style", "smooth shapes animation" | animation-studio | `flat-silhouette` |
+| "city tour", "virtual tour", "shehar ghumao", famous places of a city as a reel | animation-studio | `city-tour` |
 | "documentary animation", "AniDoc jaisa", 2D insert | animation-studio | `doc-animation` |
 | "debunk", "fact check", "proof dikhao", markings on an article | animation-studio (graphics) + video-studio (edit) | `proof-shots` |
 | "shorts bana do", "reels from the video" | animation-studio | `shorts-from-video` |

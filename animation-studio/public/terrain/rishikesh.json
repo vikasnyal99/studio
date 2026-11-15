@@ -1,0 +1,53 @@
+{
+ "name": "rishikesh",
+ "center": [
+  30.116,
+  78.315
+ ],
+ "box": {
+  "west": 78.25788269711784,
+  "south": 30.088204589087162,
+  "east": 78.37211730288216,
+  "north": 30.143787591593508
+ },
+ "km": [
+  11.0,
+  6.19
+ ],
+ "elev": [
+  -202,
+  1380
+ ],
+ "grid": [
+  512,
+  288
+ ],
+ "style": "earth",
+ "places": [
+  {
+   "query": "Tapovan, Rishikesh, Uttarakhand",
+   "found": "Anjali Home Stay, Tapovan,Shivanand Intercollege, Kriya Yoga Lane, Tapovan, Rishikesh, Narendra Nagar, Tehri Garhwal, Uttarakhand, 249192, India",
+   "lat": 30.1299222,
+   "lon": 78.3193486,
+   "x": 53.81,
+   "y": 24.95,
+   "inside": true,
+   "elev": 448
+  },
+  {
+   "query": "Triveni Ghat, Rishikesh, Uttarakhand",
+   "found": "Triveni ghat, Astapath, Ganga Vihar Colony, Kolghatti, Rishikesh, Dehradun, Uttarakhand, 249201, India",
+   "lat": 30.1036082,
+   "lon": 78.3048596,
+   "x": 41.12,
+   "y": 72.29,
+   "inside": true,
+   "elev": 340
+  }
+ ],
+ "rivers": [],
+ "credits": [
+  "Terrain: AWS Terrain Tiles (Mapzen, SRTM)",
+  "Places: \u00a9 OpenStreetMap contributors (Nominatim)"
+ ]
+}

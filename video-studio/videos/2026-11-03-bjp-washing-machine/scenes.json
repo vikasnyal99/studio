@@ -13,37 +13,57 @@
  "scenes": [
   {
    "t": 0,
-   "type": "photo",
-   "img": "ed_office.jpg",
-   "move": "in",
-   "cap": [
-    "Corruption ke aarop",
-    "<b>ED</b> aur <b>CBI</b>",
-    3.9
-   ],
-   "credit": "Photo: Sharadindu Bhattacharya / Wikimedia Commons · CC BY-SA 4.0",
-   "bg": "ed_office.jpg"
-  },
-  {
-   "t": 5.2,
    "type": "clip",
-   "clip": "v_sarnaik_son.mp4",
+   "clip": "hook_siren.mp4",
    "from": 0,
-   "zoom": 1.04,
-   "credit": "Video: India TV / YouTube (excerpt)",
-   "cap": [
-    "Raid · questioning",
-    "Agency <b>action</b>",
-    6.6
+   "zoom": 1.0,
+   "sfx": [
+    [
+     2.1,
+     "hit",
+     -8
+    ],
+    [
+     3.9,
+     "stamp",
+     -6
+    ],
+    [
+     4.6,
+     "stamp",
+     -6
+    ],
+    [
+     6.6,
+     "shutter",
+     -10
+    ],
+    [
+     7.3,
+     "shutter",
+     -10
+    ],
+    [
+     8.6,
+     "whoosh",
+     -12
+    ],
+    [
+     9.2,
+     "whoosh",
+     -12
+    ],
+    [
+     9.6,
+     "riser",
+     -12
+    ],
+    [
+     9.8,
+     "whoosh",
+     -12
+    ]
    ]
-  },
-  {
-   "t": 8.5,
-   "type": "clip",
-   "clip": "v_mn_ajit.mp4",
-   "from": 0,
-   "zoom": 1.04,
-   "credit": "Video: Mirror Now / YouTube (excerpt)"
   },
   {
    "t": 10.6,

@@ -63,6 +63,9 @@ Skills in `.claude/skills/`: `animate-shot` (entry from any project), `doc-anima
 Chrome/browser when selected; current account limits apply), `closeup-shots` (cut panels with `scripts/prep-shots.mjs`, edit with `src/components/ShotsEdit.tsx`, render).
 Prompt template: `prompts/storyboard-sheets.md`. Worked example: `jobs/2026-10-23-dev-tanwar-short/`. They are also linked into `~/.claude/skills/`.
 
+3D war map on real terrain (11 Nov 2026, approved by the user 12 Nov): `war3d-map` skill, `scripts/terrain.py` + `scripts/war3d.mjs`; 3D needs `--gl swangle`; terrain.py runs with `~/tools/mocap-venv/bin/python`. Any composition renders fast with `node scripts/comp.mjs <CompId>` (stills: `--sheet 1,3,5`). Render times are logged to `out/render_times.jsonl` (`node scripts/timelog.mjs`); report the measured time with every render.
+Character animation stays MINIMAL (user, 12 Nov 2026): the earlier style is enough — eye blinks, breathing, facial expression changes and lip sync. No skeleton rigs, walk cycles, big gestures or motion capture (the rig / mocap / painted-skeleton trials of 11–12 Nov were rejected and removed).
+
 ## Proof shots for fact-check videos (`proof-shots` skill)
 
 `src/proof/Proof.tsx` is one data-driven composition (`Proof`, props `{spec}`) for debunk graphics: marked-up screenshots, the
@@ -73,3 +76,7 @@ House fonts (Inter, DM Serif Display, Kalam, Bangers) are in `public/fonts/` and
 ## Project map
 
 See README.md. Teaser: `src/teaser/` (edit list `SHOTS` in Teaser.tsx). Rigs: `src/components/Rig.tsx`.
+
+Flat silhouette look (13 Nov 2026, approved by the user): `flat-silhouette` skill, kit `src/flat/kit.tsx`, example `FlatTest-DLF`. Shapes drawn in code, faceless peg people, slow dissolves; no ChatGPT art needed.
+
+City tour reels (14 Nov 2026, approved by the user): `city-tour` skill. Map intro → painted auto rides / on-foot scenes → map end, all from `jobs/<video>/tour.json`; `../audio-studio/.venv/bin/python scripts/tour.py <video> check|stills|sound|render|assemble|all`. Sound and music are synthesized (say so); renders run one at a time with time + memory in `out/tour/<video>/measure.txt`.

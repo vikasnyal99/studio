@@ -1,0 +1,1788 @@
+{
+ "source": "output/final.mp4",
+ "note": "13 Nov 2026: elegant pacing — fit layout (whole 16:9 frame), dissolves between pieces. Gaps in words.txt (152-175, 260-269) re-transcribed with faster-whisper medium. 13 Nov v2: auto reframe — clips framed 16:9, graphics rebuilt natively 9:16 (VGraphic).",
+ "shorts": {
+  "s1_25_mein_23": {
+   "title": "25 mein se <b>23</b> ko<br/>relief kaise?",
+   "badge": "BJP WASHING MACHINE · Indian Express, Apr 2024",
+   "cta": "Poori video ▶ channel par",
+   "pieces": [
+    [
+     28.3,
+     42.5
+    ],
+    [
+     53.3,
+     95.3
+    ]
+   ],
+   "captions": [
+    [
+     28.3,
+     "Yeh woh phenomenon hai"
+    ],
+    [
+     29.2,
+     "jise Indian politics mein"
+    ],
+    [
+     30.6,
+     "BJP ki <b>washing machine</b>"
+    ],
+    [
+     31.7,
+     "kaha jaata hai"
+    ],
+    [
+     32.6,
+     "Simple sa political metaphor"
+    ],
+    [
+     34.9,
+     "BJP mein aane se pehle"
+    ],
+    [
+     36.2,
+     "netaon par <b>corruption</b> ke daag"
+    ],
+    [
+     38.3,
+     "aur BJP mein aane ke baad"
+    ],
+    [
+     39.7,
+     "wahi neta"
+    ],
+    [
+     40.6,
+     "system ka hissa ban jaate hain"
+    ],
+    [
+     53.5,
+     "Sabse important <b>evidence</b>"
+    ],
+    [
+     55.5,
+     "saamne aaya <b>April 2024</b> mein"
+    ],
+    [
+     57.7,
+     "jab Indian Express ne"
+    ],
+    [
+     58.9,
+     "detailed investigation publish ki"
+    ],
+    [
+     61.1,
+     "2014 ke baad BJP mein aaye"
+    ],
+    [
+     63.9,
+     "<b>25</b> prominent politicians"
+    ],
+    [
+     66.9,
+     "jo pehle central agencies ki"
+    ],
+    [
+     69.2,
+     "corruption jaanch face kar rahe the"
+    ],
+    [
+     71.8,
+     "Report ke mutabik"
+    ],
+    [
+     73.3,
+     "in <b>25</b> mein se <b>23</b> ko"
+    ],
+    [
+     75.0,
+     "kisi na kisi form mein <b>relief</b> mila"
+    ],
+    [
+     76.7,
+     "<b>3</b> case toh <b>close</b> ho gaye"
+    ],
+    [
+     78.3,
+     "<b>20</b> case mein investigation"
+    ],
+    [
+     80.0,
+     "<b>stalled</b> ya cold storage mein"
+    ],
+    [
+     82.1,
+     "Yaani 25 mein se sirf <b>2</b> case mein"
+    ],
+    [
+     84.2,
+     "clear let-up <b>nahi</b> mila"
+    ],
+    [
+     86.9,
+     "Yeh neta Congress, NCP,"
+    ],
+    [
+     89.0,
+     "Shiv Sena, TMC, TDP, SP"
+    ],
+    [
+     91.6,
+     "aur YSRCP jaisi"
+    ],
+    [
+     93.3,
+     "alag-alag parties se aaye the"
+    ]
+   ],
+   "auto": true,
+   "override": {
+    "32.9": {
+     "m": "v",
+     "g": {
+      "type": "vclip",
+      "src": "wash_hook_v.mp4"
+     }
+    },
+    "71.8": {
+     "m": "v",
+     "g": {
+      "type": "donut",
+      "label": "IE report · 25 neta",
+      "center": "23/25",
+      "sub": "ko kisi form mein relief",
+      "at": 73.3,
+      "parts": [
+       [
+        3,
+        "#d9574a",
+        "Case closed",
+        76.7
+       ],
+       [
+        20,
+        "#e8b34b",
+        "Stalled / cold storage",
+        78.6
+       ],
+       [
+        2,
+        "#4caf7a",
+        "Jaanch jaari",
+        82.9
+       ]
+      ]
+     }
+    },
+    "378.16": {
+     "m": "v",
+     "g": {
+      "type": "stack",
+      "lines": [
+       [
+        "PARTY BADLI →",
+        100,
+        null,
+        378.6
+       ],
+       [
+        "JAANCH KI SPEED BADLI?",
+        96,
+        "#e8b34b",
+        382.9
+       ],
+       [
+        "COINCIDENCE?",
+        116,
+        null,
+        385.6
+       ],
+       [
+        "NAYA EVIDENCE?",
+        116,
+        null,
+        387.3
+       ],
+       [
+        "YA INFLUENCE?",
+        128,
+        "#e0453a",
+        392.9
+       ]
+      ]
+     }
+    },
+    "53.3": {
+     "m": "v",
+     "g": {
+      "headline": "25 politicians facing corruption charges flock to BJP, 23 get relief: Report",
+      "crop": [
+       0,
+       0.42,
+       1,
+       1
+      ]
+     }
+    },
+    "129.0": {
+     "m": "v",
+     "g": {
+      "headline": "CBI's Saradha scam probe stopped after Himanta joined BJP: APCC",
+      "crop": [
+       0,
+       0.38,
+       0.66,
+       0.95
+      ]
+     }
+    },
+    "132.9": {
+     "m": "v",
+     "g": {
+      "headline": "CBI probe against Roy, Sarma yet to reach conclusive end",
+      "crop": [
+       0,
+       0.45,
+       1,
+       0.95
+      ]
+     }
+    },
+    "194.16": {
+     "m": "v",
+     "g": {
+      "headline": "Maharashtra: Court Accepts Closure Report In ₹25,000 Crore MSC Bank Scam Case Days After Ajit Pawar's Death",
+      "crop": [
+       0.04,
+       0.5,
+       0.62,
+       1
+      ]
+     }
+    },
+    "225.96": {
+     "m": "v",
+     "g": {
+      "headline": "ED raids premises linked to Shiv Sena MLA Sarnaik in money laundering case",
+      "crop": [
+       0.15,
+       0.22,
+       0.82,
+       0.86
+      ]
+     }
+    },
+    "231.96": {
+     "m": "v",
+     "g": {
+      "headline": "Let's be friends with BJP: Shiv Sena MLA Pratap Sarnaik writes to CM Uddhav Thackeray",
+      "crop": [
+       0,
+       0.4,
+       0.69,
+       1
+      ]
+     }
+    },
+    "297.46": {
+     "m": "v",
+     "g": {
+      "headline": "West Bengal: Suvendu Adhikari joins BJP during Amit Shah's Midnapore rally",
+      "crop": [
+       0,
+       0.3,
+       0.68,
+       0.93
+      ]
+     }
+    }
+   }
+  },
+  "s2_himanta": {
+   "title": "CBI raid ke baad<br/><b>BJP</b> mein?",
+   "badge": "BJP WASHING MACHINE · Indian Express report",
+   "cta": "Poori video ▶ channel par",
+   "pieces": [
+    [
+     98.9,
+     145.1
+    ]
+   ],
+   "captions": [
+    [
+     98.9,
+     "Is list mein ek bada naam"
+    ],
+    [
+     100.8,
+     "<b>Himanta Biswa Sarma</b>"
+    ],
+    [
+     102.7,
+     "Aaj Assam ke Chief Minister"
+    ],
+    [
+     105.5,
+     "Lekin <b>2014</b> mein"
+    ],
+    [
+     106.8,
+     "jab woh Congress mein the"
+    ],
+    [
+     108.0,
+     "unka naam <b>Saradha chit fund</b>"
+    ],
+    [
+     109.5,
+     "scam ki jaanch mein aaya"
+    ],
+    [
+     112.2,
+     "CBI ne <b>August 2014</b> mein"
+    ],
+    [
+     114.2,
+     "ghar aur office par <b>raid</b> ki"
+    ],
+    [
+     116.4,
+     "<b>November 2014</b> mein"
+    ],
+    [
+     117.6,
+     "unse <b>questioning</b> bhi hui"
+    ],
+    [
+     119.4,
+     "Saradha scam mein"
+    ],
+    [
+     120.6,
+     "aam investors ke paise doobne"
+    ],
+    [
+     122.3,
+     "aur financial irregularities ke"
+    ],
+    [
+     124.1,
+     "serious allegations the"
+    ],
+    [
+     126.2,
+     "Phir Himanta Biswa Sarma"
+    ],
+    [
+     127.4,
+     "<b>BJP</b> mein shamil ho gaye"
+    ],
+    [
+     128.7,
+     "Indian Express ki April 2024"
+    ],
+    [
+     130.9,
+     "investigation ke mutabik"
+    ],
+    [
+     132.5,
+     "unke khilaaf Saradha jaanch mein"
+    ],
+    [
+     134.9,
+     "koi notable <b>progress</b>"
+    ],
+    [
+     136.0,
+     "report nahi hui"
+    ],
+    [
+     137.2,
+     "Ek baat clear honi chahiye"
+    ],
+    [
+     138.7,
+     "jaanch mein progress na hona"
+    ],
+    [
+     140.5,
+     "<b>acquittal</b> nahi hota"
+    ],
+    [
+     141.8,
+     "lekin yeh timeline"
+    ],
+    [
+     143.0,
+     "political debate ka subject"
+    ],
+    [
+     144.6,
+     "zaroor hai"
+    ]
+   ],
+   "auto": true,
+   "override": {
+    "32.9": {
+     "m": "v",
+     "g": {
+      "type": "vclip",
+      "src": "wash_hook_v.mp4"
+     }
+    },
+    "71.8": {
+     "m": "v",
+     "g": {
+      "type": "donut",
+      "label": "IE report · 25 neta",
+      "center": "23/25",
+      "sub": "ko kisi form mein relief",
+      "at": 73.3,
+      "parts": [
+       [
+        3,
+        "#d9574a",
+        "Case closed",
+        76.7
+       ],
+       [
+        20,
+        "#e8b34b",
+        "Stalled / cold storage",
+        78.6
+       ],
+       [
+        2,
+        "#4caf7a",
+        "Jaanch jaari",
+        82.9
+       ]
+      ]
+     }
+    },
+    "378.16": {
+     "m": "v",
+     "g": {
+      "type": "stack",
+      "lines": [
+       [
+        "PARTY BADLI →",
+        100,
+        null,
+        378.6
+       ],
+       [
+        "JAANCH KI SPEED BADLI?",
+        96,
+        "#e8b34b",
+        382.9
+       ],
+       [
+        "COINCIDENCE?",
+        116,
+        null,
+        385.6
+       ],
+       [
+        "NAYA EVIDENCE?",
+        116,
+        null,
+        387.3
+       ],
+       [
+        "YA INFLUENCE?",
+        128,
+        "#e0453a",
+        392.9
+       ]
+      ]
+     }
+    },
+    "53.3": {
+     "m": "v",
+     "g": {
+      "headline": "25 politicians facing corruption charges flock to BJP, 23 get relief: Report",
+      "crop": [
+       0,
+       0.42,
+       1,
+       1
+      ]
+     }
+    },
+    "129.0": {
+     "m": "v",
+     "g": {
+      "headline": "CBI's Saradha scam probe stopped after Himanta joined BJP: APCC",
+      "crop": [
+       0,
+       0.38,
+       0.66,
+       0.95
+      ]
+     }
+    },
+    "132.9": {
+     "m": "v",
+     "g": {
+      "headline": "CBI probe against Roy, Sarma yet to reach conclusive end",
+      "crop": [
+       0,
+       0.45,
+       1,
+       0.95
+      ]
+     }
+    },
+    "194.16": {
+     "m": "v",
+     "g": {
+      "headline": "Maharashtra: Court Accepts Closure Report In ₹25,000 Crore MSC Bank Scam Case Days After Ajit Pawar's Death",
+      "crop": [
+       0.04,
+       0.5,
+       0.62,
+       1
+      ]
+     }
+    },
+    "225.96": {
+     "m": "v",
+     "g": {
+      "headline": "ED raids premises linked to Shiv Sena MLA Sarnaik in money laundering case",
+      "crop": [
+       0.15,
+       0.22,
+       0.82,
+       0.86
+      ]
+     }
+    },
+    "231.96": {
+     "m": "v",
+     "g": {
+      "headline": "Let's be friends with BJP: Shiv Sena MLA Pratap Sarnaik writes to CM Uddhav Thackeray",
+      "crop": [
+       0,
+       0.4,
+       0.69,
+       1
+      ]
+     }
+    },
+    "297.46": {
+     "m": "v",
+     "g": {
+      "headline": "West Bengal: Suvendu Adhikari joins BJP during Amit Shah's Midnapore rally",
+      "crop": [
+       0,
+       0.3,
+       0.68,
+       0.93
+      ]
+     }
+    }
+   }
+  },
+  "s3_ajit_pawar": {
+   "title": "Ajit Pawar ka case<br/><b>kahan</b> gaya?",
+   "badge": "BJP WASHING MACHINE · Indian Express report",
+   "cta": "Poori video ▶ channel par",
+   "pieces": [
+    [
+     145.16,
+     201.7
+    ]
+   ],
+   "captions": [
+    [
+     145.3,
+     "Ab Maharashtra ki politics"
+    ],
+    [
+     147.1,
+     "<b>Ajit Pawar</b> aur"
+    ],
+    [
+     148.3,
+     "Maharashtra State Co-op Bank"
+    ],
+    [
+     150.3,
+     "irregularities ka case"
+    ],
+    [
+     152.1,
+     "Co-operative banks ke through"
+    ],
+    [
+     154.3,
+     "sugar factories ko diye loans"
+    ],
+    [
+     156.1,
+     "unki recovery, auction, sale"
+    ],
+    [
+     158.7,
+     "par allegations lage the"
+    ],
+    [
+     160.2,
+     "<b>August 2019</b> mein"
+    ],
+    [
+     162.0,
+     "Bombay High Court ke directions par"
+    ],
+    [
+     163.9,
+     "Mumbai Police EOW ne"
+    ],
+    [
+     165.8,
+     "<b>FIR</b> register ki"
+    ],
+    [
+     167.5,
+     "ED ne bhi isse jude"
+    ],
+    [
+     168.6,
+     "money laundering jaanch shuru ki"
+    ],
+    [
+     171.3,
+     "<b>October 2020</b> mein"
+    ],
+    [
+     172.8,
+     "EOW ne <b>closure report</b> file ki"
+    ],
+    [
+     174.9,
+     "Lekin <b>October 2022</b> mein"
+    ],
+    [
+     176.5,
+     "BJP–Shiv Sena govt aane ke baad"
+    ],
+    [
+     178.9,
+     "EOW ne further investigation"
+    ],
+    [
+     180.4,
+     "ki baat kahi"
+    ],
+    [
+     181.7,
+     "Phir <b>July 2023</b> mein"
+    ],
+    [
+     182.9,
+     "Ajit Pawar apne supporters ke saath"
+    ],
+    [
+     184.4,
+     "NCP se alag hokar"
+    ],
+    [
+     185.9,
+     "BJP-led NDA sarkar mein"
+    ],
+    [
+     187.8,
+     "<b>Deputy CM</b> ban gaye"
+    ],
+    [
+     189.8,
+     "Aur <b>January 2024</b> mein"
+    ],
+    [
+     191.5,
+     "EOW ne dobara"
+    ],
+    [
+     192.7,
+     "<b>closure report</b> file kar di"
+    ],
+    [
+     194.5,
+     "<b>27 February 2026</b> ko"
+    ],
+    [
+     196.2,
+     "Mumbai special court ne"
+    ],
+    [
+     197.5,
+     "EOW ki closure report"
+    ],
+    [
+     198.8,
+     "<b>accept</b> kar li"
+    ],
+    [
+     200.0,
+     "aur kaha — criminal case <b>nahi banta</b>"
+    ]
+   ],
+   "auto": true,
+   "override": {
+    "32.9": {
+     "m": "v",
+     "g": {
+      "type": "vclip",
+      "src": "wash_hook_v.mp4"
+     }
+    },
+    "71.8": {
+     "m": "v",
+     "g": {
+      "type": "donut",
+      "label": "IE report · 25 neta",
+      "center": "23/25",
+      "sub": "ko kisi form mein relief",
+      "at": 73.3,
+      "parts": [
+       [
+        3,
+        "#d9574a",
+        "Case closed",
+        76.7
+       ],
+       [
+        20,
+        "#e8b34b",
+        "Stalled / cold storage",
+        78.6
+       ],
+       [
+        2,
+        "#4caf7a",
+        "Jaanch jaari",
+        82.9
+       ]
+      ]
+     }
+    },
+    "378.16": {
+     "m": "v",
+     "g": {
+      "type": "stack",
+      "lines": [
+       [
+        "PARTY BADLI →",
+        100,
+        null,
+        378.6
+       ],
+       [
+        "JAANCH KI SPEED BADLI?",
+        96,
+        "#e8b34b",
+        382.9
+       ],
+       [
+        "COINCIDENCE?",
+        116,
+        null,
+        385.6
+       ],
+       [
+        "NAYA EVIDENCE?",
+        116,
+        null,
+        387.3
+       ],
+       [
+        "YA INFLUENCE?",
+        128,
+        "#e0453a",
+        392.9
+       ]
+      ]
+     }
+    },
+    "53.3": {
+     "m": "v",
+     "g": {
+      "headline": "25 politicians facing corruption charges flock to BJP, 23 get relief: Report",
+      "crop": [
+       0,
+       0.42,
+       1,
+       1
+      ]
+     }
+    },
+    "129.0": {
+     "m": "v",
+     "g": {
+      "headline": "CBI's Saradha scam probe stopped after Himanta joined BJP: APCC",
+      "crop": [
+       0,
+       0.38,
+       0.66,
+       0.95
+      ]
+     }
+    },
+    "132.9": {
+     "m": "v",
+     "g": {
+      "headline": "CBI probe against Roy, Sarma yet to reach conclusive end",
+      "crop": [
+       0,
+       0.45,
+       1,
+       0.95
+      ]
+     }
+    },
+    "194.16": {
+     "m": "v",
+     "g": {
+      "headline": "Maharashtra: Court Accepts Closure Report In ₹25,000 Crore MSC Bank Scam Case Days After Ajit Pawar's Death",
+      "crop": [
+       0.04,
+       0.5,
+       0.62,
+       1
+      ]
+     }
+    },
+    "225.96": {
+     "m": "v",
+     "g": {
+      "headline": "ED raids premises linked to Shiv Sena MLA Sarnaik in money laundering case",
+      "crop": [
+       0.15,
+       0.22,
+       0.82,
+       0.86
+      ]
+     }
+    },
+    "231.96": {
+     "m": "v",
+     "g": {
+      "headline": "Let's be friends with BJP: Shiv Sena MLA Pratap Sarnaik writes to CM Uddhav Thackeray",
+      "crop": [
+       0,
+       0.4,
+       0.69,
+       1
+      ]
+     }
+    },
+    "297.46": {
+     "m": "v",
+     "g": {
+      "headline": "West Bengal: Suvendu Adhikari joins BJP during Amit Shah's Midnapore rally",
+      "crop": [
+       0,
+       0.3,
+       0.68,
+       0.93
+      ]
+     }
+    }
+   }
+  },
+  "s4_pratap_sarnaik": {
+   "title": "ED raid, phir<br/><b>side</b> badli?",
+   "badge": "BJP WASHING MACHINE · Indian Express report",
+   "cta": "Poori video ▶ channel par",
+   "pieces": [
+    [
+     219.66,
+     265.0
+    ]
+   ],
+   "captions": [
+    [
+     219.9,
+     "Ab Maharashtra ke"
+    ],
+    [
+     220.7,
+     "<b>Pratap Sarnaik</b> ka case"
+    ],
+    [
+     222.5,
+     "<b>November 2020</b> mein"
+    ],
+    [
+     223.6,
+     "ED ne Sarnaik se judi"
+    ],
+    [
+     225.0,
+     "properties par <b>raid</b> ki"
+    ],
+    [
+     226.4,
+     "Jaanch alleged financial irregularities"
+    ],
+    [
+     229.1,
+     "aur ek security services company"
+    ],
+    [
+     230.4,
+     "ke transactions se judi thi"
+    ],
+    [
+     232.4,
+     "<b>June 2021</b> mein"
+    ],
+    [
+     233.8,
+     "Sarnaik ne us waqt ke CM"
+    ],
+    [
+     236.2,
+     "Uddhav Thackeray ko <b>letter</b> likha"
+    ],
+    [
+     238.4,
+     "Letter mein BJP ke saath"
+    ],
+    [
+     239.9,
+     "<b>reconciliation</b> ki baat kahi"
+    ],
+    [
+     241.4,
+     "aur ED action ko"
+    ],
+    [
+     242.4,
+     "<b>harassment</b> bataya"
+    ],
+    [
+     243.7,
+     "Asli political development"
+    ],
+    [
+     245.1,
+     "<b>2022</b> mein hua"
+    ],
+    [
+     246.2,
+     "jab Shiv Sena mein <b>split</b> hua"
+    ],
+    [
+     248.0,
+     "aur Pratap Sarnaik ne"
+    ],
+    [
+     249.0,
+     "Eknath Shinde faction ka saath diya"
+    ],
+    [
+     251.0,
+     "jo BJP ke saath sarkar mein aaya"
+    ],
+    [
+     253.1,
+     "Iske baad <b>September 2022</b> mein"
+    ],
+    [
+     254.9,
+     "court ne related EOW"
+    ],
+    [
+     256.3,
+     "<b>closure report</b> accept kar li"
+    ],
+    [
+     257.9,
+     "Yaani jis neta par"
+    ],
+    [
+     259.1,
+     "ED jaanch chal rahi thi"
+    ],
+    [
+     260.8,
+     "political camp badalne ke baad"
+    ],
+    [
+     263.1,
+     "case ki legal position mein"
+    ],
+    [
+     264.3,
+     "bada <b>development</b> hua"
+    ]
+   ],
+   "auto": true,
+   "override": {
+    "32.9": {
+     "m": "v",
+     "g": {
+      "type": "vclip",
+      "src": "wash_hook_v.mp4"
+     }
+    },
+    "71.8": {
+     "m": "v",
+     "g": {
+      "type": "donut",
+      "label": "IE report · 25 neta",
+      "center": "23/25",
+      "sub": "ko kisi form mein relief",
+      "at": 73.3,
+      "parts": [
+       [
+        3,
+        "#d9574a",
+        "Case closed",
+        76.7
+       ],
+       [
+        20,
+        "#e8b34b",
+        "Stalled / cold storage",
+        78.6
+       ],
+       [
+        2,
+        "#4caf7a",
+        "Jaanch jaari",
+        82.9
+       ]
+      ]
+     }
+    },
+    "378.16": {
+     "m": "v",
+     "g": {
+      "type": "stack",
+      "lines": [
+       [
+        "PARTY BADLI →",
+        100,
+        null,
+        378.6
+       ],
+       [
+        "JAANCH KI SPEED BADLI?",
+        96,
+        "#e8b34b",
+        382.9
+       ],
+       [
+        "COINCIDENCE?",
+        116,
+        null,
+        385.6
+       ],
+       [
+        "NAYA EVIDENCE?",
+        116,
+        null,
+        387.3
+       ],
+       [
+        "YA INFLUENCE?",
+        128,
+        "#e0453a",
+        392.9
+       ]
+      ]
+     }
+    },
+    "53.3": {
+     "m": "v",
+     "g": {
+      "headline": "25 politicians facing corruption charges flock to BJP, 23 get relief: Report",
+      "crop": [
+       0,
+       0.42,
+       1,
+       1
+      ]
+     }
+    },
+    "129.0": {
+     "m": "v",
+     "g": {
+      "headline": "CBI's Saradha scam probe stopped after Himanta joined BJP: APCC",
+      "crop": [
+       0,
+       0.38,
+       0.66,
+       0.95
+      ]
+     }
+    },
+    "132.9": {
+     "m": "v",
+     "g": {
+      "headline": "CBI probe against Roy, Sarma yet to reach conclusive end",
+      "crop": [
+       0,
+       0.45,
+       1,
+       0.95
+      ]
+     }
+    },
+    "194.16": {
+     "m": "v",
+     "g": {
+      "headline": "Maharashtra: Court Accepts Closure Report In ₹25,000 Crore MSC Bank Scam Case Days After Ajit Pawar's Death",
+      "crop": [
+       0.04,
+       0.5,
+       0.62,
+       1
+      ]
+     }
+    },
+    "225.96": {
+     "m": "v",
+     "g": {
+      "headline": "ED raids premises linked to Shiv Sena MLA Sarnaik in money laundering case",
+      "crop": [
+       0.15,
+       0.22,
+       0.82,
+       0.86
+      ]
+     }
+    },
+    "231.96": {
+     "m": "v",
+     "g": {
+      "headline": "Let's be friends with BJP: Shiv Sena MLA Pratap Sarnaik writes to CM Uddhav Thackeray",
+      "crop": [
+       0,
+       0.4,
+       0.69,
+       1
+      ]
+     }
+    },
+    "297.46": {
+     "m": "v",
+     "g": {
+      "headline": "West Bengal: Suvendu Adhikari joins BJP during Amit Shah's Midnapore rally",
+      "crop": [
+       0,
+       0.3,
+       0.68,
+       0.93
+      ]
+     }
+    }
+   }
+  },
+  "s5_suvendu_narada": {
+   "title": "Narada sting ke<br/>neta <b>BJP</b> mein",
+   "badge": "BJP WASHING MACHINE · Indian Express report",
+   "cta": "Poori video ▶ channel par",
+   "pieces": [
+    [
+     265.06,
+     308.2
+    ]
+   ],
+   "captions": [
+    [
+     265.5,
+     "Ab chalte hain Bengal"
+    ],
+    [
+     267.0,
+     "<b>Suvendu Adhikari</b>"
+    ],
+    [
+     268.1,
+     "Pehle Trinamool Congress mein the"
+    ],
+    [
+     269.6,
+     "baad mein <b>BJP</b> mein shamil"
+    ],
+    [
+     271.8,
+     "Unka naam <b>Narada sting</b>"
+    ],
+    [
+     272.9,
+     "operation case mein aaya"
+    ],
+    [
+     274.5,
+     "Narada sting mein"
+    ],
+    [
+     275.8,
+     "kuch TMC leaders"
+    ],
+    [
+     277.3,
+     "allegedly <b>cash</b> lete hue"
+    ],
+    [
+     279.5,
+     "ya cash delivery negotiate karte"
+    ],
+    [
+     281.1,
+     "camera par record hue the"
+    ],
+    [
+     283.2,
+     "<b>2017</b> mein CBI ne FIR ki"
+    ],
+    [
+     286.0,
+     "<b>2019</b> mein CBI ne Lok Sabha Speaker se"
+    ],
+    [
+     288.2,
+     "<b>prosecution sanction</b> maanga"
+    ],
+    [
+     289.8,
+     "kyunki alleged offence ke waqt"
+    ],
+    [
+     291.8,
+     "Suvendu Adhikari <b>MP</b> the"
+    ],
+    [
+     293.9,
+     "<b>December 2020</b> mein"
+    ],
+    [
+     295.1,
+     "Suvendu BJP mein shamil ho gaye"
+    ],
+    [
+     297.5,
+     "Indian Express ki April 2024"
+    ],
+    [
+     299.5,
+     "report ke waqt"
+    ],
+    [
+     300.3,
+     "prosecution sanction ka matter"
+    ],
+    [
+     301.9,
+     "abhi bhi <b>pending</b> tha"
+    ],
+    [
+     303.1,
+     "yaani case technically <b>open</b> tha"
+    ],
+    [
+     305.2,
+     "lekin jaanch aur prosecution"
+    ],
+    [
+     306.9,
+     "ke process par <b>sawal</b> uth rahe the"
+    ]
+   ],
+   "auto": true,
+   "override": {
+    "32.9": {
+     "m": "v",
+     "g": {
+      "type": "vclip",
+      "src": "wash_hook_v.mp4"
+     }
+    },
+    "71.8": {
+     "m": "v",
+     "g": {
+      "type": "donut",
+      "label": "IE report · 25 neta",
+      "center": "23/25",
+      "sub": "ko kisi form mein relief",
+      "at": 73.3,
+      "parts": [
+       [
+        3,
+        "#d9574a",
+        "Case closed",
+        76.7
+       ],
+       [
+        20,
+        "#e8b34b",
+        "Stalled / cold storage",
+        78.6
+       ],
+       [
+        2,
+        "#4caf7a",
+        "Jaanch jaari",
+        82.9
+       ]
+      ]
+     }
+    },
+    "378.16": {
+     "m": "v",
+     "g": {
+      "type": "stack",
+      "lines": [
+       [
+        "PARTY BADLI →",
+        100,
+        null,
+        378.6
+       ],
+       [
+        "JAANCH KI SPEED BADLI?",
+        96,
+        "#e8b34b",
+        382.9
+       ],
+       [
+        "COINCIDENCE?",
+        116,
+        null,
+        385.6
+       ],
+       [
+        "NAYA EVIDENCE?",
+        116,
+        null,
+        387.3
+       ],
+       [
+        "YA INFLUENCE?",
+        128,
+        "#e0453a",
+        392.9
+       ]
+      ]
+     }
+    },
+    "53.3": {
+     "m": "v",
+     "g": {
+      "headline": "25 politicians facing corruption charges flock to BJP, 23 get relief: Report",
+      "crop": [
+       0,
+       0.42,
+       1,
+       1
+      ]
+     }
+    },
+    "129.0": {
+     "m": "v",
+     "g": {
+      "headline": "CBI's Saradha scam probe stopped after Himanta joined BJP: APCC",
+      "crop": [
+       0,
+       0.38,
+       0.66,
+       0.95
+      ]
+     }
+    },
+    "132.9": {
+     "m": "v",
+     "g": {
+      "headline": "CBI probe against Roy, Sarma yet to reach conclusive end",
+      "crop": [
+       0,
+       0.45,
+       1,
+       0.95
+      ]
+     }
+    },
+    "194.16": {
+     "m": "v",
+     "g": {
+      "headline": "Maharashtra: Court Accepts Closure Report In ₹25,000 Crore MSC Bank Scam Case Days After Ajit Pawar's Death",
+      "crop": [
+       0.04,
+       0.5,
+       0.62,
+       1
+      ]
+     }
+    },
+    "225.96": {
+     "m": "v",
+     "g": {
+      "headline": "ED raids premises linked to Shiv Sena MLA Sarnaik in money laundering case",
+      "crop": [
+       0.15,
+       0.22,
+       0.82,
+       0.86
+      ]
+     }
+    },
+    "231.96": {
+     "m": "v",
+     "g": {
+      "headline": "Let's be friends with BJP: Shiv Sena MLA Pratap Sarnaik writes to CM Uddhav Thackeray",
+      "crop": [
+       0,
+       0.4,
+       0.69,
+       1
+      ]
+     }
+    },
+    "297.46": {
+     "m": "v",
+     "g": {
+      "headline": "West Bengal: Suvendu Adhikari joins BJP during Amit Shah's Midnapore rally",
+      "crop": [
+       0,
+       0.3,
+       0.68,
+       0.93
+      ]
+     }
+    }
+   }
+  },
+  "s6_kanoon_sabke_liye": {
+   "title": "Party ka colour ya<br/><b>evidence</b> ka weight?",
+   "badge": "BJP WASHING MACHINE · sawal",
+   "cta": "Poori video ▶ channel par",
+   "pieces": [
+    [
+     378.16,
+     434.6
+    ]
+   ],
+   "captions": [
+    [
+     378.5,
+     "Lekin in sab mein"
+    ],
+    [
+     379.2,
+     "ek common pattern par"
+    ],
+    [
+     379.9,
+     "<b>sawal</b> uthta raha hai"
+    ],
+    [
+     380.8,
+     "Political alignment badalne ke baad"
+    ],
+    [
+     382.9,
+     "jaanch ki direction aur speed"
+    ],
+    [
+     384.6,
+     "mein badlaav <b>kyun</b> aaya?"
+    ],
+    [
+     385.6,
+     "Kya yeh sirf <b>coincidence</b> hai?"
+    ],
+    [
+     387.3,
+     "Kya agencies ke paas pehle"
+    ],
+    [
+     388.5,
+     "sufficient evidence nahi tha"
+    ],
+    [
+     389.7,
+     "aur baad mein jaanch se"
+    ],
+    [
+     391.5,
+     "sach saamne aaya?"
+    ],
+    [
+     392.9,
+     "Ya phir ruling establishment ke saath"
+    ],
+    [
+     394.7,
+     "political alignment ka"
+    ],
+    [
+     395.5,
+     "investigating agencies ke approach"
+    ],
+    [
+     397.0,
+     "par <b>influence</b> padta hai?"
+    ],
+    [
+     399.0,
+     "In sawaalon ka jawab"
+    ],
+    [
+     400.2,
+     "sirf political statements se nahi"
+    ],
+    [
+     402.0,
+     "balki <b>transparent</b> investigations"
+    ],
+    [
+     404.0,
+     "court records"
+    ],
+    [
+     404.7,
+     "aur consistent legal action se milega"
+    ],
+    [
+     406.8,
+     "Kyunki democracy mein"
+    ],
+    [
+     407.6,
+     "sabse important baat yeh nahi"
+    ],
+    [
+     409.3,
+     "ki neta BJP mein hai"
+    ],
+    [
+     410.7,
+     "Congress mein, TMC mein"
+    ],
+    [
+     412.1,
+     "ya kisi aur party mein"
+    ],
+    [
+     413.6,
+     "Sabse important baat"
+    ],
+    [
+     415.0,
+     "<b>law sabke liye ek jaisa</b> ho"
+    ],
+    [
+     417.3,
+     "Opposition ke leader accused hain"
+    ],
+    [
+     419.1,
+     "toh jaanch honi chahiye"
+    ],
+    [
+     420.8,
+     "Ruling party ke leader accused hain"
+    ],
+    [
+     422.3,
+     "toh bhi jaanch honi chahiye"
+    ],
+    [
+     424.0,
+     "Aur agar koi innocent hai"
+    ],
+    [
+     425.4,
+     "toh use court se <b>relief</b> mile"
+    ],
+    [
+     427.1,
+     "political connections ki wajah se <b>nahi</b>"
+    ],
+    [
+     429.1,
+     "Kyunki kanoon ki nazar mein"
+    ],
+    [
+     430.2,
+     "party ka colour nahi"
+    ],
+    [
+     431.3,
+     "<b>evidence</b> ka weight matter kare"
+    ]
+   ],
+   "auto": true,
+   "override": {
+    "32.9": {
+     "m": "v",
+     "g": {
+      "type": "vclip",
+      "src": "wash_hook_v.mp4"
+     }
+    },
+    "71.8": {
+     "m": "v",
+     "g": {
+      "type": "donut",
+      "label": "IE report · 25 neta",
+      "center": "23/25",
+      "sub": "ko kisi form mein relief",
+      "at": 73.3,
+      "parts": [
+       [
+        3,
+        "#d9574a",
+        "Case closed",
+        76.7
+       ],
+       [
+        20,
+        "#e8b34b",
+        "Stalled / cold storage",
+        78.6
+       ],
+       [
+        2,
+        "#4caf7a",
+        "Jaanch jaari",
+        82.9
+       ]
+      ]
+     }
+    },
+    "378.16": {
+     "m": "v",
+     "g": {
+      "type": "stack",
+      "lines": [
+       [
+        "PARTY BADLI →",
+        100,
+        null,
+        378.6
+       ],
+       [
+        "JAANCH KI SPEED BADLI?",
+        96,
+        "#e8b34b",
+        382.9
+       ],
+       [
+        "COINCIDENCE?",
+        116,
+        null,
+        385.6
+       ],
+       [
+        "NAYA EVIDENCE?",
+        116,
+        null,
+        387.3
+       ],
+       [
+        "YA INFLUENCE?",
+        128,
+        "#e0453a",
+        392.9
+       ]
+      ]
+     }
+    },
+    "53.3": {
+     "m": "v",
+     "g": {
+      "headline": "25 politicians facing corruption charges flock to BJP, 23 get relief: Report",
+      "crop": [
+       0,
+       0.42,
+       1,
+       1
+      ]
+     }
+    },
+    "129.0": {
+     "m": "v",
+     "g": {
+      "headline": "CBI's Saradha scam probe stopped after Himanta joined BJP: APCC",
+      "crop": [
+       0,
+       0.38,
+       0.66,
+       0.95
+      ]
+     }
+    },
+    "132.9": {
+     "m": "v",
+     "g": {
+      "headline": "CBI probe against Roy, Sarma yet to reach conclusive end",
+      "crop": [
+       0,
+       0.45,
+       1,
+       0.95
+      ]
+     }
+    },
+    "194.16": {
+     "m": "v",
+     "g": {
+      "headline": "Maharashtra: Court Accepts Closure Report In ₹25,000 Crore MSC Bank Scam Case Days After Ajit Pawar's Death",
+      "crop": [
+       0.04,
+       0.5,
+       0.62,
+       1
+      ]
+     }
+    },
+    "225.96": {
+     "m": "v",
+     "g": {
+      "headline": "ED raids premises linked to Shiv Sena MLA Sarnaik in money laundering case",
+      "crop": [
+       0.15,
+       0.22,
+       0.82,
+       0.86
+      ]
+     }
+    },
+    "231.96": {
+     "m": "v",
+     "g": {
+      "headline": "Let's be friends with BJP: Shiv Sena MLA Pratap Sarnaik writes to CM Uddhav Thackeray",
+      "crop": [
+       0,
+       0.4,
+       0.69,
+       1
+      ]
+     }
+    },
+    "297.46": {
+     "m": "v",
+     "g": {
+      "headline": "West Bengal: Suvendu Adhikari joins BJP during Amit Shah's Midnapore rally",
+      "crop": [
+       0,
+       0.3,
+       0.68,
+       0.93
+      ]
+     }
+    }
+   }
+  }
+ }
+}

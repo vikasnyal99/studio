@@ -50,10 +50,14 @@ const f = (s: number) => Math.round(s * FPS);
 const ease = Easing.inOut(Easing.cubic);
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 
+// Devanagari text: no letter-spacing (it breaks the headline bar joining the letters)
+const deva = (t?: string) => /[\u0900-\u097F]/.test(t ?? '');
+
 export const Fonts: React.FC = () => (
   <style>{`
     @font-face{font-family:Inter;src:url(${staticFile('fonts/Inter.ttf')});font-weight:100 900}
     @font-face{font-family:Serif;src:url(${staticFile('fonts/DMSerifDisplay-Regular.ttf')})}
+    @font-face{font-family:Deva;src:url(${staticFile('fonts/NotoSansDevanagari-Black.ttf')})}
   `}</style>
 );
 
@@ -171,7 +175,7 @@ export const Label: React.FC<{l: NonNullable<DocShot['label']>; len: number}> = 
   const o = interpolate(frame, [a, a + 8, b - 8, b], [0, 1, 1, 0], clamp);
   const x = interpolate(frame, [a, a + 12], [-30, 0], {...clamp, easing: Easing.out(Easing.cubic)});
   return (
-    <div style={{position: 'absolute', left: H * 0.06, bottom: H0 > W0 ? H0 * 0.24 : H * 0.1, opacity: o, transform: `translateX(${x}px)`, fontFamily: 'Inter', fontStyle: 'italic', color: '#fff', textShadow: '0 4px 14px rgba(0,0,0,0.85), 0 0 2px #000'}}>
+    <div style={{position: 'absolute', left: H * 0.06, bottom: H0 > W0 ? H0 * 0.24 : H * 0.1, opacity: o, transform: `translateX(${x}px)`, fontFamily: 'Inter, Deva', fontStyle: 'italic', color: '#fff', textShadow: '0 4px 14px rgba(0,0,0,0.85), 0 0 2px #000'}}>
       <div style={{fontWeight: 900, fontSize: H * 0.058}}>{l.text}</div>
       {l.sub && <div style={{fontWeight: 600, fontSize: H * 0.03, opacity: 0.9}}>{l.sub}</div>}
     </div>
@@ -189,9 +193,9 @@ const Tv: React.FC<{tv: NonNullable<DocShot['tv']>; children: React.ReactNode}> 
       <AbsoluteFill style={{inset: 26 * u, borderRadius: 26 * u, overflow: 'hidden', boxShadow: 'inset 0 0 80px rgba(0,0,0,0.9)'}}>
         {children}
         <AbsoluteFill style={{background: 'repeating-linear-gradient(rgba(0,0,0,0.12) 0 2px, transparent 2px 5px)'}} />
-        <div style={{position: 'absolute', left: 40 * u, top: 34 * u, background: '#d61f1f', color: '#fff', fontFamily: 'Inter', fontWeight: 900, fontSize: 30 * u, padding: `${4 * u}px ${16 * u}px`, borderRadius: 6 * u, opacity: frame % 30 < 22 ? 1 : 0.55}}>● LIVE</div>
-        <div style={{position: 'absolute', right: 40 * u, top: 34 * u, color: '#fff', fontFamily: 'Inter', fontWeight: 700, fontSize: 28 * u, textShadow: '0 2px 6px #000'}}>{clock} <span style={{color: '#ff3b3b'}}>● REC</span></div>
-        <div style={{position: 'absolute', left: 0, right: 0, bottom: 40 * u, fontFamily: 'Inter'}}>
+        <div style={{position: 'absolute', left: 40 * u, top: 34 * u, background: '#d61f1f', color: '#fff', fontFamily: 'Inter, Deva', fontWeight: 900, fontSize: 30 * u, padding: `${4 * u}px ${16 * u}px`, borderRadius: 6 * u, opacity: frame % 30 < 22 ? 1 : 0.55}}>● LIVE</div>
+        <div style={{position: 'absolute', right: 40 * u, top: 34 * u, color: '#fff', fontFamily: 'Inter, Deva', fontWeight: 700, fontSize: 28 * u, textShadow: '0 2px 6px #000'}}>{clock} <span style={{color: '#ff3b3b'}}>● REC</span></div>
+        <div style={{position: 'absolute', left: 0, right: 0, bottom: 40 * u, fontFamily: 'Inter, Deva'}}>
           <div style={{display: 'inline-block', marginLeft: 40 * u, background: '#d61f1f', color: '#fff', fontWeight: 900, fontSize: 26 * u, padding: `${4 * u}px ${14 * u}px`}}>{tv.head ?? 'BREAKING NEWS'}</div>
           <div style={{background: 'linear-gradient(90deg,#0d2a6b,#123a8f)', color: '#fff', fontWeight: 800, fontSize: 36 * u, padding: `${10 * u}px ${40 * u}px`}}>{tv.line}</div>
           {tv.sub && <div style={{background: 'rgba(0,0,0,0.75)', color: '#f1f1f1', fontWeight: 600, fontSize: 28 * u, padding: `${6 * u}px ${40 * u}px`}}>{tv.sub}</div>}
@@ -278,10 +282,10 @@ export const Slam: React.FC<{sl: NonNullable<DocShot['slam']>}> = ({sl}) => {
   return (
     <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', background: `radial-gradient(ellipse at center, rgba(0,0,0,${0.45 * o}) 0%, transparent 65%)`}}>
       <div style={{opacity: o, transform: `scale(${sc})`, textAlign: 'center'}}>
-        <div style={{fontFamily: 'Inter', fontWeight: 900, fontSize: H * 0.13, lineHeight: 1, letterSpacing: H * 0.002, textTransform: 'uppercase', color: sl.color ?? '#fff',
+        <div style={{fontFamily: 'Inter, Deva', fontWeight: 900, fontSize: H * 0.13, lineHeight: 1, letterSpacing: deva(sl.text) ? 0 : H * 0.002, textTransform: 'uppercase', color: sl.color ?? '#fff',
           textShadow: '0 6px 0 rgba(0,0,0,0.55), 0 0 40px rgba(0,0,0,0.6)'}}>{sl.text}</div>
         <div style={{height: H * 0.008, width: `${line}%`, margin: `${H * 0.012}px auto 0`, background: '#e7b54a'}} />
-        {sl.sub && <div style={{fontFamily: 'Inter', fontWeight: 800, fontSize: H * 0.036, color: '#f3e6c8', marginTop: H * 0.012, textShadow: '0 2px 8px #000', opacity: interpolate(frame, [10, 16], [0, 1], clamp)}}>{sl.sub}</div>}
+        {sl.sub && <div style={{fontFamily: 'Inter, Deva', fontWeight: 800, fontSize: H * 0.036, color: '#f3e6c8', marginTop: H * 0.012, textShadow: '0 2px 8px #000', opacity: interpolate(frame, [10, 16], [0, 1], clamp)}}>{sl.sub}</div>}
       </div>
     </AbsoluteFill>
   );
@@ -299,7 +303,7 @@ const Card: React.FC<{s: DocShot; len: number}> = ({s, len}) => {
   const sc = interpolate(frame, [0, len], [0.96, 1.04]);
   return (
     <AbsoluteFill style={{background: '#000', alignItems: 'center', justifyContent: 'center'}}>
-      <div style={{opacity: o, transform: `scale(${sc})`, fontFamily: 'Inter', fontWeight: 900, fontStyle: 'italic', fontSize: H * 0.085, background: 'linear-gradient(180deg,#ffffff 30%,#9a9a9a 75%,#e6e6e6)', WebkitBackgroundClip: 'text', color: 'transparent', filter: 'drop-shadow(0 6px 10px rgba(0,0,0,0.8))'}}>{s.text}</div>
+      <div style={{opacity: o, transform: `scale(${sc})`, fontFamily: 'Inter, Deva', fontWeight: 900, fontStyle: 'italic', fontSize: H * 0.085, background: 'linear-gradient(180deg,#ffffff 30%,#9a9a9a 75%,#e6e6e6)', WebkitBackgroundClip: 'text', color: 'transparent', filter: 'drop-shadow(0 6px 10px rgba(0,0,0,0.8))'}}>{s.text}</div>
     </AbsoluteFill>
   );
 };
@@ -314,10 +318,10 @@ export const Title: React.FC<{s: DocShot; len: number}> = ({s, len}) => {
     <AbsoluteFill style={{background: 'radial-gradient(ellipse at center, #3a2a18 0%, #120c06 60%, #000 100%)', alignItems: 'center', justifyContent: 'center'}}>
       <Particles n={60} seed="title" color="rgba(255,210,140,0.9)" rise={0.6} size={3} glow />
       <div style={{opacity: o, transform: `scale(${sc})`, textAlign: 'center'}}>
-        <div style={{fontFamily: 'Serif', fontSize: H * 0.13, letterSpacing: H * 0.008, textTransform: 'uppercase', color: 'transparent', WebkitBackgroundClip: 'text',
+        <div style={{fontFamily: 'Serif, Deva', fontSize: H * 0.13, letterSpacing: deva(s.text) ? 0 : H * 0.008, textTransform: 'uppercase', color: 'transparent', WebkitBackgroundClip: 'text',
           backgroundImage: `linear-gradient(100deg, transparent ${sweep - 12}%, rgba(255,255,255,0.95) ${sweep}%, transparent ${sweep + 12}%), linear-gradient(180deg,#f4f4f4 0%,#bfbfbf 45%,#6b6b6b 52%,#d9d9d9 70%,#fafafa 100%)`,
           filter: 'drop-shadow(0 8px 14px rgba(0,0,0,0.9))'}}>{s.text}</div>
-        {s.sub && <div style={{fontFamily: 'Inter', fontWeight: 700, fontSize: H * 0.032, letterSpacing: H * 0.01, color: '#d9c49a', marginTop: H * 0.01}}>{s.sub}</div>}
+        {s.sub && <div style={{fontFamily: 'Inter, Deva', fontWeight: 700, fontSize: H * 0.032, letterSpacing: deva(s.sub) ? 0 : H * 0.01, color: '#d9c49a', marginTop: H * 0.01}}>{s.sub}</div>}
       </div>
     </AbsoluteFill>
   );
@@ -347,7 +351,7 @@ export const Doc: React.FC<{spec: DocSpec}> = ({spec}) => {
           </Sequence>
         );
       })}
-      {spec.mark && <div style={{position: 'absolute', right: H * 0.025, bottom: H * 0.02, fontFamily: 'Inter', fontWeight: 800, fontSize: H * 0.022, color: '#fff', opacity: 0.8, textShadow: '0 1px 4px #000'}}>{spec.mark}</div>}
+      {spec.mark && <div style={{position: 'absolute', right: H * 0.025, bottom: H * 0.02, fontFamily: 'Inter, Deva', fontWeight: 800, fontSize: H * 0.022, color: '#fff', opacity: 0.8, textShadow: '0 1px 4px #000'}}>{spec.mark}</div>}
       {spec.captions && <DocCaptions cs={spec.captions} end={spec.end} />}
       {spec.audio && <Audio src={staticFile(spec.audio)} />}
       {spec.music && <Audio src={staticFile(spec.music.src)} volume={(fr) => (spec.music!.vol ?? 0.12) * interpolate(fr, [0, 30, f(spec.end) - 45, f(spec.end)], [0, 1, 1, 0], clamp)} />}
@@ -374,7 +378,7 @@ export const DocCaptions: React.FC<{cs: [number, string][]; end: number}> = ({cs
   return (
     <div style={{position: 'absolute', left: U * 0.05, right: U * 0.05, top: H > W ? H * 0.615 : H * 0.8, textAlign: 'center'}}>
       <span style={{display: 'inline-block', padding: `${U * 0.009}px ${U * 0.024}px ${U * 0.013}px`, borderRadius: U * 0.017, background: 'rgba(0,0,0,.5)',
-        fontFamily: 'Inter', fontWeight: 900, fontSize: U * 0.065, lineHeight: 1.12, color: '#fff', textShadow: '0 4px 0 rgba(0,0,0,.6)',
+        fontFamily: 'Inter, Deva', fontWeight: 900, fontSize: U * 0.065, lineHeight: 1.12, color: '#fff', textShadow: '0 4px 0 rgba(0,0,0,.6)',
         transform: `scale(${0.8 + 0.2 * pop}) translateY(${(1 - pop) * 16}px)`}} dangerouslySetInnerHTML={{__html: html}} />
     </div>
   );

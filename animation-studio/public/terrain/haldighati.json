@@ -1,0 +1,53 @@
+{
+ "name": "haldighati",
+ "center": [
+  24.875,
+  73.66
+ ],
+ "box": {
+  "west": 73.51147423823296,
+  "south": 24.799181767339604,
+  "east": 73.80852576176703,
+  "north": 24.950771743410638
+ },
+ "km": [
+  30.0,
+  16.88
+ ],
+ "elev": [
+  466,
+  1216
+ ],
+ "grid": [
+  512,
+  288
+ ],
+ "style": "parchment",
+ "places": [
+  {
+   "query": "Khamnor, Rajsamand, Rajasthan",
+   "found": "Khamnor, Khamnor Tehsil, Rajsamand, Rajasthan, 313322, India",
+   "lat": 24.919951,
+   "lon": 73.723197,
+   "x": 71.27,
+   "y": 20.34,
+   "inside": true,
+   "elev": 613
+  },
+  {
+   "query": "Molela, Rajsamand, Rajasthan",
+   "found": "Molela, Khamnor Tehsil, Rajsamand, Rajasthan, 313322, India",
+   "lat": 24.9419388,
+   "lon": 73.7268233,
+   "x": 72.5,
+   "y": 5.83,
+   "inside": true,
+   "elev": 609
+  }
+ ],
+ "rivers": [],
+ "credits": [
+  "Terrain: AWS Terrain Tiles (Mapzen, SRTM)",
+  "Places: \u00a9 OpenStreetMap contributors (Nominatim)"
+ ]
+}

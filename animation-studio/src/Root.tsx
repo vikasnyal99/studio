@@ -14,6 +14,10 @@ import {HOOK_DEMO, Hook, hookMetadata} from './hook/Hook';
 import {SHORT_DEMO, ShortCut, shortMetadata} from './shorts/ShortCut';
 import {VTHUMB_DEMO, VThumb} from './vshorts/VThumb';
 import {VSHORT_DEMO, VShort, vshortMetadata} from './vshorts/VShort';
+import {War3D, war3dMetadata} from './war3d/War3D';
+import {TOUR_DEMO, TourScene, tourMetadata} from './tour/Tour';
+import W3_DEMO from '../jobs/_samples/war3d_haldighati.json';
+import {DLF_TEST_FRAMES, DlfHookTest} from './flat/DlfHookTest';
 import {TEASER_FRAMES, TeaserAnimated, TeaserComic, TeaserPhotos} from './teaser/Teaser';
 
 export const RemotionRoot: React.FC = () => {
@@ -61,6 +65,9 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="Doc" component={Doc} defaultProps={{spec: DOC_DEMO}} calculateMetadata={docMetadata} durationInFrames={90} fps={30} width={1920} height={1080} />
       <Composition id="VShort" component={VShort} defaultProps={{spec: VSHORT_DEMO}} calculateMetadata={vshortMetadata} durationInFrames={60} fps={30} width={1080} height={1920} />
       <Composition id="VThumb" component={VThumb} defaultProps={{spec: VTHUMB_DEMO}} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="TourScene" component={TourScene} defaultProps={TOUR_DEMO} calculateMetadata={tourMetadata} durationInFrames={150} fps={30} width={1080} height={1920} />
+      <Composition id="War3D" component={War3D} defaultProps={{spec: W3_DEMO as any}} calculateMetadata={war3dMetadata} durationInFrames={90} fps={30} width={1920} height={1080} />
+      <Composition id="FlatTest-DLF" component={DlfHookTest} durationInFrames={DLF_TEST_FRAMES} fps={30} width={1920} height={1080} />
       <JobCompositions />
     </>
   );

@@ -1,3 +1,4 @@
 # Image log
 
 - 2026-11-04: 1 image, ChatGPT (user's Plus account, Chrome). YouTube thumbnail redesign, reference = video-studio output/thumbnail.jpg (free-licence photos of Ajit Pawar, Himanta Biswa Sarma). Prompt: "Redesign this YouTube thumbnail ... BJP WASHING MACHINE? ... ED / MSC BANK ... CLEAN? ... 23/25 ko RELIEF?". Saved assets/incoming/2026-11-03-bjp-washing-machine/thumb_chatgpt_v1.png (1672x941) -> video-studio output/thumbnail_chatgpt.jpg (1280x720). Accepted on first try.
+- 2026-11-11: 1 image, ChatGPT (Plus, Chrome). Thumbnail v3: washing-machine door framing Himanta (GODL-India photo) half mud + ED/CBI stamps, half clean; prompt prompts/scenes/bjp-wash-thumbnail.md; refs himanta.jpg + thumbnail_chatgpt.jpg. Saved assets/incoming/2026-11-03-bjp-washing-machine/thumb_chatgpt_v3.png (1672x941) -> video-studio output/thumbnail_chatgpt_v3.jpg (1280x720). First try.

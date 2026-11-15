@@ -42,6 +42,9 @@ Write the prompts in the existing `## Prompt <ID>` format and state the image co
 | Style | Go to |
 |---|---|
 | P puppet | `src/puppet/` rig (not built yet: build it on the first approved parts sheet, test on 10 s, then reuse). Mouth from `~/tools/rhubarb/rhubarb -r phonetic -f json <slice.wav>` (slice from `npm run brief`). |
+| T 3D war map (real terrain) | `war3d-map` skill (`scripts/terrain.py`, `node scripts/war3d.mjs`). |
+| S Flat silhouette (shapes, peg people, drawn in code) | `flat-silhouette` skill (`src/flat/kit.tsx`, `node scripts/comp.mjs`). |
+| R City tour (ride, then walk; sketchbook map; synthesized place sound) | `city-tour` skill (`scripts/tour.py`, `src/tour/Tour.tsx`, `scripts/tour_map.mjs`, `scripts/tour_sound.py`). |
 | W war map / M history map | `node scripts/war.mjs` / `node scripts/histmap.mjs` (types at top of `src/war/War.tsx`, `src/histmap/HistMap.tsx`); free map tiles via `vendor/skills/remotion/remotion-maps` (MapLibre / static). |
 | D documentary | `doc-animation`, adding a living layer (blink, breath, cloth, a moving hand) on character keyframes |
 | C collage / evidence | `proof-shots` + collage themes from `vendor/skills/collage-notes/prompt-guide.md` |

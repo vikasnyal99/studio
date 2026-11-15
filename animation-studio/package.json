@@ -14,14 +14,18 @@
     "prep-doc": "node scripts/prep-doc.mjs"
   },
   "dependencies": {
+    "@react-three/fiber": "^9.1.2",
     "@remotion/bundler": "^4.0.537",
     "@remotion/cli": "4.0.537",
     "@remotion/noise": "4.0.537",
     "@remotion/renderer": "^4.0.537",
     "@remotion/shapes": "4.0.537",
+    "@remotion/three": "^4.0.537",
+    "@types/three": "^0.170.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "remotion": "4.0.537"
+    "remotion": "4.0.537",
+    "three": "^0.170.0"
   },
   "devDependencies": {
     "@types/react": "^19.0.0",

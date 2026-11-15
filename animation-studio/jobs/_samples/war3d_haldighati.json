@@ -1,0 +1,34 @@
+{
+ "end": 24,
+ "terrain": "haldighati",
+ "relief": 3.2,
+ "cam": [[0, 58, 46, 150, -18, 52], [5, 60, 44, 112, 8, 40], [10.5, 64, 34, 70, 34, 30], [16, 67, 27, 50, 58, 25], [20, 66, 30, 58, 70, 28], [24, 62, 38, 84, 80, 34]],
+ "title": {"text": "Haldighati", "sub": "JUNE 1576 · ASLI ZAMEEN KA 3D MAP", "at": 0.3, "until": 5},
+ "labels": [
+  {"text": "Khamnor", "x": 71.3, "y": 20.3, "at": 1.2},
+  {"text": "Molela", "x": 72.5, "y": 5.8, "at": 1.6},
+  {"text": "Haldighati darra (approx.)", "x": 62.7, "y": 38.7, "at": 2.2, "kind": "note"},
+  {"text": "ARAVALLI", "x": 30, "y": 52, "at": 0.8, "until": 9, "kind": "area"}
+ ],
+ "units": [
+  {"label": "Mewar · ghudsawar", "color": "#c8442b", "kind": "cav", "n": [5, 2], "path": [[0, 52, 62], [4.5, 52, 62], [10.5, 61.5, 41], [14.5, 66.2, 30.5], [19.5, 66.2, 30.5], [24, 58, 47]], "fight": [14.8, 19.2]},
+  {"label": "Mewar · paidal", "color": "#d9772b", "kind": "inf", "n": [7, 3], "path": [[0, 48, 68], [5.5, 48, 68], [12, 60, 44], [15.6, 64.2, 33.5], [20, 64.2, 33.5], [24, 56, 50]], "fight": [16, 19.6]},
+  {"label": "Mughal · ghudsawar", "color": "#3f6b4a", "kind": "cav", "n": [6, 2], "path": [[0, 71, 9], [6, 71, 9], [12, 70, 19], [14.5, 68.4, 26.5], [24, 68.4, 26.5]], "fight": [14.8, 19.2]},
+  {"label": "Mughal · haathi", "color": "#3f6b4a", "kind": "elephant", "n": [3, 1], "path": [[0, 74.5, 10], [7, 74.5, 10], [13, 72.5, 20], [16, 70.2, 27.5], [24, 70.2, 27.5]], "fight": [16, 19.6]},
+  {"label": "Mughal · paidal", "color": "#4f7d5c", "kind": "inf", "n": [8, 3], "path": [[0, 68, 7], [7.5, 68, 7], [13.5, 67.5, 18], [16.2, 66.5, 25.5], [24, 66.5, 25.5]], "fight": [16.2, 19.6]}
+ ],
+ "arrows": [
+  {"at": 4.6, "dur": 3.2, "pts": [[52, 60], [57, 50], [61.5, 41], [65.5, 32]], "color": "#e0583a", "until": 14},
+  {"at": 6.4, "dur": 3, "pts": [[71.5, 10], [70.5, 18], [68.8, 25]], "color": "#5f9a70", "until": 14},
+  {"at": 19.8, "dur": 2.4, "pts": [[65, 33], [61.5, 41], [57, 49]], "color": "#e0583a", "width": 1.3}
+ ],
+ "clash": [[14.8, 67.3, 28.5, 19.4], [16.2, 65.4, 29.6, 19.6]],
+ "caps": [
+  ["MAP", "Pahaad aur ghaati asli elevation data se bane hain", 1.2, 5.6],
+  ["CHAAL", "Sena pahaadon ke upar-neeche chalti hai, teer zameen par lete hain", 6, 13.6],
+  ["TAKKAR", "Darre ke muhane par aamna-saamna", 14.6, 19.4],
+  ["WAPSI", "Mewar ki sena pahaadon mein laut jaati hai", 19.9, 23.8]
+ ],
+ "note": "SAMPLE · sena ki chaal sanketik hai",
+ "credit": "Terrain: AWS Terrain Tiles (Mapzen, SRTM)"
+}

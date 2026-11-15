@@ -6,7 +6,7 @@ import {AbsoluteFill, Easing, Img, interpolate, random, staticFile, useCurrentFr
 // Props: items [{img, name, tags[], out}], per = seconds per item, title, note, credit.
 
 export type WashItem = {img: string; name: string; tags: string[]; out: string};
-export type WasherProps = {items: WashItem[]; per: number; title: string; note?: string; credit?: string};
+export type WasherProps = {items: WashItem[]; per: number; title: string; note?: string; credit?: string; vertical?: boolean};
 
 const FPS = 30;
 const C = {bg1: '#0b0f17', bg2: '#1a1208', saffron: '#FF9933', gold: '#FFD84A', red: '#FF3B3B', green: '#3DDC84', cream: '#F4EFE6'};
@@ -14,8 +14,10 @@ const clamp = {extrapolateLeft: 'clamp' as const, extrapolateRight: 'clamp' as c
 const font = `@font-face{font-family:Inter;src:url(${staticFile('fonts/Inter.ttf')});font-weight:100 900}
 @font-face{font-family:Bang;src:url(${staticFile('fonts/Bangers-Regular.ttf')})}`;
 
-const MX = 960, MY = 590;          // machine centre
-const DOOR = {x: MX, y: MY + 60, r: 205};
+// 16:9 layout; the 9:16 version (vertical, for Shorts) moves the machine to the middle and scales it (VS)
+let MX = 960, MY = 590;          // machine centre
+let DOOR = {x: MX, y: MY + 60, r: 205};
+const VS = 0.8;
 
 const Machine: React.FC<{spin: number; shake: number; frame: number}> = ({spin, shake, frame}) => {
   const sx = shake * Math.sin(frame * 2.7) * 7, sy = shake * Math.cos(frame * 3.1) * 4;
@@ -102,8 +104,13 @@ const Card: React.FC<{item: WashItem; x: number; y: number; scale: number; rot: 
     </div>
   );
 
-export const Washer: React.FC<WasherProps> = ({items, per, title, note, credit}) => {
+export const Washer: React.FC<WasherProps> = ({items, per, title, note, credit, vertical}) => {
   const frame = useCurrentFrame();
+  MX = vertical ? 540 : 960; MY = vertical ? 1000 : 590; DOOR = {x: MX, y: MY + 60, r: 205};
+  // where the door really is on screen (the vertical machine group is scaled by VS around MX,MY)
+  const dX = MX, dY = vertical ? MY + 60 * VS : DOOR.y;
+  // card path: 16:9 left -> door -> right; 9:16 holds at the left/right edges beside the machine
+  const P0 = vertical ? {fromX: -260, holdX: 190, y: 900, outX: 890, outY: 900, sc: 0.8} : {fromX: -250, holdX: 420, y: 560, outX: 1500, outY: 560, sc: 1};
   const P = per * FPS;
   const k = Math.min(items.length - 1, Math.floor(frame / P));
   const f = frame - k * P;                       // frame inside this item's cycle
@@ -121,14 +128,14 @@ export const Washer: React.FC<WasherProps> = ({items, per, title, note, credit})
 
   let cx: number, cy: number, sc: number, rot: number, grey: number, glow = 0, outOn = 0, showOutside = true;
   if (t < 0.36) {
-    cx = interpolate(arrive, [0, 1], [-250, 420]) + suck * (DOOR.x - 420);
-    cy = interpolate(suck, [0, 1], [560, DOOR.y]);
-    sc = 1 - suck * 0.62; rot = -8 + suck * 200; grey = 1;
+    cx = interpolate(arrive, [0, 1], [P0.fromX, P0.holdX]) + suck * (dX - P0.holdX);
+    cy = interpolate(suck, [0, 1], [P0.y, dY]);
+    sc = P0.sc - suck * (P0.sc - 0.32); rot = -8 + suck * 200; grey = 1;
   } else if (t < 0.68) {
-    showOutside = false; cx = DOOR.x; cy = DOOR.y; sc = 0.38; rot = 0; grey = 1;
+    showOutside = false; cx = dX; cy = dY; sc = 0.38; rot = 0; grey = 1;
   } else {
-    cx = interpolate(out, [0, 1], [DOOR.x, 1500]); cy = interpolate(out, [0, 1], [DOOR.y, 560]);
-    sc = 0.38 + out * 0.62; rot = (1 - out) * -180 + 6; grey = 0; glow = out; outOn = interpolate(t, [0.8, 0.9], [0, 1], {...clamp, easing: Easing.out(Easing.back(2))});
+    cx = interpolate(out, [0, 1], [dX, P0.outX]); cy = interpolate(out, [0, 1], [dY, P0.outY]);
+    sc = 0.32 + out * (P0.sc - 0.32); rot = (1 - out) * -180 + 6; grey = 0; glow = out; outOn = interpolate(t, [0.8, 0.9], [0, 1], {...clamp, easing: Easing.out(Easing.back(2))});
   }
   const insideCard = !showOutside ? (
     <div style={{position: 'absolute', left: DOOR.r - 85, top: DOOR.r - 105, width: 170, height: 210, borderRadius: 12, overflow: 'hidden',
@@ -144,6 +151,7 @@ export const Washer: React.FC<WasherProps> = ({items, per, title, note, credit})
       <style>{font}</style>
       {/* floor glow */}
       <div style={{position: 'absolute', left: MX - 500, top: MY + 380, width: 1000, height: 120, borderRadius: '50%', background: 'radial-gradient(ellipse,rgba(255,153,51,.35),rgba(0,0,0,0) 70%)'}} />
+      <div style={{position: 'absolute', inset: 0, transformOrigin: `${MX}px ${MY}px`, transform: vertical ? `scale(${VS})` : undefined}}>
       <Machine spin={spin} shake={shake} frame={frame} />
       <Door spin={spin} shake={shake} frame={frame} inside={insideCard} />
       {/* splash drops while spinning */}
@@ -153,18 +161,19 @@ export const Washer: React.FC<WasherProps> = ({items, per, title, note, credit})
         return <div key={i} style={{position: 'absolute', left: DOOR.x + Math.cos(a) * (240 + life * 140), top: DOOR.y + Math.sin(a) * (240 + life * 140),
           width: 14, height: 14, borderRadius: '50%', background: '#8fd6ff', opacity: (1 - life) * spinAmt}} />;
       })}
+      </div>
       {showOutside && <Card item={item} x={cx} y={cy} scale={sc} rot={rot} grey={grey} tagsOn={tagsOn} outOn={outOn} glow={glow} />}
       {/* earlier washed cards stacked on the right */}
       {items.slice(0, k).map((it, i) => (
-        <div key={it.name} style={{position: 'absolute', left: 1600 + i * 26, top: 200 + i * 40, width: 170, height: 210, borderRadius: 12, overflow: 'hidden',
+        <div key={it.name} style={{position: 'absolute', left: (vertical ? 820 : 1600) + i * 26, top: (vertical ? 540 : 200) + i * 40, width: 170, height: 210, borderRadius: 12, overflow: 'hidden',
           border: `5px solid ${C.cream}`, transform: `rotate(${6 + i * 4}deg)`, boxShadow: `0 0 30px ${C.gold}`}}>
           <Img src={staticFile(it.img)} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center 20%'}} />
         </div>
       ))}
-      <div style={{position: 'absolute', left: 70, top: 50, transform: `translateY(${(1 - titleIn) * -60}px)`, opacity: titleIn, fontFamily: 'Inter', fontWeight: 900,
-        fontSize: 74, color: '#fff', letterSpacing: -1, textShadow: '0 6px 0 #000, 0 0 30px rgba(0,0,0,.8)'}} dangerouslySetInnerHTML={{__html: title}} />
-      {note ? <div style={{position: 'absolute', left: 72, bottom: 46, fontFamily: 'Inter', fontWeight: 600, fontSize: 26, color: '#cfc7b8'}}>{note}</div> : null}
-      {credit ? <div style={{position: 'absolute', right: 40, bottom: 20, fontFamily: 'Inter', fontWeight: 500, fontSize: 17, color: '#a9a294'}}>{credit}</div> : null}
+      {vertical ? null : <div style={{position: 'absolute', left: 70, top: 50, transform: `translateY(${(1 - titleIn) * -60}px)`, opacity: titleIn, fontFamily: 'Inter', fontWeight: 900,
+        fontSize: 74, color: '#fff', letterSpacing: -1, textShadow: '0 6px 0 #000, 0 0 30px rgba(0,0,0,.8)'}} dangerouslySetInnerHTML={{__html: title}} />}
+      {note && !vertical ? <div style={{position: 'absolute', left: 72, bottom: 46, fontFamily: 'Inter', fontWeight: 600, fontSize: 26, color: '#cfc7b8'}}>{note}</div> : null}
+      {credit && !vertical ? <div style={{position: 'absolute', right: 40, bottom: 20, fontFamily: 'Inter', fontWeight: 500, fontSize: 17, color: '#a9a294'}}>{credit}</div> : null}
     </AbsoluteFill>
   );
 };
