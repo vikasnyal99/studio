@@ -26,7 +26,11 @@ export type Fx = {
   glow?: {from: number; to: number; x: number; y: number; r: number; burst?: number}[]; // golden light from the ground
   pebbles?: {from: number; to: number; x: number; y: number; w: number}[]; // rising dust + hopping stones
 };
+// Blink: an eyes-closed overlay (scripts/blink-patch.py) shown for ~0.15 s at each time (fade in 0.05, hold, fade out).
+// Only use it while the frame the overlay was made from is on screen.
+export type Blink = {src: string; at: number[]; dur?: number};
 export type Beat = {
+  blinks?: Blink[];
   from: number; to: number; base: string; steps?: Step[];
   w?: number; h?: number;                                     // painting size (default 1024 x 1536)
   cam: {z: [number, number]; p: [[number, number], [number, number]]; bob?: {from: number; to: number; amp: number; period: number}};
@@ -122,6 +126,11 @@ const BeatView: React.FC<{b: Beat; t: number}> = ({b, t}) => {
   // steps: latest whole picture, then only the latest overlay after it
   const steps = (b.steps ?? []).filter((s) => s.at <= t).sort((a, c) => a.at - c.at);
   let wholeIdx = -1; steps.forEach((s, i) => { if (s.whole) wholeIdx = i; });
+  // while the latest whole picture is still fading in, keep the previous whole picture under it (25 Nov fix: the
+  // base frame used to flash through between two whole steps, e.g. Shiva-Parvati between the two deer poses)
+  if (wholeIdx > 0 && t < steps[wholeIdx].at + (steps[wholeIdx].blend ?? 0.07)) {
+    for (let k = wholeIdx - 1; k >= 0; k--) if (steps[k].whole) { wholeIdx = k; break; }
+  }
   const visible = steps.slice(wholeIdx < 0 ? 0 : wholeIdx);
   const shown = visible.filter((s, i) => s.whole || i === visible.length - 1);
   const flash = (fx.flash ?? []).reduce((m, at) => Math.max(m, interpolate(t, [at, at + 0.02, at + 0.09, at + 0.16], [0, 1, 0.35, 0], cl)), 0);
@@ -137,6 +146,11 @@ const BeatView: React.FC<{b: Beat; t: number}> = ({b, t}) => {
         {shown.map((s, i) => {
           const so = interpolate(t, [s.at, s.at + (s.blend ?? 0.07)], [0, 1], cl);
           return <Img key={s.src + i} src={staticFile(s.src)} style={{position: 'absolute', left: 0, top: 0, width: CW + over * 2, height: CH + over * 2, opacity: so}} />;
+        })}
+        {(b.blinks ?? []).map((bl, i) => {
+          const d = bl.dur ?? 0.15;
+          const bo = bl.at.reduce((m, a) => Math.max(m, interpolate(t, [a, a + 0.05, a + d - 0.05, a + d], [0, 1, 1, 0], cl)), 0);
+          return bo > 0.001 ? <Img key={'bl' + i} src={staticFile(bl.src)} style={{position: 'absolute', left: 0, top: 0, width: CW + over * 2, height: CH + over * 2, opacity: bo}} /> : null;
         })}
         {(fx.glow ?? []).map((g, i) => {
           if (t < g.from || t > g.to + 0.6) return null;
