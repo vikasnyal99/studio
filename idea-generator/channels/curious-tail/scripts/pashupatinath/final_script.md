@@ -67,4 +67,4 @@ Kya aapne Doleshwar Mahadev ka naam pehle suna tha? 👇
 - Reuse from Panch Kedar: Bheem + bull frames, the Kedarnath night frame, the map look (pins ON painted temples).
 - New art: about 6 frames (Pashupatinath at dusk, bull's head rising, two deer, gods + horn, Doleshwar on its hill,
   the wide map with 6 temples painted).
-- Voice: the user's own recording, cleaned with the /vikas-voice Route A chain.
+- Voice: the user's own recording, cleaned with the mythology-reel skill chain (no AI voice).
