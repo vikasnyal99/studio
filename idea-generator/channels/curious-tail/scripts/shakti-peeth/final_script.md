@@ -75,5 +75,5 @@ Aapne kaunsa Shakti Peeth dekha hai? 👇
 - Map: reuse the MapPins code; the painted India map must show a temple at each of the 5 pin spots (lesson from
   Panch Kedar: pins go on painted temples, not GPS spots).
 - Sensitive beats: Sati's death and the chakra are shown with light and sparks only, never a body being cut.
-- Voice: the user's own recording, cleaned with the /vikas-voice Route A chain.
+- Voice: the user's own recording, cleaned with the mythology-reel skill chain (no AI voice).
 - Next in queue: Vivah Panchami (14 Dec 2026), Ram-Sita wedding / Shiva's bow.

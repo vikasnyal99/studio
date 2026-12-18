@@ -67,4 +67,4 @@ Aap pehle Kedarnath jaate ho ya Badrinath? 👇
 - About 10 painted 9:16 keyframes; the baby, Parvati and Shiva get 2-3 pose steps each (crying, lifting, the shut
   door). Warm, gentle, a little humour in Shiva's knowing smile. No impacts, no thud SFX.
 - Reuse the Panch Kedar map look for the last frame (pins ON painted temples).
-- Voice: the user's own recording, cleaned with the /vikas-voice Route A chain.
+- Voice: the user's own recording, cleaned with the mythology-reel skill chain (no AI voice).
